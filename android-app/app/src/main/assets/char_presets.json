@@ -1706,5 +1706,48 @@
       "Void DMG%": 1,
       "Instinct DMG%": 1
     }
+  },
+  "30138": {
+    "recommended_sets": [
+      31,
+      9
+    ],
+    "main_stat_4": [
+      "CDmg",
+      "CRate",
+      "ATK%"
+    ],
+    "main_stat_5": [
+      "ATK%",
+      "Justice DMG%"
+    ],
+    "main_stat_6": [
+      "ATK%"
+    ],
+    "substats": [
+      "Flat ATK",
+      "ATK%",
+      "CRate",
+      "CDmg",
+      "Extra DMG%"
+    ],
+    "weights": {
+      "Flat ATK": 8,
+      "ATK%": 8,
+      "Extra DMG%": 8,
+      "Flat DEF": 1,
+      "DEF%": 1,
+      "Flat HP": 1,
+      "HP%": 1,
+      "CRate": 8,
+      "CDmg": 8,
+      "Ego": 1,
+      "DoT%": 1,
+      "Passion DMG%": 1,
+      "Order DMG%": 1,
+      "Justice DMG%": 1,
+      "Void DMG%": 1,
+      "Instinct DMG%": 1
+    }
   }
 }

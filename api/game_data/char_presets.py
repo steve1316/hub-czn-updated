@@ -287,6 +287,13 @@ _RAW: dict[int, dict] = {
         "main_6":  ['DEF%', 'Ego'],
         "substats":['Flat DEF', 'DEF%', 'Ego', 'Justice DMG%'],
     },
+    30138: {
+        "sets":    [31, 9],
+        "main_4":  ['CDmg', 'CRate', 'ATK%'],
+        "main_5":  ['ATK%', 'Justice DMG%'],
+        "main_6":  ['ATK%'],
+        "substats":['Flat ATK', 'ATK%', 'CRate', 'CDmg', 'Extra DMG%', 'Justice DMG%'],
+    },
 }
 
 

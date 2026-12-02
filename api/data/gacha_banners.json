@@ -174,6 +174,11 @@
     "pity_group": "gacha_pity_pickup_combatant",
     "fifty_fifty": true
   },
+  "gacha_pickup_combatant_30138": {
+    "name": "Seasonal Combatant Rescue Rate-Up",
+    "pity_group": "gacha_pity_pickup_combatant",
+    "fifty_fifty": true
+  },
   "gacha_pickup_supporter_1025": {
     "name": "Seasonal Partner Rescue Rate-Up",
     "pity_group": "gacha_pity_pickup_supporter",
@@ -315,6 +320,11 @@
     "fifty_fifty": false
   },
   "gacha_pickup_supporter_30137": {
+    "name": "Seasonal Partner Rescue Rate-Up",
+    "pity_group": "gacha_pity_pickup_supporter",
+    "fifty_fifty": false
+  },
+  "gacha_pickup_supporter_30139": {
     "name": "Seasonal Partner Rescue Rate-Up",
     "pity_group": "gacha_pity_pickup_supporter",
     "fifty_fifty": false
