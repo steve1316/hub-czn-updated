@@ -199,6 +199,11 @@
     "rarity": 5,
     "kind": "Combatant"
   },
+  "Dahlia": {
+    "res_id": 30138,
+    "rarity": 5,
+    "kind": "Combatant"
+  },
   "Ivy": {
     "res_id": 1025,
     "rarity": 5,
@@ -456,6 +461,11 @@
   },
   "Vivian": {
     "res_id": 30137,
+    "rarity": 5,
+    "kind": "Partner"
+  },
+  "Edelyn": {
+    "res_id": 30139,
     "rarity": 5,
     "kind": "Partner"
   }
