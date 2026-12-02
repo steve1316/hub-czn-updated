@@ -374,7 +374,7 @@
         "cost": 1,
         "card_type": "Skill",
         "tags": [],
-        "description": "2 Metallization. Increase Shield Gain Amount of Skill Cards by 30% for 1 turn."
+        "description": "2 Metallization. Increase Shield Gain Amount of ally Skill Cards by 30% for 1 turn."
       },
       {
         "variant_id": "c_1017_uni2_epiphany_2",
@@ -531,7 +531,7 @@
           "Unique",
           "Initiation"
         ],
-        "description": "[Unique] [Initiation] When a Basic Attack Card is activated, 100% Coordinated Attack and 1 Tenacity Damage to the target."
+        "description": "[Unique] [Initiation] When an ally Basic Attack Card is activated, 100% Coordinated Attack and 1 Tenacity Damage to the target."
       }
     ]
   },
@@ -719,7 +719,7 @@
         "tags": [
           "Finale"
         ],
-        "description": "[Finale] At the start of the next turn, Draw 1 Lead card(s). On Ravage, move to hand."
+        "description": "[Finale] At the start of the next turn, Draw 1 Lead card(s). On Ravage by allies, move to hand."
       },
       {
         "variant_id": "c_1012_uni2_epiphany_5",
@@ -730,7 +730,7 @@
         "tags": [
           "Finale"
         ],
-        "description": "[Finale] At the start of the next turn, Draw 5 card(s) of this unit, then Hand Lock for 1 turn."
+        "description": "[Finale] At the start of the next turn, Draw 5 card(s) of this unit, then Hand Lock to allies for 1 turn."
       }
     ]
   },
@@ -846,7 +846,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] 1 Fracture Amplification. For 1 turn, +80% Damage Amount to this unit, and when allies defeat an enemy during that turn, transfer Fracture of that target to a random enemy."
+        "description": "[Unique] 1 Fracture Amplification. For 1 turn, +80% Damage Amount to this unit, and when allies defeat an enemy during that turn, transfer Fracture inflicted by allies on that target to a random enemy."
       },
       {
         "variant_id": "c_30115_uni1_epiphany_5",
@@ -1202,7 +1202,7 @@
         "cost": 1,
         "card_type": "Skill",
         "tags": [],
-        "description": "150% Shield. +80% Damage Amount to the next Attack Card activated."
+        "description": "150% Shield. +80% Damage Amount to the next ally Attack Card activated."
       },
       {
         "variant_id": "c_1040_uni3_epiphany_5",
@@ -1211,7 +1211,7 @@
         "cost": 1,
         "card_type": "Upgrade",
         "tags": [],
-        "description": "Increases Damage Amount of Attacks Cards of this unit by 30%."
+        "description": "Increase Damage Amount of Attack Cards of this unit by 30%."
       }
     ]
   },
@@ -1742,7 +1742,7 @@
           "Initiation",
           "Exhaust"
         ],
-        "description": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated, create this card."
+        "description": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated by allies, create this card."
       }
     ]
   },
@@ -1885,7 +1885,7 @@
         "tags": [
           "Haste"
         ],
-        "description": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card activated."
+        "description": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card of this unit activated."
       },
       {
         "variant_id": "c_1060_uni3_epiphany_2",
@@ -1896,7 +1896,7 @@
         "tags": [
           "Haste"
         ],
-        "description": "[Haste] 150% Damage. +120% Damage Amount to the next Bind card activated."
+        "description": "[Haste] 150% Damage. +120% Damage Amount to the next Bind card of this unit activated."
       },
       {
         "variant_id": "c_1060_uni3_epiphany_3",
@@ -1930,6 +1930,262 @@
           "Unique"
         ],
         "description": "[Unique] 80% Damage Amount to Shadow of the Moon+. At the start of the turn, 4 Will-O'-Wisp'."
+      }
+    ]
+  },
+  "c_30138_srt4": {
+    "character_id": 30138,
+    "character_name": "Dahlia",
+    "base_card_id": "c_30138_srt4",
+    "base_card_name": "Blooming Charge",
+    "variants": [
+      {
+        "variant_id": "c_30138_srt4_epiphany_1",
+        "level": 1,
+        "name": "Blooming Charge I",
+        "cost": 0,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique",
+          "Opener"
+        ],
+        "description": "[Unique] [Opener] After a card of this unit is activated or an ally Bind is stacked (other than Blooming Energy: Surge in both cases), create 1 Blooming Energy: Surge in Draw Pile."
+      },
+      {
+        "variant_id": "c_30138_srt4_epiphany_2",
+        "level": 2,
+        "name": "Blooming Charge II",
+        "cost": 0,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique",
+          "Opener"
+        ],
+        "description": "[Unique] [Opener] When an ally Bind effect other than Blooming Energy: Surge is stacked, create 1 Blooming Energy: Surge in Draw Pile."
+      },
+      {
+        "variant_id": "c_30138_srt4_epiphany_3",
+        "level": 3,
+        "name": "Blooming Charge III",
+        "cost": 0,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique",
+          "Opener"
+        ],
+        "description": "[Unique] [Opener] When an Attack Card other than Blooming Energy: Pursuit is activated, create 1 Blooming Energy: Pursuit in Draw Pile, and when the activated card is a Pulverize card, create 2 instead."
+      },
+      {
+        "variant_id": "c_30138_srt4_epiphany_4",
+        "level": 4,
+        "name": "Blooming Charge IV",
+        "cost": 0,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique",
+          "Opener"
+        ],
+        "description": "[Unique] [Opener] Create 1 Blooming Energy: Full Bloom in Draw Pile for each AP consumed."
+      },
+      {
+        "variant_id": "c_30138_srt4_epiphany_5",
+        "level": 5,
+        "name": "Blooming Charge V",
+        "cost": 0,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique",
+          "Opener"
+        ],
+        "description": "[Unique] [Opener] When a Justice Card other than Blooming Energy: Surge is activated, create 2 Blooming Energy: Surge in Draw Pile."
+      }
+    ]
+  },
+  "c_30138_uni1": {
+    "character_id": 30138,
+    "character_name": "Dahlia",
+    "base_card_id": "c_30138_uni1",
+    "base_card_name": "Blast Bouquet",
+    "variants": [
+      {
+        "variant_id": "c_30138_uni1_epiphany_1",
+        "level": 1,
+        "name": "Blast Bouquet I",
+        "cost": 1,
+        "card_type": "Attack",
+        "tags": [
+          "Pulverize"
+        ],
+        "description": "[Pulverize] 360% Damage. +50% Critical Damage. 3 Anticipation."
+      },
+      {
+        "variant_id": "c_30138_uni1_epiphany_2",
+        "level": 2,
+        "name": "Blast Bouquet II",
+        "cost": 1,
+        "card_type": "Attack",
+        "tags": [
+          "Pulverize"
+        ],
+        "description": "[Pulverize] 240% Damage. 3 Anticipation. Purity: +50% Critical Damage and add 1 Hit(s)."
+      },
+      {
+        "variant_id": "c_30138_uni1_epiphany_3",
+        "level": 3,
+        "name": "Blast Bouquet III",
+        "cost": 2,
+        "card_type": "Attack",
+        "tags": [
+          "Pulverize"
+        ],
+        "description": "[Pulverize] 480% Damage. +50% Critical Damage and 3 Anticipation. Shield Break: 400% Extra Attack."
+      },
+      {
+        "variant_id": "c_30138_uni1_epiphany_4",
+        "level": 4,
+        "name": "Blast Bouquet IV",
+        "cost": 2,
+        "card_type": "Attack",
+        "tags": [
+          "Pulverize",
+          "Celestial"
+        ],
+        "description": "[Pulverize] [Celestial] 360% Damage. +50% Critical Damage and 2 Anticipation. Increase Damage Amount of Blooming Energy cards by 50% until activated (max 3 stack(s))."
+      },
+      {
+        "variant_id": "c_30138_uni1_epiphany_5",
+        "level": 5,
+        "name": "Blast Bouquet V",
+        "cost": 2,
+        "card_type": "Attack",
+        "tags": [
+          "Pulverize"
+        ],
+        "description": "[Pulverize] 480% Damage to all enemies. For each target present, decrease Damage Amount by 10% and gain 1 Anticipation."
+      }
+    ]
+  },
+  "c_30138_uni2": {
+    "character_id": 30138,
+    "character_name": "Dahlia",
+    "base_card_id": "c_30138_uni2",
+    "base_card_name": "Bloom Booster",
+    "variants": [
+      {
+        "variant_id": "c_30138_uni2_epiphany_1",
+        "level": 1,
+        "name": "Bloom Booster I",
+        "cost": 1,
+        "card_type": "Attack",
+        "tags": [],
+        "description": "210% Damage to all enemies. 2 Rendez-vous. Purity: 1 Rendez-vous."
+      },
+      {
+        "variant_id": "c_30138_uni2_epiphany_2",
+        "level": 2,
+        "name": "Bloom Booster II",
+        "cost": 1,
+        "card_type": "Attack",
+        "tags": [],
+        "description": "210% Damage to all enemies. +50% Critical Damage. 2 Rendez-vous."
+      },
+      {
+        "variant_id": "c_30138_uni2_epiphany_3",
+        "level": 3,
+        "name": "Bloom Booster III",
+        "cost": 2,
+        "card_type": "Attack",
+        "tags": [
+          "Pulverize"
+        ],
+        "description": "[Pulverize] 280% Damage to all enemies. 1 Rendez-vous for each target Hit."
+      },
+      {
+        "variant_id": "c_30138_uni2_epiphany_4",
+        "level": 4,
+        "name": "Bloom Booster IV",
+        "cost": 3,
+        "card_type": "Attack",
+        "tags": [
+          "Lead"
+        ],
+        "description": "[Lead] 360% Damage to all enemies. 3 Rendez-vous. Efficiency: Decrease Cost by 1."
+      },
+      {
+        "variant_id": "c_30138_uni2_epiphany_5",
+        "level": 5,
+        "name": "Bloom Booster V",
+        "cost": 1,
+        "card_type": "Attack",
+        "tags": [
+          "Retain"
+        ],
+        "description": "[Retain] 210% Damage to all enemies. 2 Rendez-vous. +10% base Damage Amount for each Bind card stack applied by allies this turn (max 200%)."
+      }
+    ]
+  },
+  "c_30138_uni3": {
+    "character_id": 30138,
+    "character_name": "Dahlia",
+    "base_card_id": "c_30138_uni3",
+    "base_card_name": "Wildflower",
+    "variants": [
+      {
+        "variant_id": "c_30138_uni3_epiphany_1",
+        "level": 1,
+        "name": "Wildflower I",
+        "cost": 0,
+        "card_type": "Skill",
+        "tags": [
+          "Unique"
+        ],
+        "description": "[Unique] Increase max Bind stacks of the next 1 Blooming Energy card(s) activated by 5, and increase Bind stacks equal to that amount."
+      },
+      {
+        "variant_id": "c_30138_uni3_epiphany_2",
+        "level": 2,
+        "name": "Wildflower II",
+        "cost": 1,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique",
+          "Lead"
+        ],
+        "description": "[Unique] [Lead] When Bind of a Blooming Energy card is stacked to max, +25% base Damage Amount to the next 1 Promise card(s) activated for each stack (max 10 stack(s))."
+      },
+      {
+        "variant_id": "c_30138_uni3_epiphany_3",
+        "level": 3,
+        "name": "Wildflower III",
+        "cost": 1,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique",
+          "Retain"
+        ],
+        "description": "[Unique] [Retain] When Bind of Promise LUV is stacked to max, increase max Bind stacks of the next 1 Blooming Energy card(s) activated by 4, and increase Bind stacks equal to that amount."
+      },
+      {
+        "variant_id": "c_30138_uni3_epiphany_4",
+        "level": 4,
+        "name": "Wildflower IV",
+        "cost": 1,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique"
+        ],
+        "description": "[Unique] When a Promise card is activated, increase Damage Amount of the next 1 Blooming Energy card(s) activated by 40%."
+      },
+      {
+        "variant_id": "c_30138_uni3_epiphany_5",
+        "level": 5,
+        "name": "Wildflower V",
+        "cost": 1,
+        "card_type": "Upgrade",
+        "tags": [
+          "Unique"
+        ],
+        "description": "[Unique] When a Promise card is activated, 1 Anticipation for each Bind stack of that card (1 time per turn)."
       }
     ]
   },
@@ -1970,7 +2226,7 @@
         "tags": [
           "Quietus"
         ],
-        "description": "[Quietus] 150% Damage. Change all 1-Cost or lower Exhaust cards in hand into Heart Breaker."
+        "description": "[Quietus] 150% Damage. Change all 1-Cost or lower ally Exhaust cards in hand into Heart Breaker."
       },
       {
         "variant_id": "c_1061_srt4_epiphany_4",
@@ -2027,7 +2283,7 @@
         "cost": 0,
         "card_type": "Skill",
         "tags": [],
-        "description": "Change all 0-Cost Exhaust Cards in hand into random Heart Bullets."
+        "description": "Change all ally 0-Cost Exhaust Cards in hand into random Heart Bullets."
       },
       {
         "variant_id": "c_1061_uni1_epiphany_4",
@@ -2115,7 +2371,7 @@
           "Bullet",
           "Quietus"
         ],
-        "description": "[Bullet] [Quietus] 180% Damage to all enemies. When this card is Discarded, activate Resonance inflicted on all enemies 2 time(s)."
+        "description": "[Bullet] [Quietus] 180% Damage to all enemies. When this card is Discarded, activate Resonance inflicted by allies on all enemies 2 time(s)."
       }
     ]
   },
@@ -2191,7 +2447,7 @@
           "Initiation",
           "Unique"
         ],
-        "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. +50% Damage Amount to those cards."
+        "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. +50% Damage Amount to those cards."
       },
       {
         "variant_id": "c_30048_srt4_epiphany_2",
@@ -2203,7 +2459,7 @@
           "Initiation",
           "Unique"
         ],
-        "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. At the start of the turn, Draw 1 Inferno Rhapsody."
+        "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. At the start of the turn, Draw 1 Inferno Rhapsody."
       },
       {
         "variant_id": "c_30048_srt4_epiphany_3",
@@ -2215,7 +2471,7 @@
           "Initiation",
           "Unique"
         ],
-        "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. Draw 2."
+        "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. Draw 2."
       },
       {
         "variant_id": "c_30048_srt4_epiphany_4",
@@ -2227,7 +2483,7 @@
           "Initiation",
           "Unique"
         ],
-        "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 7 Inferno Rhapsody in Draw Pile. When Flame Arts is activated, 100% Extra Attack on the target."
+        "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 7 Inferno Rhapsody in Draw Pile. When Flame Arts is activated, 100% Extra Attack on the target."
       },
       {
         "variant_id": "c_30048_srt4_epiphany_5",
@@ -2239,7 +2495,7 @@
           "Initiation",
           "Unique"
         ],
-        "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 6 Inferno Rhapsody: Heaven in Draw Pile."
+        "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 6 Inferno Rhapsody: Heaven in Draw Pile."
       }
     ]
   },
@@ -2466,7 +2722,7 @@
         "tags": [
           "Pulverize"
         ],
-        "description": "[Pulverize] 350% Damage. +100% Damage Amount for each activation of this card (max 10). On Critical Hit, move to hand (1 time per turn)."
+        "description": "[Pulverize] 350% Damage. +100% Damage Amount for each activation of this card (max 10). On Critical Hit by this unit, move to hand (1 time per turn)."
       }
     ]
   },
@@ -2639,7 +2895,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] Increases Damage Amount of Attacks Cards of this unit by 40%."
+        "description": "[Unique] Increase Damage Amount of Attack Cards of this unit by 40%."
       }
     ]
   },
@@ -2952,7 +3208,7 @@
           "Unique",
           "Lead"
         ],
-        "description": "[Unique] [Lead] Create 2 Homing Arrow in Draw Pile. When an enemy is defeated, create 2 Homing Arrow in Draw Pile (5 time(s) per turn)."
+        "description": "[Unique] [Lead] Create 2 Homing Arrow in Draw Pile. When an enemy is defeated by allies, create 2 Homing Arrow in Draw Pile (5 time(s) per turn)."
       },
       {
         "variant_id": "c_30113_srt4_epiphany_5",
@@ -3080,7 +3336,7 @@
         "cost": 2,
         "card_type": "Skill",
         "tags": [],
-        "description": "Increase Damage Amount of the next Attack Card of this unit by 30% for each card Drawn through an ability this turn (max 300%)."
+        "description": "Increase Damage Amount of the next Attack Card of this unit by 30% for each card Drawn through an ally ability this turn (max 300%)."
       }
     ]
   },
@@ -3100,7 +3356,7 @@
           "Unique",
           "Lead"
         ],
-        "description": "[Unique] [Lead] On Hit, 3 Zero In."
+        "description": "[Unique] [Lead] On Hit by allies, 3 Zero In."
       },
       {
         "variant_id": "c_30113_uni3_epiphany_2",
@@ -3112,7 +3368,7 @@
           "Unique",
           "Initiation"
         ],
-        "description": "[Unique] [Initiation] Draw 2. On Hit, 2 Zero In."
+        "description": "[Unique] [Initiation] Draw 2. On Hit by allies, 2 Zero In."
       },
       {
         "variant_id": "c_30113_uni3_epiphany_3",
@@ -3124,7 +3380,7 @@
           "Unique",
           "Lead"
         ],
-        "description": "[Unique] [Lead] On Hit, 2 Zero In. When the Attunement effect is activated, 2 Zero In."
+        "description": "[Unique] [Lead] On Hit by allies, 2 Zero In. When the Attunement effect is activated, 2 Zero In."
       },
       {
         "variant_id": "c_30113_uni3_epiphany_4",
@@ -3136,7 +3392,7 @@
           "Unique",
           "Lead"
         ],
-        "description": "[Unique] [Lead] When a harmful effect is applied through an ability, 5 Zero In."
+        "description": "[Unique] [Lead] When a harmful effect is applied through an ally ability, 5 Zero In."
       },
       {
         "variant_id": "c_30113_uni3_epiphany_5",
@@ -3228,7 +3484,7 @@
         "tags": [
           "Haste"
         ],
-        "description": "[Haste] 90% × 3 Damage to random enemies. Commence the Hunt for each target hit."
+        "description": "[Haste] 90% Damage to random enemies. Gain Commence the Hunt for each target Hit."
       },
       {
         "variant_id": "c_1043_uni1_epiphany_2",
@@ -3272,7 +3528,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] At the start of the turn, 60% Damage × 2 to random enemies. Commence the Hunt equal to the number of targets hit."
+        "description": "[Unique] At the start of the turn, 60% Damage × 2 to random enemies. Gain Commence the Hunt for each target Hit."
       }
     ]
   },
@@ -3494,7 +3750,7 @@
         "cost": 2,
         "card_type": "Attack",
         "tags": [],
-        "description": "400% Damage to all enemies. If a card was Exhausted this turn, 3 Agony on all enemies."
+        "description": "400% Damage to all enemies. If a card was Exhausted this turn, 3 Agony to all enemies."
       }
     ]
   },
@@ -3610,7 +3866,7 @@
         "cost": 0,
         "card_type": "Upgrade",
         "tags": [],
-        "description": "When 2 Futility cards are Exhausted, 2 Agony on all enemies."
+        "description": "When 2 Futility are Exhausted, 2 Agony to all enemies."
       }
     ]
   },
@@ -3923,7 +4179,7 @@
         "cost": 1,
         "card_type": "Attack",
         "tags": [],
-        "description": "200% Damage. For 1 turn, +40% Bullet card Damage."
+        "description": "200% Damage. +40% Damage Amount to ally Bullet cards for 1 turn."
       },
       {
         "variant_id": "c_1021_uni1_epiphany_2",
@@ -3932,7 +4188,7 @@
         "cost": 1,
         "card_type": "Skill",
         "tags": [],
-        "description": "For 2 turns, +40% Bullet card Damage."
+        "description": "+40% Damage Amount to ally Bullet cards for 2 turns."
       },
       {
         "variant_id": "c_1021_uni1_epiphany_3",
@@ -3950,7 +4206,7 @@
         "cost": 1,
         "card_type": "Attack",
         "tags": [],
-        "description": "150% Damage. +120% Damage Amount to the next Bullet card activated."
+        "description": "150% Damage. +120% Damage Amount to the next ally Bullet card activated."
       },
       {
         "variant_id": "c_1021_uni1_epiphany_5",
@@ -3994,7 +4250,7 @@
         "cost": 2,
         "card_type": "Attack",
         "tags": [],
-        "description": "270% Damage to all enemies. On Critical Hit, 150% Damage to all enemies."
+        "description": "270% Damage to all enemies. On Critical Hit by this unit, 150% Damage to all enemies."
       },
       {
         "variant_id": "c_1021_uni2_epiphany_4",
@@ -4012,7 +4268,7 @@
         "cost": 2,
         "card_type": "Attack",
         "tags": [],
-        "description": "270% Damage to all enemies. Create Launcher Bullet equal to number of targets hit."
+        "description": "270% Damage to all enemies. Create Launcher Bullet for each target Hit."
       }
     ]
   },
@@ -4038,7 +4294,7 @@
         "cost": 1,
         "card_type": "Skill",
         "tags": [],
-        "description": "For 1 turn, when hitting a target with Shield, +50% Damage."
+        "description": "For 1 turn, when a target possessing Shield is Hit by this unit, +50% Damage Amount to this unit."
       },
       {
         "variant_id": "c_1021_uni3_epiphany_3",
@@ -4067,7 +4323,7 @@
         "cost": 1,
         "card_type": "Upgrade",
         "tags": [],
-        "description": "When hitting a target that has Shield, increase Damage Amount by 30%."
+        "description": "When a target possessing Shield is Hit by this unit, increase Damage Amount of this unit by 30%."
       }
     ]
   },
@@ -4198,7 +4454,7 @@
         "tags": [
           "Lead"
         ],
-        "description": "[Lead] 150% Shield. +170% Damage Amount to the next Bullet card activated."
+        "description": "[Lead] 150% Shield. +170% Damage Amount to the next ally Bullet card activated."
       },
       {
         "variant_id": "c_1004_uni2_epiphany_2",
@@ -4209,7 +4465,7 @@
         "tags": [
           "Lead"
         ],
-        "description": "[Lead] 100% Shield. +120% Damage Amount to the next 2 Bullet cards activated."
+        "description": "[Lead] 100% Shield. +120% Damage Amount to the next 2 ally Bullet cards activated."
       },
       {
         "variant_id": "c_1004_uni2_epiphany_3",
@@ -4220,7 +4476,7 @@
         "tags": [
           "Lead"
         ],
-        "description": "[Lead] 100% Shield. +70% Damage Amount to Bullet cards for 1 turn."
+        "description": "[Lead] 100% Shield. +70% Damage Amount to ally Bullet cards for 1 turn."
       },
       {
         "variant_id": "c_1004_uni2_epiphany_4",
@@ -4231,7 +4487,7 @@
         "tags": [
           "Lead"
         ],
-        "description": "[Lead] 100% Shield. +100% Damage Amount to the next Attack Card activated."
+        "description": "[Lead] 100% Shield. +100% Damage Amount to the next ally Attack Card activated."
       },
       {
         "variant_id": "c_1004_uni2_epiphany_5",
@@ -4778,7 +5034,7 @@
           "Unique",
           "Initiation"
         ],
-        "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 30%. When an Attack Card is activated, 1 Passion Weakness to the target."
+        "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 30%. When an Attack Card of this unit is activated, 1 Passion Weakness to the target."
       },
       {
         "variant_id": "c_1027_srt4_epiphany_2",
@@ -4790,7 +5046,7 @@
           "Unique",
           "Initiation"
         ],
-        "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card is activated, 1 Tenacity Damage to the target."
+        "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card of this unit is activated, 1 Tenacity Damage to the target."
       },
       {
         "variant_id": "c_1027_srt4_epiphany_3",
@@ -4802,7 +5058,7 @@
           "Unique",
           "Initiation"
         ],
-        "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card is activated, 1 Ember and 1 Passion Weakness to the target."
+        "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card of this unit is activated, 1 Ember and 1 Passion Weakness to the target."
       },
       {
         "variant_id": "c_1027_srt4_epiphany_4",
@@ -4814,7 +5070,7 @@
           "Unique",
           "Initiation"
         ],
-        "description": "[Unique] [Initiation] Increase Critical Chance of this unit by 30%. On Critical Hit, 1 Tenacity Damage, 1 Ember."
+        "description": "[Unique] [Initiation] Increase Critical Chance of this unit by 30%. On Critical Hit by this unit, 1 Tenacity Damage and 1 Ember to the target."
       },
       {
         "variant_id": "c_1027_srt4_epiphany_5",
@@ -4825,7 +5081,7 @@
         "tags": [
           "Initiation"
         ],
-        "description": "[Initiation] On Ravage, 300% Damage to the target."
+        "description": "[Initiation] On Ravage by allies, 300% Damage to the target."
       }
     ]
   },
@@ -5033,7 +5289,7 @@
         "tags": [
           "Retain"
         ],
-        "description": "[Retain] Heal 150%. Gain 1 AP. Increase Heal Amount of the next card activated by 50%."
+        "description": "[Retain] Heal 150%. Gain 1 AP. Increase Heal Amount of the next ally card activated by 50%."
       },
       {
         "variant_id": "c_1039_srt4_epiphany_4",
@@ -5094,7 +5350,7 @@
         "tags": [
           "Retain"
         ],
-        "description": "[Retain] Heal 150%. Increase Heal Amount of the next card activated by 20% for each AP."
+        "description": "[Retain] Heal 150%. Increase Heal Amount of the next ally card activated by 20% for each AP."
       },
       {
         "variant_id": "c_1039_uni1_epiphany_4",
@@ -5133,7 +5389,7 @@
         "cost": 0,
         "card_type": "Skill",
         "tags": [],
-        "description": "Heal 50%. 1 Wave. +50% Heal Amount for 2 turns."
+        "description": "Heal 50%. 1 Wave. +50% Heal Amount to allies for 2 turns."
       },
       {
         "variant_id": "c_1039_uni2_epiphany_2",
@@ -5142,7 +5398,7 @@
         "cost": 0,
         "card_type": "Skill",
         "tags": [],
-        "description": "2 Wave. +50% Heal Amount for 1 turn."
+        "description": "2 Wave. +50% Heal Amount to allies for 1 turn."
       },
       {
         "variant_id": "c_1039_uni2_epiphany_3",
@@ -5169,7 +5425,7 @@
         "cost": 0,
         "card_type": "Upgrade",
         "tags": [],
-        "description": "2 Wave. +50% Heal Amount."
+        "description": "2 Wave. +50% Heal Amount to allies."
       }
     ]
   },
@@ -5204,7 +5460,7 @@
         "cost": 2,
         "card_type": "Attack",
         "tags": [],
-        "description": "200% Damage to all enemies. Increase Heal Amount of the next card activated by 20% for each target hit."
+        "description": "200% Damage to all enemies. Increase Heal Amount of the next ally card activated by 20% for each target Hit."
       },
       {
         "variant_id": "c_1039_uni3_epiphany_4",
@@ -5393,7 +5649,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] Each time a Basic Attack Card inflicts a Hit, 1 Voracity. +50% Damage Amount to Basic Attack Cards."
+        "description": "[Unique] Each time a Basic Attack Card inflicts a Hit, 1 Voracity. +50% Damage Amount to ally Basic Attack Cards."
       }
     ]
   },
@@ -5410,7 +5666,7 @@
         "cost": 1,
         "card_type": "Attack",
         "tags": [],
-        "description": "100% Defense-Based Damage to all enemies. Increase Tenacity Damage taken of the target by 100% until their next Ravage, and on Ravage, 3 Voracity."
+        "description": "100% Defense-Based Damage to all enemies. Increase Tenacity Damage taken of the target by 100% until their next Ravage, and on target Ravage, 3 Voracity to allies."
       },
       {
         "variant_id": "c_1052_uni3_epiphany_2",
@@ -5428,7 +5684,7 @@
         "cost": 1,
         "card_type": "Attack",
         "tags": [],
-        "description": "150% Defense-Based Damage to all enemies. For the next 5 Hits against a target, Heal 40%."
+        "description": "150% Defense-Based Damage to all enemies. When the target is attacked for the next 5 time(s), Heal 40%."
       },
       {
         "variant_id": "c_1052_uni3_epiphany_4",
@@ -5745,7 +6001,7 @@
           "Exhaust",
           "Retain"
         ],
-        "description": "[Unique] [Initiation] [Exhaust] [Retain] 400% Defense-Based Damage. On ally Counterattack, proc this card. Incinerate: Create 1 Hew (Ambush) Lv. 1."
+        "description": "[Unique] [Initiation] [Exhaust] [Retain] 400% Defense-Based Damage. On Counterattack by allies, proc this card. Incinerate: Create 1 Hew (Ambush) Lv. 1."
       }
     ]
   },
@@ -5762,7 +6018,7 @@
         "cost": 1,
         "card_type": "Attack",
         "tags": [],
-        "description": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of Exhaust cards by 30% for 1 turn."
+        "description": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of ally Exhaust cards by 30% for 1 turn."
       },
       {
         "variant_id": "c_30047_uni1_epiphany_2",
@@ -5780,7 +6036,7 @@
         "cost": 1,
         "card_type": "Attack",
         "tags": [],
-        "description": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Shield Gain Amount of Skill Cards by 30% for 1 turn."
+        "description": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Shield Gain Amount of ally Skill Cards by 30% for 1 turn."
       },
       {
         "variant_id": "c_30047_uni1_epiphany_4",
@@ -5887,7 +6143,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] Increase Shield Gain Amount by 15%, and when Shield is gained through an ability, 1 Honed Edge."
+        "description": "[Unique] Increase Shield Gain Amount of allies by 15%, and when Shield is gained through an ally ability, 1 Honed Edge."
       },
       {
         "variant_id": "c_30047_uni3_epiphany_3",
@@ -5899,7 +6155,7 @@
           "Initiation",
           "Unique"
         ],
-        "description": "[Initiation] [Unique] When Shield is gained through an ability, 1 Honed Edge."
+        "description": "[Initiation] [Unique] When Shield is gained through an ally ability, 1 Honed Edge."
       },
       {
         "variant_id": "c_30047_uni3_epiphany_4",
@@ -5921,7 +6177,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] At the start of the turn, proc the Hew card in hand 1 times."
+        "description": "[Unique] At the start of the turn, proc Hew in hand 1 times."
       }
     ]
   },
@@ -6108,7 +6364,7 @@
           "Unique",
           "Initiation"
         ],
-        "description": "[Unique] [Initiation] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
+        "description": "[Unique] [Initiation] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
       },
       {
         "variant_id": "c_30117_uni3_epiphany_2",
@@ -6119,7 +6375,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (4 time(s) per turn)."
+        "description": "[Unique] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (4 time(s) per turn)."
       },
       {
         "variant_id": "c_30117_uni3_epiphany_3",
@@ -6141,7 +6397,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] At the start of the turn, 3 Scorched to all enemies. At the end of the turn, remove Scorched from all enemies, then apply Fracture for each Scorched removed to the enemy with the highest HP (max 7)."
+        "description": "[Unique] At the start of the turn, 3 Scorched to all enemies. At the end of the turn, remove Scorched inflicted by allies from all enemies, then apply Fracture for each Scorched removed to the enemy with the highest HP (max 7)."
       },
       {
         "variant_id": "c_30117_uni3_epiphany_5",
@@ -6152,7 +6408,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] When a harmful effect is applied through an ability, increase Damage Amount by 1% for 1 turn (max 30%)."
+        "description": "[Unique] When a harmful effect is applied through an ally ability, increase Damage Amount of allies by 1% for 1 turn (max 30%)."
       }
     ]
   },
@@ -6271,7 +6527,7 @@
         "cost": 1,
         "card_type": "Skill",
         "tags": [],
-        "description": "Heal 150%. Select 1 card of this unit in hand, then activate the Retain effect 2 time(s). When that card is a Sturdie decrease Stress of allies by 5."
+        "description": "Heal 150%. Select 1 card of this unit in hand, then activate the Retain effect 2 time(s). When that card is a Sturdie, decrease Stress of allies by 5."
       }
     ]
   },
@@ -6419,7 +6675,7 @@
         "cost": 1,
         "card_type": "Skill",
         "tags": [],
-        "description": "Add 1 Hit(s) to the next Attack Card activated. Decrease Damage Amount by 25%."
+        "description": "Add 1 Hit(s) to the next Attack Card activated. Decrease Damage Amount of allies by 25%."
       },
       {
         "variant_id": "c_1050_srt4_epiphany_3",
@@ -6629,7 +6885,7 @@
         "tags": [
           "Lead"
         ],
-        "description": "[Lead] 150% Damage. Increases Damage Amount of Basic Attack Cards by 150% for 1 turn."
+        "description": "[Lead] 150% Damage. Increase Damage Amount of ally Basic Attack Cards by 150% for 1 turn."
       },
       {
         "variant_id": "c_1056_srt4_epiphany_2",
@@ -6638,7 +6894,7 @@
         "cost": 1,
         "card_type": "Attack",
         "tags": [],
-        "description": "350% Damage. 20% DMG-Based Recovery. Decrease Damage Amount by 20% for 1 turn."
+        "description": "350% Damage. 20% DMG-Based Recovery. Decrease Damage Amount of allies by 20% for 1 turn."
       },
       {
         "variant_id": "c_1056_srt4_epiphany_3",
@@ -6660,7 +6916,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] Increase Damage Amount of Basic Attack Cards by 80%."
+        "description": "[Unique] Increase Damage Amount of ally Basic Attack Cards by 80%."
       },
       {
         "variant_id": "c_1056_srt4_epiphany_5",
@@ -6690,7 +6946,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] +60% Damage Amount to 1-Cost cards. At the end of the turn, Heal 90%."
+        "description": "[Unique] +60% Damage Amount to ally 1-Cost cards. At the end of the turn, Heal 90%."
       },
       {
         "variant_id": "c_1056_uni1_epiphany_2",
@@ -6701,7 +6957,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] +40% Damage Amount to Void Cards. At the end of the turn, Heal 90%."
+        "description": "[Unique] +40% Damage Amount to ally Void Cards. At the end of the turn, Heal 90%."
       },
       {
         "variant_id": "c_1056_uni1_epiphany_3",
@@ -6712,7 +6968,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] +40% Damage, Shield Gain, and Heal Amounts to 1-Cost cards. At the end of the turn, Heal 90%."
+        "description": "[Unique] +40% Damage, Shield Gain, and Heal Amounts to ally 1-Cost cards. At the end of the turn, Heal 90%."
       },
       {
         "variant_id": "c_1056_uni1_epiphany_4",
@@ -6723,7 +6979,7 @@
         "tags": [
           "Unique"
         ],
-        "description": "[Unique] +40% Damage Amount to 1-Cost or lower cards. At the end of the turn, Heal 90%."
+        "description": "[Unique] +40% Damage Amount to ally 1-Cost or lower cards. At the end of the turn, Heal 90%."
       },
       {
         "variant_id": "c_1056_uni1_epiphany_5",
@@ -6732,7 +6988,7 @@
         "cost": 0,
         "card_type": "Skill",
         "tags": [],
-        "description": "Heal 100%. For 1 turn, +80% Damage Amount to 1-Cost cards."
+        "description": "Heal 100%. +80% Damage Amount to ally 1-Cost cards for 1 turn."
       }
     ]
   },
@@ -6831,7 +7087,7 @@
         "cost": 1,
         "card_type": "Skill",
         "tags": [],
-        "description": "For 1 turn, +50% Damage Amount of Void Attack Cards."
+        "description": "+50% Damage Amount to ally Void Attack Cards for 1 turn."
       },
       {
         "variant_id": "c_1056_uni3_epiphany_4",
@@ -7047,7 +7303,7 @@
         "cost": 0,
         "card_type": "Skill",
         "tags": [],
-        "description": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+        "description": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
       },
       {
         "variant_id": "c_1041_uni3_epiphany_4",
@@ -7781,7 +8037,7 @@
         "tags": [
           "Pulverize"
         ],
-        "description": "[Pulverize] 500% Damage. 4 Brand of the Cycle. On Shield Break through this card, activate effect 1 more time (1 time per turn)."
+        "description": "[Pulverize] 500% Damage. 4 Brand of the Cycle. Shield Break: Activate effect 1 more time (1 time per turn)."
       }
     ]
   },
@@ -7816,7 +8072,7 @@
         "cost": 1,
         "card_type": "Skill",
         "tags": [],
-        "description": "2 Mark. +50% Mark Damage for 1 turn."
+        "description": "2 Mark. +50% ally Mark Damage Amount for 1 turn."
       },
       {
         "variant_id": "c_1005_srt4_epiphany_4",
@@ -7887,7 +8143,7 @@
         "cost": 1,
         "card_type": "Upgrade",
         "tags": [],
-        "description": "On Ravage, 200% Coordinated Attack to the target."
+        "description": "On Ravage by allies, 200% Coordinated Attack to the target."
       }
     ]
   },
@@ -8012,7 +8268,7 @@
         "cost": 0,
         "card_type": "Attack",
         "tags": [],
-        "description": "180% Damage. On Ravage, move to hand. Destroy: Add 1 Hit(s)."
+        "description": "180% Damage. On Ravage by allies, move to hand. Destroy: Add 1 Hit(s)."
       },
       {
         "variant_id": "c_30075_srt4_epiphany_2",
@@ -8021,7 +8277,7 @@
         "cost": 0,
         "card_type": "Attack",
         "tags": [],
-        "description": "180% Damage. 3 Afterglow. On Ravage, move to hand."
+        "description": "180% Damage. 3 Afterglow. On Ravage by allies, move to hand."
       },
       {
         "variant_id": "c_30075_srt4_epiphany_3",
@@ -8141,7 +8397,7 @@
           "Unique",
           "Initiation"
         ],
-        "description": "[Unique] [Initiation] Create 2 Homing Laser L. On Ravage, create 2 Homing Laser L."
+        "description": "[Unique] [Initiation] Create 2 Homing Laser L. On Ravage by allies, create 2 Homing Laser L."
       },
       {
         "variant_id": "c_30075_uni2_epiphany_4",
@@ -8284,7 +8540,7 @@
           "Unique",
           "Opener"
         ],
-        "description": "[Unique] [Opener] Exhaust all Basic Attack Cards. Create 1 of each Rhythm: Arpeggio in Draw Pile."
+        "description": "[Unique] [Opener] Exhaust all Basic Attack Cards. Create 1 of each Rhythm: Arpeggio of this unit in Draw Pile."
       }
     ]
   },
@@ -8631,7 +8887,7 @@
         "cost": 5,
         "card_type": "Attack",
         "tags": [],
-        "description": "150% Defense-Based Damage for each Cost of this card. When a card is Exhausted, randomly change Cost of this card from. 1 - 9."
+        "description": "150% Defense-Based Damage for each Cost of this card. When a card is Exhausted, randomly change Cost of this card from 1 - 9."
       }
     ]
   },

@@ -59,7 +59,7 @@
         "modifiers": [],
         "allowed_classes": [],
         "tags": [],
-        "description": "+30% Damage Amount for each Lux Engraving"
+        "description": "+30% Damage Amount for each Lux Engraving of this unit"
       },
       {
         "engraving_id": "pe_0005",
@@ -81,7 +81,7 @@
           "Psionic"
         ],
         "tags": [],
-        "description": "If a card was Exhausted this turn, 1 Agony equal to of each Lux Engraving"
+        "description": "If a card was Exhausted this turn, 1 Agony for each Lux Engraving of this unit"
       },
       {
         "engraving_id": "pe_0007",
@@ -99,7 +99,7 @@
         "modifiers": [],
         "allowed_classes": [],
         "tags": [],
-        "description": "When a card is Discarded this turn, +50% Damage Amount for each Umbra Engraving"
+        "description": "When a card is Discarded through an effect this turn, +50% Damage Amount for each Umbra Engraving of this unit"
       },
       {
         "engraving_id": "pe_0009",
@@ -108,7 +108,7 @@
         "modifiers": [],
         "allowed_classes": [],
         "tags": [],
-        "description": "+30% Damage Amount for each Umbra Engraving"
+        "description": "+30% Damage Amount for each Umbra Engraving of this unit"
       },
       {
         "engraving_id": "pe_0010",
@@ -173,7 +173,7 @@
           "Psionic"
         ],
         "tags": [],
-        "description": "For each Umbra Engraving, create Overload in Discard Pile, then +50% Damage Amount for each created"
+        "description": "For each Umbra Engraving of this unit, create Overload in Discard Pile, then +50% Damage Amount for each created"
       },
       {
         "engraving_id": "pe_0016",
@@ -182,7 +182,7 @@
         "modifiers": [],
         "allowed_classes": [],
         "tags": [],
-        "description": "1 Counterattack for each Lux Engraving"
+        "description": "1 Counterattack for each Lux Engraving of this unit"
       },
       {
         "engraving_id": "pe_0017",
@@ -191,7 +191,7 @@
         "modifiers": [],
         "allowed_classes": [],
         "tags": [],
-        "description": "1 Agony on all enemies for each Lux Engraving"
+        "description": "1 Agony on all enemies for each Lux Engraving of this unit"
       },
       {
         "engraving_id": "pe_0018",
@@ -231,7 +231,7 @@
           "Psionic"
         ],
         "tags": [],
-        "description": "1 Agony on all enemies for each Umbra Engraving"
+        "description": "1 Agony on all enemies for each Umbra Engraving of this unit"
       },
       {
         "engraving_id": "pe_0022",
@@ -257,7 +257,7 @@
           "Vanguard"
         ],
         "tags": [],
-        "description": "2 Counter Surge, and gain additional Counter Surge for each Lux Engraving"
+        "description": "2 Counter Surge, and gain additional Counter Surge for each Lux Engraving of this unit"
       },
       {
         "engraving_id": "pe_0024",
@@ -269,7 +269,7 @@
           "Vanguard"
         ],
         "tags": [],
-        "description": "Increase Shield Gain Amount by 20% for each Lux Engraving"
+        "description": "Increase Shield Gain Amount by 20% for each Lux Engraving of this unit"
       },
       {
         "engraving_id": "pe_0025",
@@ -281,7 +281,7 @@
           "Ranger"
         ],
         "tags": [],
-        "description": "For each Lux Engraving, 1 Mark to random enemies"
+        "description": "1 Mark on random enemies for each Lux Engraving of this unit"
       },
       {
         "engraving_id": "pe_0026",
@@ -337,7 +337,7 @@
           "Controller"
         ],
         "tags": [],
-        "description": "Lux Engraving 5: 3 Vulnerable to this unit, then Draw 3"
+        "description": "Lux Engraving 5: 3 Vulnerable to allies, then Draw 3"
       },
       {
         "engraving_id": "pe_0030",
@@ -365,7 +365,7 @@
           "Controller"
         ],
         "tags": [],
-        "description": "Gain 1 Blessing of Light for each Lux Engraving"
+        "description": "Gain 1 Blessing of Light for each Lux Engraving of this unit"
       },
       {
         "engraving_id": "pe_0032",
@@ -376,7 +376,7 @@
           "Ranger"
         ],
         "tags": [],
-        "description": "When an Attack Card is Drawn, 1 Resonance to all enemies for each Umbra Engraving"
+        "description": "When an Attack Card is Drawn, 1 Resonance to all enemies for each Umbra Engraving of this unit"
       },
       {
         "engraving_id": "pe_0033",
@@ -389,7 +389,7 @@
           "Controller"
         ],
         "tags": [],
-        "description": "Discard a random Quietus card for each Umbra Engraving"
+        "description": "Discard a random Quietus card for each Umbra Engraving of this unit"
       },
       {
         "engraving_id": "pe_0034",
@@ -418,7 +418,7 @@
           "Vanguard"
         ],
         "tags": [],
-        "description": "For each Lux Engraving, +15% Damage Amount to ally Attack Cards for 1 turn"
+        "description": "For each Lux Engraving of this unit, +15% Damage Amount to ally Attack Cards for 1 turn"
       },
       {
         "engraving_id": "pe_0036",
@@ -430,7 +430,7 @@
           "Controller"
         ],
         "tags": [],
-        "description": "1 Resonance for each Umbra Engraving"
+        "description": "1 Resonance for each Umbra Engraving of this unit"
       },
       {
         "engraving_id": "pe_0037",

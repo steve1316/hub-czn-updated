@@ -670,7 +670,7 @@
       ],
       "category": "status",
       "definition": {
-        "en": "When Shield is gained through an ability, 80% Defense-Based Damage to a random enemy, 80% Shield, and decrease Metallization by 1."
+        "en": "When Shield is gained through an ally ability, 80% Defense-Based Damage to a random enemy, 80% Shield, and decrease Metallization by 1."
       },
       "seeAlso": []
     },
@@ -726,7 +726,7 @@
       ],
       "category": "status",
       "definition": {
-        "en": "When Hitting with an Attack Card, 40% Fixed Heal. If Health is 50% or higher, +30% Damage Amount dealt by Attack Cards. When the effect is activated, decrease by 1. (max 30 stacks)."
+        "en": "When Hitting with an Attack Card, Fixed Heal 40%. If HP is 50% or higher, +30% Damage Amount dealt by ally Attack Cards. On effect activation, decrease by 1. (max 30 stack(s))."
       },
       "seeAlso": [
         "predation"
@@ -742,7 +742,7 @@
       ],
       "category": "status",
       "definition": {
-        "en": "If in a Voracity state, +80% Damage Amount dealt by Attack Cards. When the effect is activated, decrease by 1."
+        "en": "If in a Voracity state, +80% Damage Amount dealt by ally Attack Cards. On effect activation, decrease by 1."
       },
       "seeAlso": [
         "voracity"
@@ -872,7 +872,7 @@
       ],
       "category": "status",
       "definition": {
-        "en": "At the start of the turn, decrease all Chronicle. Gain Chronal Ascension for each decreased (max 6). When Chronal Ascension is owned, unable to gain Chronicle."
+        "en": "At the start of the turn, decrease all Chronicle. Gain Chronal Ascension for each decreased (max 6). If in a Chronal Ascension state, unable to gain Chronicle."
       },
       "seeAlso": [
         "chronal-ascension"
@@ -888,7 +888,7 @@
       ],
       "category": "status",
       "definition": {
-        "en": "When Rita's Basic or Signature Cards are activated, use Chronal Ascension as Cost. Unable to gain Chronicle for Costs used through Chronal Ascension. At the end of the turn, remove Chronal Ascension."
+        "en": "When a Basic or Signature Card of this unit is activated, use Chronal Ascension as Cost. Unable to gain Chronicle for Costs used through Chronal Ascension. At the end of the turn, remove Chronal Ascension."
       },
       "seeAlso": [
         "chronicle"
@@ -932,7 +932,7 @@
       ],
       "category": "status",
       "definition": {
-        "en": "When hitting or putting a target in a Ravage state, deal +30% Damage for each stack of Ember the target has (up to 5 stacks). Upon activation, an Ember is removed."
+        "en": "When the target is attacked while in a Ravage state or when they are inflicted with Ravage, +30% Damage Amount taken for each Ember in possession, and on effect activation, remove Ember (max 5 stacks)."
       },
       "seeAlso": []
     },
@@ -976,7 +976,7 @@
       ],
       "category": "status",
       "definition": {
-        "en": "When an Attack Card other than a Bind card is activated by allies on a target in a Cursed Shackles state, gain 1 Will-O'-Wisp for each Hit Count. When applied to a different target, remove Cursed Shackles."
+        "en": "When the target is attacked through an Attack Card other than a Bind card, 1 Will-O'-Wisp to Chizuru. When applied to a different target, remove Cursed Shackles."
       },
       "seeAlso": [
         "will-o-wisp"
@@ -1009,7 +1009,7 @@
       ],
       "category": "status",
       "definition": {
-        "en": "+1 to Tenacity Damage of Attack Cards, and +100% Damage Amount against enemies in a Ravage state and enemies without Tenacity. On effect activation, decrease Afterglow by 1."
+        "en": "+1 to Tenacity Damage of Attack Cards, and +100% Damage Amount to this unit against enemies in a Ravage state and enemies without Tenacity. On effect activation, decrease Afterglow by 1."
       },
       "seeAlso": []
     },
@@ -1524,7 +1524,7 @@
       "aliases": [],
       "category": "mechanic",
       "definition": {
-        "en": "At the start of the turn, move this card to hand and place it on the leftmost side of the hand. If Light, Dark, and Bind are the only cards remaining in hand, coalesce the Light, Dark, and Sword Tassel cards into the Equilux card."
+        "en": "At the start of the turn, this card moves to hand and is placed in the leftmost position in hand. If Light, Dark, and Bind are the only cards in hand, coalesce the Light, Dark, and Sword Tassel into the Equilux card."
       },
       "seeAlso": [
         "dark"
@@ -1538,7 +1538,7 @@
       "aliases": [],
       "category": "mechanic",
       "definition": {
-        "en": "At the start of the turn, move this card to hand and place it on the rightmost side of the hand. If Light, Dark, and Bind are the only cards remaining in hand, coalesce the Light, Dark, and Sword Tassel cards into the Equilux card."
+        "en": "At the start of the turn, this card moves to hand and is placed in the rightmost position in hand. If Light, Dark, and Bind are the only cards in hand, coalesce the Light, Dark, and Sword Tassel into the Equilux card."
       },
       "seeAlso": [
         "light"

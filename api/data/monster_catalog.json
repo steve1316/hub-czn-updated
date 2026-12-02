@@ -1225,6 +1225,20 @@
     "has_weak": false
   },
   {
+    "id": "3000534_01",
+    "name": "Shavrakhar",
+    "def": 47,
+    "dmg_decrease": 0.5035,
+    "has_weak": false
+  },
+  {
+    "id": "3000568_01",
+    "name": "Shavrakhar's Grudge",
+    "def": 47,
+    "dmg_decrease": 0.5035,
+    "has_weak": false
+  },
+  {
     "id": "1001004_01",
     "name": "Shell Bug",
     "def": 47,
@@ -1517,6 +1531,13 @@
     "def": 47,
     "dmg_decrease": 0.5035,
     "has_weak": false
+  },
+  {
+    "id": "3000535_01",
+    "name": "Waltraute",
+    "def": 47,
+    "dmg_decrease": 0.5035,
+    "has_weak": true
   },
   {
     "id": "3000486_01",
@@ -1829,6 +1850,13 @@
   {
     "id": "3000247_02",
     "name": "Senior Vassal",
+    "def": 49,
+    "dmg_decrease": 0.5011,
+    "has_weak": false
+  },
+  {
+    "id": "3000568_02",
+    "name": "Shavrakhar's Grudge",
     "def": 49,
     "dmg_decrease": 0.5011,
     "has_weak": false
@@ -2394,6 +2422,13 @@
     "has_weak": true
   },
   {
+    "id": "3000568_10",
+    "name": "Shavrakhar's Grudge",
+    "def": 68,
+    "dmg_decrease": 0.4804,
+    "has_weak": true
+  },
+  {
     "id": "1005008_10",
     "name": "Spirit Kefox",
     "def": 68,
@@ -2413,6 +2448,13 @@
     "def": 68,
     "dmg_decrease": 0.4804,
     "has_weak": false
+  },
+  {
+    "id": "3000534_10",
+    "name": "Waltraute",
+    "def": 68,
+    "dmg_decrease": 0.4804,
+    "has_weak": true
   },
   {
     "id": "3000439_10",
@@ -2513,6 +2555,13 @@
     "has_weak": true
   },
   {
+    "id": "3000568_11",
+    "name": "Shavrakhar's Grudge",
+    "def": 73,
+    "dmg_decrease": 0.4753,
+    "has_weak": true
+  },
+  {
     "id": "1001025_11",
     "name": "Single-edged Reptatus",
     "def": 73,
@@ -2534,6 +2583,13 @@
     "has_weak": false
   },
   {
+    "id": "3000534_11",
+    "name": "Waltraute",
+    "def": 73,
+    "dmg_decrease": 0.4753,
+    "has_weak": true
+  },
+  {
     "id": "3000439_11",
     "name": "Woman Within the Fog",
     "def": 73,
@@ -2553,6 +2609,13 @@
     "def": 74,
     "dmg_decrease": 0.4743,
     "has_weak": false
+  },
+  {
+    "id": "3000534_12",
+    "name": "Waltraute",
+    "def": 74,
+    "dmg_decrease": 0.4743,
+    "has_weak": true
   },
   {
     "id": "1003006_20",
@@ -3346,6 +3409,13 @@
     "has_weak": true
   },
   {
+    "id": "3000544_80",
+    "name": "Brainwashed Xera Empire Footsoldier",
+    "def": 239,
+    "dmg_decrease": 0.3597,
+    "has_weak": true
+  },
+  {
     "id": "3000441_80",
     "name": "Broken Dream Shard",
     "def": 239,
@@ -3883,6 +3953,13 @@
     "def": 239,
     "dmg_decrease": 0.3597,
     "has_weak": false
+  },
+  {
+    "id": "3000535_80",
+    "name": "Waltraute",
+    "def": 239,
+    "dmg_decrease": 0.3597,
+    "has_weak": true
   },
   {
     "id": "1006013_80",
@@ -4475,6 +4552,20 @@
   {
     "id": "2900004_f_01_99",
     "name": "디알로스 팔(앞쪽, 샌드박스전용)",
+    "def": 258,
+    "dmg_decrease": 0.3509,
+    "has_weak": false
+  },
+  {
+    "id": "3000568_99",
+    "name": "발트라우테 기믹 몬스터",
+    "def": 258,
+    "dmg_decrease": 0.3509,
+    "has_weak": false
+  },
+  {
+    "id": "3000535_99",
+    "name": "발트라우테(스탠스)",
     "def": 258,
     "dmg_decrease": 0.3509,
     "has_weak": false
