@@ -97,7 +97,7 @@ _DURING_VALUE = re.compile(r"#during_ev_(\d+)_(\d+)#")
 _STATUS_VALUE = re.compile(r"#cs_ev_(\d+)_(\d+)#")
 
 # Tokens that name something rather than carry a value. The table words this the same way throughout.
-_NAMED_TOKENS = {"#own_char#": "the assigned Combatant", "#match_comb_char#": "the assigned Combatant"}
+_NAMED_TOKENS = {token: "the assigned Combatant" for token in ("#own_char#", "#match_comb_char#")}
 
 # Anything still fenced in hashes after all that has no value to read from, so it needs a human.
 _ANY_TOKEN = re.compile(r"#[^#\s]+#")
@@ -163,8 +163,10 @@ def resolve_ego_description(description: str, card: dict, output_dir: Path) -> t
 
     def status_value(match: re.Match) -> str:
         index, slot = int(match.group(1)), int(match.group(2))
-        statuses = _ID_TOKEN.findall(linked[index].get("link_cs_id", "")) if index < len(linked) else []
-        status = table_by_id(PARTNER_STATUS_TABLE, output_dir).get(statuses[0], {}) if statuses else {}
+        if index >= len(linked):
+            return match.group(0)
+        status_ids = _ID_TOKEN.findall(linked[index].get("link_cs_id", ""))
+        status = table_by_id(PARTNER_STATUS_TABLE, output_dir).get(status_ids[0], {}) if status_ids else {}
         status_effects = _ID_TOKEN.findall(status.get("link_skill_eff_id", ""))
         if slot >= len(status_effects):
             return match.group(0)
