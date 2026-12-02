@@ -216,7 +216,7 @@ def test_a_during_effect_value_is_read_from_the_cards_own_effect():
     # Eunie's ego reads "#during_ev_0_0# Ammo Transfer", which is the during-effect of her card's
     # first linked effect. Leaving it unresolved would put the raw token in front of the user.
     entry, _ = extract_partner.extract(OUTPUT_DIR, 30114)
-    assert "1 Ammo Transfer for each defeated" in entry["ego_desc"]
+    assert "1 Ammo Transfer to the assigned Combatant for each defeated" in entry["ego_desc"]
     assert "#" not in entry["ego_desc"]
 
 
@@ -242,5 +242,5 @@ def test_licinia_renders_back_to_her_in_game_numbers_at_e0():
     for name, values in entry["values"].items():
         rendered = rendered.replace("{" + name + "}", str(values[0]))
     assert "Attack by 16%." in rendered
-    assert "+10% to Critical Chance" in rendered
+    assert "+10% Critical Chance to the assigned Combatant" in rendered
     assert "by 4% (max 4 stacks)" in rendered
