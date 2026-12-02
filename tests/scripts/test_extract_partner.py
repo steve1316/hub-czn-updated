@@ -221,6 +221,15 @@ def test_a_during_effect_value_is_read_from_the_cards_own_effect():
 
 
 @needs_client
+def test_a_status_value_is_read_from_the_status_the_card_applies():
+    # Edelyn's ego reads "#match_comb_char#'s ... by #cs_ev_0_0#%". The 50 lives on the status her card's first effect
+    # applies, not on the card effect itself, and the combatant token reads like `#own_char#`.
+    entry, unfilled = extract_partner.extract(OUTPUT_DIR, 30139)
+    assert entry["ego_desc"] == "Increase Damage Amount of the assigned Combatant's Justice Attack Cards by 50% for 3 turn(s)"
+    assert "ego_desc" not in unfilled
+
+
+@needs_client
 def test_licinia_is_reproduced_from_the_client():
     # Licinia was written by hand from the game. Deriving her again and landing on the same words is
     # the check that the markup stripping, the clause ordering and the ego values are all right.
