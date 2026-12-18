@@ -909,15 +909,21 @@ class _GuideBuilder:
 
         Returns:
             The potentials block followed by any extra legend lines as prose, and the cells it did not use. No blocks and the
-            whole band when there is no legend. The tree is the picture in the legend's panel, on its row or the one above.
+            whole band when there is neither a legend nor ego notes under a potentials heading. The tree is the picture in the
+            legend's panel, on its row or the one above. With no legend it is the picture in the panel before the ego notes, on their rows.
         """
         legend = next((cell for cell in band if _LEGEND.match(cell.text)), None)
-        if legend is None:
-            return [], band
-        tree = next((cell for cell in band if cell.images and _panel_index(cell.col) == _panel_index(legend.col) and legend.row - 1 <= cell.row <= legend.row), None)
         ego = next((cell for cell in band if _EGO_LEVEL.search(cell.text)), None)
+        if legend is not None:
+            anchor, panel = legend, _panel_index(legend.col)
+        elif ego is not None and any(_is_label_row([cell.text]) and _POTENTIALS_HEADING.search(cell.text) for cell in band):
+            # A tab written before its colour legend still has its tree beside the ego notes.
+            anchor, panel = ego, _panel_index(ego.col) - 1
+        else:
+            return [], band
+        tree = next((cell for cell in band if cell.images and _panel_index(cell.col) == panel and anchor.row - 1 <= cell.row <= anchor.row), None)
         colours, extra = [], []
-        for line in legend.text.split("\n"):
+        for line in (legend.text if legend else "").split("\n"):
             if match := _LEGEND_LINE.match(line):
                 colours.append({"colour": match.group(1).lower(), "text": self._text(match.group(2))})
             elif line.strip():

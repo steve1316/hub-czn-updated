@@ -136,18 +136,6 @@
           "body": {
             "en": "Dahlia is forced to self consume Rendezvous because 6/6 Versions of\nBlast Bouquet, Bloom Booster are Attack Cards\nThere is no Exhaust Version of Blast Bouquet so your setup for\nBE:FM + Wildflower 5, takes a long time, and can't be shortcut\nThere is little to no Utility in Dahlia's entire kit besides for Rendez-Vous\nShe is just another Bind Scaling Nuker\nPromise LUV and VOW have the same reused Animation\nLike there was potential to be had, but she just stays one note, and its saddening\nDahlia's Signature partner is purely self damage buffing through Gen Multi\n(Tiny bit of Teamwide, Mono Justice Crt Dmg)\nWhy can't Edelyn's Ego Skill buff the entire team, even at lower multiplier"
           }
-        },
-        {
-          "type": "heading",
-          "text": {
-            "en": "Ego Manifestation"
-          }
-        },
-        {
-          "type": "prose",
-          "body": {
-            "en": "E1:\nLittle bit more damage on Promise VOW\nE2:\n10% Crit CC and new build variety for Promise LUV\nE3:\nMeh\nE4:\nLittle bit of dmg boost\nE5:\nPotentials don't do much\nE6:\nFinal Dmg 50% and 35% Crt Dmg to Justice Ally Atk cards is wild"
-          }
         }
       ]
     },
@@ -931,8 +919,55 @@
       "title": {
         "en": "Potentials & Ego"
       },
-      "blocks": [],
-      "missing": true
+      "blocks": [
+        {
+          "type": "potentials",
+          "image": null,
+          "treeImage": "dahlia-tree.webp",
+          "coloured": false,
+          "legend": [],
+          "ego": [
+            {
+              "level": 1,
+              "text": {
+                "en": "Little bit more damage on Promise VOW"
+              }
+            },
+            {
+              "level": 2,
+              "text": {
+                "en": "10% Crit CC and new build variety for Promise LUV"
+              },
+              "bold": true
+            },
+            {
+              "level": 3,
+              "text": {
+                "en": "Meh"
+              }
+            },
+            {
+              "level": 4,
+              "text": {
+                "en": "Little bit of dmg boost"
+              }
+            },
+            {
+              "level": 5,
+              "text": {
+                "en": "Potentials don't do much"
+              }
+            },
+            {
+              "level": 6,
+              "text": {
+                "en": "Final Dmg 50% and 35% Crt Dmg to Justice Ally Atk cards is wild"
+              },
+              "bold": true
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "card-ratings",
