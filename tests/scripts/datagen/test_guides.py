@@ -560,6 +560,12 @@ def test_ego_level_lines_without_a_potentials_heading_stay_prose():
     assert [block["type"] for block in section["blocks"]] == ["prose"]
 
 
+def test_a_row_of_stray_marks_splits_bands():
+    # Blazebell!H32 holds a lone backslash between the ego notes and the card ratings, which must not join them into one band.
+    grid = _grid(_cell(29, 2, "Potentials"), _cell(30, 7, EGO), _cell(31, 7, "\\"), _cell(32, 2, "Card ratings"))
+    assert [[cell.ref for cell in band] for band in guides._bands(grid)] == [["C30", "H31"], ["C33"]]
+
+
 def test_potentials_legend_keeps_other_wording_and_extra_lines():
     legend = "Purple: Main Identity Boost\nGold: QOL\nBlue: Irrelevant usually\nNothing is THAT important"
     [section], _ = _builder().sections(_potentials_grid(legend=legend))

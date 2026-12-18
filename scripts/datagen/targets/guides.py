@@ -1904,11 +1904,13 @@ def _bands(grid: dict[tuple[int, int], Cell]) -> list[list[Cell]]:
         grid: The tab's cells.
 
     Returns:
-        Each band's cells, in sheet order. The first band is dropped when it is only the sheet's "Glossary Link" header.
+        Each band's cells, in sheet order. The first band is dropped when it is only the sheet's "Glossary Link" header. A row
+        of stray marks, such as a lone backslash, counts as empty and is left out.
     """
+    marked_rows = {row for row, _ in grid} - {row for (row, _), cell in grid.items() if cell.images or re.search(r"\w", cell.text)}
     bands: list[list[Cell]] = []
     previous = None
-    for key in sorted(grid):
+    for key in (key for key in sorted(grid) if key[0] not in marked_rows):
         row = key[0]
         if previous is None or row > previous + 1:
             bands.append([])

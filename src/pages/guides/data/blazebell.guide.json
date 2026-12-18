@@ -1267,7 +1267,15 @@
               "bold": true
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "card-ratings",
+      "title": {
+        "en": "Card Ratings"
+      },
+      "blocks": [
         {
           "type": "card-list",
           "items": [
@@ -1281,12 +1289,6 @@
               "rating": "4/5"
             }
           ]
-        },
-        {
-          "type": "prose",
-          "body": {
-            "en": "\\"
-          }
         },
         {
           "type": "card-list",
@@ -1525,14 +1527,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "card-ratings",
-      "title": {
-        "en": "Card Ratings"
-      },
-      "blocks": [],
-      "missing": true
     },
     {
       "id": "teams",
