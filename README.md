@@ -33,7 +33,32 @@ It starts the Python sidecar and the app together, and stops the sidecar when yo
 
 ## Changelog
 
-### 2026-10-27
+<details>
+<summary><b>2026-12-17</b></summary>
+
+- Added `Dahlia` and her partner `Edelyn`.
+- Game data is refreshed from the December 1 client, with the update's new divine epiphanies,
+  banners, monsters and reworded card text.
+- `Edelyn`'s ego text now shows its real values instead of raw placeholders.
+- `Guides` are refreshed from the community sheet and add guides for `Dahlia` and `Blazebell`, with
+  their card ratings and potentials trees.
+- Guide card epiphanies that the new client's wording had broken show up again, and a few wrong
+  epiphany badges on older guides are fixed.
+
+</details>
+
+<details>
+<summary><b>2026-11-12</b></summary>
+
+- Added `Blazebell` and her partner `Vivian`.
+- Game data is refreshed from the November 11 client.
+- `Blazebell` cards that show a turn count now display it in the `Deck Builder` and `Encyclopedia`.
+- The `Rossweisse`, `Rita` and `Olga` guides are refreshed from the community sheet.
+
+</details>
+
+<details>
+<summary><b>2026-10-27</b></summary>
 
 - The installed app starts much faster. Its background service now ships as a folder of files
   instead of one large exe that had to unpack itself on every launch.
@@ -49,7 +74,10 @@ It starts the Python sidecar and the app together, and stops the sidecar when yo
 - `Setup` no longer warns about a stuck redirect while a capture is running, since the capture needs
   that redirect.
 
-### 2026-10-26
+</details>
+
+<details>
+<summary><b>2026-10-26</b></summary>
 
 - The `Simulator` and `Battle History` are merged into one `Battles` page. It shares the current
   enemy, lists recent enemies, and can simulate against any past battle's enemy.
@@ -69,7 +97,10 @@ It starts the Python sidecar and the app together, and stops the sidecar when yo
 - `Guides` get search and sort, decks open straight in the `Deck Builder`, and rated sheet tables
   such as `Desire Synergy` show as tables with a rating on each row.
 
-### 2026-10-25
+</details>
+
+<details>
+<summary><b>2026-10-25</b></summary>
 
 - Added `Rossweisse` and her partner `Sig`, along with the `Veiled Radiance` and
   `Snowflake of Our First Meeting` sets.
@@ -102,7 +133,10 @@ It starts the Python sidecar and the app together, and stops the sidecar when yo
   original picture.
 - mitmproxy and Brotli are pinned to patched versions.
 
-### 2026-10-24
+</details>
+
+<details>
+<summary><b>2026-10-24</b></summary>
 
 - The `Deck Builder` now covers every released character with the game's own card text and art.
 - The `Deck Builder`, `Encyclopedia`, gear presets and monster lists are now generated from the
@@ -111,7 +145,10 @@ It starts the Python sidecar and the app together, and stops the sidecar when yo
 - Saved decks keep their cards, apart from 37 epiphanies and 5 tutorial items that are no longer in
   the game.
 
-### 2026-09-05
+</details>
+
+<details>
+<summary><b>2026-09-05</b></summary>
 
 - Capture now stops with a clear message when a redirect left behind by a crashed run is still in
   place, and points you at `Setup` to remove it. Before this it started anyway and captured nothing.
@@ -126,7 +163,10 @@ It starts the Python sidecar and the app together, and stops the sidecar when yo
 - Set data is now checked against the game's own files, the same way character data is, and a
   capture holding a set the app does not know now says so instead of failing quietly.
 
-### 2026-09-03
+</details>
+
+<details>
+<summary><b>2026-09-03</b></summary>
 
 - The certificate is now trusted only while a capture is running and untrusted again the moment it
   stops, so nothing is left behind on your machine between sessions.
@@ -149,7 +189,10 @@ It starts the Python sidecar and the app together, and stops the sidecar when yo
 - Releases are now built and published from GitHub, and the app checks this fork for updates instead
   of the project it was forked from.
 
-### 2026-09-02
+</details>
+
+<details>
+<summary><b>2026-09-02</b></summary>
 
 - Forked from upstream `v0.4.6`.
 - The CA is now installed for your Windows account only, instead of for every account on the PC.
@@ -167,3 +210,5 @@ It starts the Python sidecar and the app together, and stops the sidecar when yo
   can no longer drive it while it is running as administrator.
 - The endpoint that could run an elevated `pip install` has been removed.
 - Captured account data is excluded from git instead of sitting untracked in the repo.
+
+</details>
