@@ -125,7 +125,7 @@
                 "level": 0,
                 "name": "Experienced Strike",
                 "text": {
-                  "en": "140% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of Exhaust cards by 20% for 1 turn."
+                  "en": "140% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of ally Exhaust cards by 20% for 1 turn."
                 }
               },
               "extra": {
@@ -197,7 +197,7 @@
               "name": "Impulse",
               "cost": 1,
               "text": {
-                "en": "Has a low chance for unexpected results to occur on use."
+                "en": "When used, there is a small chance for an unexpected result to occur."
               }
             },
             {
@@ -283,7 +283,7 @@
                 "level": 5,
                 "name": "Hew (Ambush)",
                 "text": {
-                  "en": "[Unique] [Initiation] [Exhaust] [Retain] 400% Defense-Based Damage. On ally Counterattack, proc this card. Incinerate: Create 1 Hew (Ambush) Lv. 1."
+                  "en": "[Unique] [Initiation] [Exhaust] [Retain] 400% Defense-Based Damage. On Counterattack by allies, proc this card. Incinerate: Create 1 Hew (Ambush) Lv. 1."
                 }
               }
             },
@@ -371,7 +371,7 @@
                 "level": 5,
                 "name": "Counterblade V",
                 "text": {
-                  "en": "[Unique] At the start of the turn, proc the Hew card in hand 1 times."
+                  "en": "[Unique] At the start of the turn, proc Hew in hand 1 times."
                 }
               }
             },
@@ -447,7 +447,7 @@
                 "level": 5,
                 "name": "Counterblade V",
                 "text": {
-                  "en": "[Unique] At the start of the turn, proc the Hew card in hand 1 times."
+                  "en": "[Unique] At the start of the turn, proc Hew in hand 1 times."
                 }
               }
             },
@@ -801,7 +801,7 @@
               "name": "Impulse",
               "cost": 1,
               "text": {
-                "en": "Has a low chance for unexpected results to occur on use."
+                "en": "When used, there is a small chance for an unexpected result to occur."
               }
             },
             {
@@ -812,7 +812,7 @@
                 "level": 1,
                 "name": "Experienced Strike I",
                 "text": {
-                  "en": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of Exhaust cards by 30% for 1 turn."
+                  "en": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of ally Exhaust cards by 30% for 1 turn."
                 }
               }
             },

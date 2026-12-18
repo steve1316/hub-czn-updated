@@ -55,7 +55,7 @@
                 "level": 0,
                 "name": "Big Game Ranger",
                 "text": {
-                  "en": "[Unique] [Lead] On Hit, 2 Zero In."
+                  "en": "[Unique] [Lead] On Hit by allies, 2 Zero In."
                 }
               }
             }
@@ -238,7 +238,7 @@
                 "level": 2,
                 "name": "Big Game Ranger II",
                 "text": {
-                  "en": "[Unique] [Initiation] Draw 2. On Hit, 2 Zero In."
+                  "en": "[Unique] [Initiation] Draw 2. On Hit by allies, 2 Zero In."
                 }
               }
             },
@@ -247,7 +247,7 @@
               "name": "Vortex Arrow",
               "cost": 1,
               "text": {
-                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards)."
+                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards)."
               }
             }
           ]
@@ -379,7 +379,7 @@
                 "level": 4,
                 "name": "Big Game Ranger IV",
                 "text": {
-                  "en": "[Unique] [Lead] When a harmful effect is applied through an ability, 5 Zero In."
+                  "en": "[Unique] [Lead] When a harmful effect is applied through an ally ability, 5 Zero In."
                 }
               }
             },
@@ -388,7 +388,7 @@
               "name": "Vortex Arrow",
               "cost": 1,
               "text": {
-                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards)."
+                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards)."
               }
             }
           ]
@@ -526,7 +526,7 @@
                 "level": 2,
                 "name": "Big Game Ranger II",
                 "text": {
-                  "en": "[Unique] [Initiation] Draw 2. On Hit, 2 Zero In."
+                  "en": "[Unique] [Initiation] Draw 2. On Hit by allies, 2 Zero In."
                 }
               }
             },
@@ -535,7 +535,7 @@
               "name": "Vortex Arrow",
               "cost": 1,
               "text": {
-                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards)."
+                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards)."
               }
             }
           ]
@@ -654,7 +654,7 @@
                 "level": 2,
                 "name": "Big Game Ranger II",
                 "text": {
-                  "en": "[Unique] [Initiation] Draw 2. On Hit, 2 Zero In."
+                  "en": "[Unique] [Initiation] Draw 2. On Hit by allies, 2 Zero In."
                 }
               }
             },
@@ -663,7 +663,7 @@
               "name": "Vortex Arrow",
               "cost": 1,
               "text": {
-                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards)."
+                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards)."
               }
             },
             {
@@ -824,7 +824,7 @@
                 "level": 2,
                 "name": "Big Game Ranger II",
                 "text": {
-                  "en": "[Unique] [Initiation] Draw 2. On Hit, 2 Zero In."
+                  "en": "[Unique] [Initiation] Draw 2. On Hit by allies, 2 Zero In."
                 }
               }
             },
@@ -833,7 +833,7 @@
               "name": "Vortex Arrow",
               "cost": 1,
               "text": {
-                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards)."
+                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards)."
               }
             }
           ]
@@ -959,7 +959,7 @@
                 "level": 2,
                 "name": "Big Game Ranger II",
                 "text": {
-                  "en": "[Unique] [Initiation] Draw 2. On Hit, 2 Zero In."
+                  "en": "[Unique] [Initiation] Draw 2. On Hit by allies, 2 Zero In."
                 }
               }
             },
@@ -968,7 +968,7 @@
               "name": "Vortex Arrow",
               "cost": 1,
               "text": {
-                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards)."
+                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards)."
               }
             }
           ]
@@ -1045,7 +1045,7 @@
                 "level": 5,
                 "name": "Draw & Release V",
                 "text": {
-                  "en": "Increase Damage Amount of the next Attack Card of this unit by 30% for each card Drawn through an ability this turn (max 300%)."
+                  "en": "Increase Damage Amount of the next Attack Card of this unit by 30% for each card Drawn through an ally ability this turn (max 300%)."
                 }
               },
               "extra": {
@@ -1083,7 +1083,7 @@
                 "level": 1,
                 "name": "Big Game Ranger I",
                 "text": {
-                  "en": "[Unique] [Lead] On Hit, 3 Zero In."
+                  "en": "[Unique] [Lead] On Hit by allies, 3 Zero In."
                 }
               }
             },
@@ -1092,7 +1092,7 @@
               "name": "Vortex Arrow",
               "cost": 1,
               "text": {
-                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards)."
+                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards)."
               }
             },
             {
@@ -1232,7 +1232,7 @@
                 "level": 2,
                 "name": "Big Game Ranger II",
                 "text": {
-                  "en": "[Unique] [Initiation] Draw 2. On Hit, 2 Zero In."
+                  "en": "[Unique] [Initiation] Draw 2. On Hit by allies, 2 Zero In."
                 }
               }
             },
@@ -1241,7 +1241,7 @@
               "name": "Vortex Arrow",
               "cost": 1,
               "text": {
-                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards)."
+                "en": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards)."
               }
             }
           ]
@@ -1632,7 +1632,7 @@
                 "level": 4,
                 "name": "Quiver Reload IV",
                 "text": {
-                  "en": "[Unique] [Lead] Create 2 Homing Arrow in Draw Pile. When an enemy is defeated, create 2 Homing Arrow in Draw Pile (5 time(s) per turn)."
+                  "en": "[Unique] [Lead] Create 2 Homing Arrow in Draw Pile. When an enemy is defeated by allies, create 2 Homing Arrow in Draw Pile (5 time(s) per turn)."
                 }
               }
             },

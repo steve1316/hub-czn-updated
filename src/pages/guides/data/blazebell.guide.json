@@ -1,0 +1,1834 @@
+{
+  "charResId": 30136,
+  "name": "Blazebell",
+  "source": {
+    "url": "https://docs.google.com/spreadsheets/d/1-KkQUFrjD_2Un3zMDmypCwZFVF5VmowswqYdLt9MOw8/edit?gid=1074123737#gid=1074123737",
+    "label": {
+      "en": "Sproot's Nightmare (community sheet)"
+    }
+  },
+  "updated": "12/10",
+  "sections": [
+    {
+      "id": "playstyle",
+      "title": {
+        "en": "Playstyle"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": {
+            "en": "Total Dmg buffs possible from Blazebell"
+          }
+        },
+        {
+          "type": "deck",
+          "cards": [
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 0,
+                "name": "Fluttering Embers",
+                "text": {
+                  "en": "Gain 1 AP. Purity: Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni1",
+              "name": "Flametouch",
+              "cost": 1,
+              "epiphany": {
+                "level": 1,
+                "name": "Flametouch I",
+                "text": {
+                  "en": "1 Melting. 250% Defense-Based Damage."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Blazebell: Purity, Blueflame, Melting, Hypermelt"
+          }
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Blazebell is a Mono Justice, AP generator and Multiplicative Dmg Buffer\nPurity: Your entire hand has to be one element (Color) Aka Blue\nBlueflame: Basic card that has Bind (Bind cards stack together in any zone)\nWhen Blueflame Bind reaches 4, create a Fluttering Ember (No Epiphany)\nBlueflame itself is 1/4th of Fluttering Ember\nSo in a sense 0.25 AP and 0.25 Purity Draw\nMelting: Target takes additional 15% Multi Dmg from Justice\nWhen a melting enemy is hit by 3 Justice Atk cards, they gain Hypermelt aswell\nHyper Melt: Target takes additional 15% Multi Dmg from justice"
+          }
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "All buffs assumed will be to Justice Element and they're for all Allies\n40% + 20% + 20% = 80% Mult and 15% +15% = 30% Vulnerable Mult\n10% Crt Dmg Potential\nRelic Powder Snow = +30% Multi and 15% Crt Dmg\nAdd Vivian = +20% Multi + 6% Crit Chance\nE1 +20% Multi\nE2 + 10% Crit Chance all Justice Allies\nE4 + 40% Multi\nE6 +15% Weakness Dmg and +35% Crt Dmg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "decks",
+      "title": {
+        "en": "Decks"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": {
+            "en": "Cycle +1.25 | General Justice Support | AP 6.25 | 180 FM"
+          }
+        },
+        {
+          "type": "deck",
+          "cards": [
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 2,
+                "name": "Fluttering Embers II",
+                "text": {
+                  "en": "Gain 1 AP. Increase Damage Amount of ally Justice Cards by 40% for 1 turn."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 3,
+                "name": "Fluttering Embers III",
+                "text": {
+                  "en": "[Unique] Gain 1 AP. Heal 150%. Purity: Draw 1."
+                }
+              },
+              "extra": {
+                "id": "div_0099",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Gain 1 AP."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni1",
+              "name": "Flametouch",
+              "cost": 1,
+              "epiphany": {
+                "level": 5,
+                "name": "Flametouch V",
+                "text": {
+                  "en": "[Unique] [Initiation] At the start of the turn, 1 Melting to the enemy with the highest HP, then create 1 Blue Flame."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "cost": 0,
+              "epiphany": {
+                "level": 0,
+                "name": "Freyjaen Blessing",
+                "text": {
+                  "en": "Heal 150%. Streak: Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0098",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Reduce Cost of this card by 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni3",
+              "name": "Resonating Flame",
+              "cost": 2
+            },
+            {
+              "cardId": "c_30136_uni4",
+              "name": "Vestige of Flames",
+              "cost": 1,
+              "text": {
+                "en": "[Unique] [Retain] For 1 turn(s), increase Damage Amount of allies by 20% and increase Damage Amount of ally Justice Cards by 20%."
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Blue Flame each turn = 9 (E0)\nAP each turn = 5 + 2.25 = 7.25 -1 = 6.25"
+          }
+        },
+        {
+          "type": "rating-list",
+          "items": [
+            {
+              "label": "Preset Code",
+              "text": {
+                "en": "v6l8cO_iNqfdzwd5bz8N5G72ReVWc5DRSUwT7TQ3x-O0q0SLbhVWiurp6h8s6o2WcJ2brX_LvSUfjCmFDuhLEZKNyTD2lw6fEugypM-9oBpmUo9U_1rcTa-cI_T8v1JupYXtFSHee6GeEIgQeWqv0UEe9l0"
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Cycle +1.75 | Rossweisse Support | AP 6.75 | 180 FM"
+          }
+        },
+        {
+          "type": "deck",
+          "cards": [
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 2,
+                "name": "Fluttering Embers II",
+                "text": {
+                  "en": "Gain 1 AP. Increase Damage Amount of ally Justice Cards by 40% for 1 turn."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 3,
+                "name": "Fluttering Embers III",
+                "text": {
+                  "en": "[Unique] Gain 1 AP. Heal 150%. Purity: Draw 1."
+                }
+              },
+              "extra": {
+                "id": "div_0099",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Gain 1 AP."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni1",
+              "name": "Flametouch",
+              "cost": 1,
+              "epiphany": {
+                "level": 5,
+                "name": "Flametouch V",
+                "text": {
+                  "en": "[Unique] [Initiation] At the start of the turn, 1 Melting to the enemy with the highest HP, then create 1 Blue Flame."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "cost": 0,
+              "epiphany": {
+                "level": 0,
+                "name": "Freyjaen Blessing",
+                "text": {
+                  "en": "Heal 150%. Streak: Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0098",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Reduce Cost of this card by 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni3",
+              "name": "Resonating Flame",
+              "cost": 2
+            },
+            {
+              "cardId": "c_30136_uni4",
+              "name": "Vestige of Flames",
+              "cost": 1,
+              "text": {
+                "en": "[Unique] [Retain] For 1 turn(s), increase Damage Amount of allies by 20% and increase Damage Amount of ally Justice Cards by 20%."
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Blue Flame each turn = 11 (E0)\nAP each turn = 5 + 2.75 = 7.75 -1 = 6.75"
+          }
+        },
+        {
+          "type": "rating-list",
+          "items": [
+            {
+              "label": "Preset Code",
+              "text": {
+                "en": "v6l8cO_iNqfdzwd5bz8N5G72ReVWc5DRSUwT7TQ3x-O0q0SLbhVWiurp6h8s6o2WcJ2brX_LvSUfjCmFDuhLEZKNyTD2lw6fEugypM-9oBpmUo9U_1rcTa-cI_T8v1JupYXtFSHee10kPF0vpbBQvILuitzmGvM"
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Cycle + 1.25 | Dahlia support | AP 6.25 | 180 FM"
+          }
+        },
+        {
+          "type": "deck",
+          "cards": [
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 2,
+                "name": "Fluttering Embers II",
+                "text": {
+                  "en": "Gain 1 AP. Increase Damage Amount of ally Justice Cards by 40% for 1 turn."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 3,
+                "name": "Fluttering Embers III",
+                "text": {
+                  "en": "[Unique] Gain 1 AP. Heal 150%. Purity: Draw 1."
+                }
+              },
+              "extra": {
+                "id": "div_0099",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Gain 1 AP."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni1",
+              "name": "Flametouch",
+              "cost": 1,
+              "epiphany": {
+                "level": 5,
+                "name": "Flametouch V",
+                "text": {
+                  "en": "[Unique] [Initiation] At the start of the turn, 1 Melting to the enemy with the highest HP, then create 1 Blue Flame."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "cost": 0,
+              "epiphany": {
+                "level": 2,
+                "name": "Freyjaen Blessing II",
+                "text": {
+                  "en": "Heal 150%. Increase Damage and Heal Amounts of ally Bind cards by 30% for 1 turn(s)."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni3",
+              "name": "Resonating Flame",
+              "cost": 2
+            },
+            {
+              "cardId": "c_30136_uni4",
+              "name": "Vestige of Flames",
+              "cost": 1,
+              "text": {
+                "en": "[Unique] [Retain] For 1 turn(s), increase Damage Amount of allies by 20% and increase Damage Amount of ally Justice Cards by 20%."
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Blue Flame each turn = 9\nAP each turn = 5 + 2.25 = 7.25\n30% Gen Multi to Dahlia's Bind attacks in exchange for 0.5 AP/Draw"
+          }
+        },
+        {
+          "type": "rating-list",
+          "items": [
+            {
+              "label": "Preset Code",
+              "text": {
+                "en": "v6l8cO_iNqfdzwd5bz8N5G72ReVWc5DRSUwT7TQ3x-O0q0SLbhVWiurp6h8s6o2WcJ2brX_LvSUfjCmFDuhLEZKNyTD2lw6fEugypM-9oBpmUo9U_1rcTT8qGKdsIYklM-vDxSruDK9FJxompCO5xPeq"
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Cycle 0 | Moral? Support? | AP 0 | 160 FM"
+          }
+        },
+        {
+          "type": "deck",
+          "cards": [
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 2,
+                "name": "Fluttering Embers II",
+                "text": {
+                  "en": "Gain 1 AP. Increase Damage Amount of ally Justice Cards by 40% for 1 turn."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni1",
+              "name": "Flametouch",
+              "cost": 1
+            },
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "cost": 0,
+              "epiphany": {
+                "level": 0,
+                "name": "Freyjaen Blessing",
+                "text": {
+                  "en": "Heal 150%. Streak: Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0098",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Reduce Cost of this card by 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "cost": 1,
+              "epiphany": {
+                "level": 0,
+                "name": "Freyjaen Blessing",
+                "text": {
+                  "en": "Heal 150%. Streak: Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_multi_r_spark_nihilum_8",
+                "god": "Nihilum",
+                "text": {
+                  "en": "2 Morale."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "cost": 1,
+              "epiphany": {
+                "level": 0,
+                "name": "Freyjaen Blessing",
+                "text": {
+                  "en": "Heal 150%. Streak: Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_multi_r_spark_nihilum_8",
+                "god": "Nihilum",
+                "text": {
+                  "en": "2 Morale."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni3",
+              "name": "Resonating Flame",
+              "cost": 2
+            },
+            {
+              "cardId": "n_0054",
+              "name": "Gear Bag",
+              "cost": 1,
+              "text": {
+                "en": "[Exhaust] [Combo] Draw 2."
+              }
+            },
+            {
+              "cardId": "n_0054",
+              "name": "Gear Bag",
+              "cost": 1,
+              "text": {
+                "en": "[Exhaust] [Combo] Draw 2."
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "10 Moral\n8 Blue Flame\nPretty cursed"
+          }
+        },
+        {
+          "type": "rating-list",
+          "items": [
+            {
+              "label": "Preset Code",
+              "text": {
+                "en": "v6l8cO_iNqvdzwd5bz8N5G72ReVWc5DRSUwT7TQ3x-O0q0SLbhVWiurp6h8s6o2WcJ2KWTx7sa8S2QyBK4L7TrmGNHCLvlu2MnxDO6XMyHJ7gavEEHwP9JGlO2t08Pl4SuOBOyGiPrM94N8Oc2mmlvkzd4E1HHU5hw1J"
+              }
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "en": "Cycle +3.25 | P1/E1 Alt | AP 6.25 | 180 FM"
+          }
+        },
+        {
+          "type": "deck",
+          "cards": [
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 2,
+                "name": "Fluttering Embers II",
+                "text": {
+                  "en": "Gain 1 AP. Increase Damage Amount of ally Justice Cards by 40% for 1 turn."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 3,
+                "name": "Fluttering Embers III",
+                "text": {
+                  "en": "[Unique] Gain 1 AP. Heal 150%. Purity: Draw 1."
+                }
+              },
+              "extra": {
+                "id": "div_0099",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Gain 1 AP."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni1",
+              "name": "Flametouch",
+              "cost": 1,
+              "epiphany": {
+                "level": 5,
+                "name": "Flametouch V",
+                "text": {
+                  "en": "[Unique] [Initiation] At the start of the turn, 1 Melting to the enemy with the highest HP, then create 1 Blue Flame."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "cost": 1,
+              "epiphany": {
+                "level": 0,
+                "name": "Freyjaen Blessing",
+                "text": {
+                  "en": "Heal 150%. Streak: Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni3",
+              "name": "Resonating Flame",
+              "cost": 2
+            },
+            {
+              "cardId": "c_30136_uni4",
+              "name": "Vestige of Flames",
+              "cost": 1,
+              "text": {
+                "en": "[Unique] [Retain] For 1 turn(s), increase Damage Amount of allies by 20% and increase Damage Amount of ally Justice Cards by 20%."
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Blue Flame each turn = 13 (E1/P1)\nAP each turn = 5 + 3.25 = 8.25 - 2 = 6.25\nFreyjaen can be Draw 2, or -1 Cost, up to your team needs"
+          }
+        },
+        {
+          "type": "rating-list",
+          "items": [
+            {
+              "label": "Preset Code",
+              "text": {
+                "en": "v6l8cO_iNqfdzwd5bz8N5G72ReVWc5DRSUwT7TQ3x-O0q0SLbhVWiurp6h8s6o2WcJ2brX_LvSUfjCmFDuhLEZKNyTD2lw6fEugypM-9oBpmUo9U_1rcTa-cI_T8v1JuJYJtusnfqITt-L27d5yM7aXWd482GA"
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Cycle + 1.25 | Dahlia support P1/E1 Alt | AP 7.25 | 180 FM"
+          }
+        },
+        {
+          "type": "deck",
+          "cards": [
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt2",
+              "name": "Blue Flame",
+              "cost": 1,
+              "text": {
+                "en": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%."
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 2,
+                "name": "Fluttering Embers II",
+                "text": {
+                  "en": "Gain 1 AP. Increase Damage Amount of ally Justice Cards by 40% for 1 turn."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 5,
+                "name": "Fluttering Embers V",
+                "text": {
+                  "en": "Gain 1 AP. Create 2 Blue Flame."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "cost": 0,
+              "epiphany": {
+                "level": 3,
+                "name": "Fluttering Embers III",
+                "text": {
+                  "en": "[Unique] Gain 1 AP. Heal 150%. Purity: Draw 1."
+                }
+              },
+              "extra": {
+                "id": "div_0099",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Gain 1 AP."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni1",
+              "name": "Flametouch",
+              "cost": 1,
+              "epiphany": {
+                "level": 5,
+                "name": "Flametouch V",
+                "text": {
+                  "en": "[Unique] [Initiation] At the start of the turn, 1 Melting to the enemy with the highest HP, then create 1 Blue Flame."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "cost": 0,
+              "epiphany": {
+                "level": 2,
+                "name": "Freyjaen Blessing II",
+                "text": {
+                  "en": "Heal 150%. Increase Damage and Heal Amounts of ally Bind cards by 30% for 1 turn(s)."
+                }
+              },
+              "extra": {
+                "id": "div_0090",
+                "god": "Nihilum",
+                "text": {
+                  "en": "Draw 1."
+                }
+              }
+            },
+            {
+              "cardId": "c_30136_uni3",
+              "name": "Resonating Flame",
+              "cost": 2
+            },
+            {
+              "cardId": "c_30136_uni4",
+              "name": "Vestige of Flames",
+              "cost": 1,
+              "text": {
+                "en": "[Unique] [Retain] For 1 turn(s), increase Damage Amount of allies by 20% and increase Damage Amount of ally Justice Cards by 20%."
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Blue Flame 9\nAP each turn = 5 + 2.25 = 7.25 -1 +1 Cost Reduction\n30% Gen Multi to Dahlia's Bind attacks in exchange for 0.5 AP/Draw"
+          }
+        },
+        {
+          "type": "rating-list",
+          "items": [
+            {
+              "label": "Preset Code",
+              "text": {
+                "en": "v6l8cO_iNqfdzwd5bz8N5G72ReVWc5DRSUwT7TQ3x-O0q0SLbhVWiurp6h8s6o2WcJ2brX_LvSUfjCmFDuhLEZKNyTD2lw6fEugypM-9oBpmUo9U_1rcTa-cI_T8v1JupYXtFSHee6GeEIgQeWqv0UEe9l0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partners",
+      "title": {
+        "en": "Partners"
+      },
+      "blocks": [
+        {
+          "type": "partner-list",
+          "items": [
+            {
+              "charResId": 30137,
+              "name": "Vivian",
+              "rating": "6/5",
+              "note": {
+                "en": "0.5 AP. 0.5 Draw and 6% Crit Chance and 20% Gen Multi too, wild"
+              }
+            },
+            {
+              "charResId": 20006,
+              "name": "Nyx",
+              "rating": "5/5",
+              "note": {
+                "en": "4.5 star Stat stick Amazing ego skill, activatable buff"
+              }
+            },
+            {
+              "charResId": 20003,
+              "name": "Alyssa",
+              "rating": "4/5",
+              "note": {
+                "en": "4 Star Stat stick"
+              }
+            },
+            {
+              "charResId": 20001,
+              "name": "Arwen",
+              "rating": "2/5",
+              "note": {
+                "en": "Healing% is just bad"
+              }
+            },
+            {
+              "charResId": 20026,
+              "name": "Yvonne",
+              "rating": "1/5",
+              "note": {
+                "en": "Straight Trash"
+              }
+            }
+          ]
+        },
+        {
+          "type": "partner-list",
+          "items": [
+            {
+              "charResId": 30052,
+              "name": "Noel",
+              "rating": "4/5",
+              "note": {
+                "en": ""
+              }
+            },
+            {
+              "charResId": 20002,
+              "name": "Gaya",
+              "rating": "4/5",
+              "note": {
+                "en": ""
+              }
+            },
+            {
+              "charResId": 30085,
+              "name": "Tiana",
+              "rating": "4/5",
+              "note": {
+                "en": ""
+              }
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Just 5 Star Stat sticks, passives dont do anything"
+          }
+        }
+      ]
+    },
+    {
+      "id": "relics",
+      "title": {
+        "en": "Relics"
+      },
+      "blocks": [
+        {
+          "type": "set-list",
+          "items": [
+            {
+              "label": "Snowflake",
+              "setId": 31,
+              "name": "Snowflake of Our First Meeting",
+              "pieces": 4,
+              "bonus": "Stacking a Bind card grants Powder Snow: +10% ally Attack Card DMG (+5% more if Justice, max 2 stacks), +15% ally Justice Attack Crit DMG at 2",
+              "icon": "/assets/pieces/icon_piece_set_031.png"
+            },
+            {
+              "label": "Tetra",
+              "setId": 7,
+              "name": "Tetra's Authority",
+              "pieces": 2,
+              "bonus": "+12% Defense",
+              "icon": "/assets/pieces/icon_piece_set_007.png"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Snowflake is equal to Glory if boosting Justice Dmg allies\nSnowflake is much better if you're running 2 on a team"
+          }
+        },
+        {
+          "type": "set-list",
+          "items": [
+            {
+              "label": "Glory",
+              "setId": 25,
+              "name": "Glory's Reign",
+              "pieces": 4,
+              "bonus": "When an Exhaust Skill Card is created or used, +5% ally DMG (max 15%)",
+              "icon": "/assets/pieces/icon_piece_set_025.png"
+            },
+            {
+              "label": "Tetra",
+              "setId": 7,
+              "name": "Tetra's Authority",
+              "pieces": 2,
+              "bonus": "+12% Defense",
+              "icon": "/assets/pieces/icon_piece_set_007.png"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Glory is better if you're using Blazebell not specifically for a Justice DPS, why would you?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "potentials",
+      "title": {
+        "en": "Potentials & Ego"
+      },
+      "blocks": [],
+      "missing": true
+    },
+    {
+      "id": "card-ratings",
+      "title": {
+        "en": "Card Ratings"
+      },
+      "blocks": [],
+      "missing": true
+    },
+    {
+      "id": "teams",
+      "title": {
+        "en": "Example Teams"
+      },
+      "blocks": [
+        {
+          "type": "team-grid",
+          "groups": [
+            {
+              "members": [
+                {
+                  "charResId": 30134,
+                  "name": "Rossweisse"
+                },
+                {
+                  "charResId": 30138,
+                  "name": "Dahlia"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 30134,
+                  "name": "Rossweisse"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                },
+                {
+                  "charResId": 30084,
+                  "name": "Tiphera"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 30134,
+                  "name": "Rossweisse"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                },
+                {
+                  "charResId": 1039,
+                  "name": "Mika"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 30134,
+                  "name": "Rossweisse"
+                },
+                {
+                  "charResId": 30048,
+                  "name": "Fei"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 30138,
+                  "name": "Dahlia"
+                },
+                {
+                  "charResId": 30097,
+                  "name": "Rita"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 30138,
+                  "name": "Dahlia"
+                },
+                {
+                  "charResId": 1010,
+                  "name": "Magna"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 30138,
+                  "name": "Dahlia"
+                },
+                {
+                  "charResId": 1055,
+                  "name": "Adelheid"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 30138,
+                  "name": "Dahlia"
+                },
+                {
+                  "charResId": 30084,
+                  "name": "Tiphera"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 30097,
+                  "name": "Rita"
+                },
+                {
+                  "charResId": 30084,
+                  "name": "Tiphera"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 1062,
+                  "name": "Haru"
+                },
+                {
+                  "charResId": 1055,
+                  "name": "Adelheid"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 1040,
+                  "name": "Beryl"
+                },
+                {
+                  "charResId": 1024,
+                  "name": "Orlea"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            },
+            {
+              "members": [
+                {
+                  "charResId": 1010,
+                  "name": "Magna"
+                },
+                {
+                  "charResId": 1055,
+                  "name": "Adelheid"
+                },
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "team-grid",
+          "groups": [
+            {
+              "title": {
+                "en": "Justice DPS"
+              },
+              "members": [
+                {
+                  "charResId": 30134,
+                  "name": "Rossweisse"
+                },
+                {
+                  "charResId": 30138,
+                  "name": "Dahlia"
+                },
+                {
+                  "charResId": 30097,
+                  "name": "Rita"
+                },
+                {
+                  "charResId": 1062,
+                  "name": "Haru"
+                },
+                {
+                  "charResId": 1040,
+                  "name": "Beryl"
+                },
+                {
+                  "charResId": 1010,
+                  "name": "Magna"
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Justice Supports"
+              },
+              "members": [
+                {
+                  "charResId": 30136,
+                  "name": "Blazebell"
+                },
+                {
+                  "charResId": 1039,
+                  "name": "Mika"
+                },
+                {
+                  "charResId": 30097,
+                  "name": "Rita"
+                },
+                {
+                  "charResId": 1040,
+                  "name": "Beryl"
+                },
+                {
+                  "charResId": 1010,
+                  "name": "Magna"
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Draw Supports"
+              },
+              "members": [
+                {
+                  "charResId": 1033,
+                  "name": "Veronica"
+                },
+                {
+                  "charResId": 1055,
+                  "name": "Adelheid"
+                },
+                {
+                  "charResId": 1003,
+                  "name": "Nia"
+                },
+                {
+                  "charResId": 30113,
+                  "name": "Hilde"
+                },
+                {
+                  "charResId": 30048,
+                  "name": "Fei"
+                },
+                {
+                  "charResId": 1049,
+                  "name": "Cassius"
+                },
+                {
+                  "charResId": 1043,
+                  "name": "Hugo"
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Dmg Support"
+              },
+              "members": [
+                {
+                  "charResId": 30084,
+                  "name": "Tiphera"
+                },
+                {
+                  "charResId": 1024,
+                  "name": "Orlea"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seasons-chaos",
+      "title": {
+        "en": "Seasons & Chaos"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": {
+            "en": "Potentials"
+          }
+        },
+        {
+          "type": "card-list",
+          "items": [
+            {
+              "cardId": "c_30136_uni4",
+              "name": "Vestige of Flames",
+              "cost": 1,
+              "note": {
+                "en": "Good damage boost, but without E1 and/or Partner, it can feel bad bricking hand"
+              },
+              "rating": "4/5"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "Ego Manifestation"
+          }
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "E1:\n.5 AP and Draw, and 20% more Multi\nE2:\nAbsolutely Amazing passive 10% Crit Rate and also Tutors Fluttering so Cycle +1\nE3:\nDraws 1 Card now, its okay\nE4:\nUp to 40% Multi to allies, very easy to max out\nE5:\nPotentials don't do much\nE6:\nInsane dmg buffs to Justice dmg allies"
+          }
+        },
+        {
+          "type": "prose",
+          "body": {
+            "en": "\\"
+          }
+        },
+        {
+          "type": "card-list",
+          "items": [
+            {
+              "cardId": "c_30136_srt4",
+              "name": "Fluttering Embers",
+              "note": {
+                "en": ""
+              },
+              "epiphanies": [
+                {
+                  "level": 1,
+                  "name": "Fluttering Embers I",
+                  "cost": 0,
+                  "rating": "5/5",
+                  "note": {
+                    "en": "whats not to love about 1 AP Cantrip that can still get a Divine"
+                  }
+                },
+                {
+                  "level": 2,
+                  "name": "Fluttering Embers II",
+                  "cost": 0,
+                  "rating": "5/5",
+                  "note": {
+                    "en": "1 AP and 40% Justice dmg Multi is great"
+                  }
+                },
+                {
+                  "level": 3,
+                  "name": "Fluttering Embers III",
+                  "cost": 0,
+                  "rating": "5/5",
+                  "note": {
+                    "en": "Flutter 1, but additional heal at the cost of requiring Purity, also great"
+                  }
+                },
+                {
+                  "level": 4,
+                  "name": "Fluttering Embers IV",
+                  "cost": 0,
+                  "rating": "4/5",
+                  "note": {
+                    "en": "2 AP technically"
+                  }
+                },
+                {
+                  "level": 5,
+                  "name": "Fluttering Embers V",
+                  "cost": 0,
+                  "rating": "5/5",
+                  "note": {
+                    "en": "Techinically 1.5 AP and 0.5 Draw"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card-list",
+          "items": [
+            {
+              "cardId": "c_30136_uni2",
+              "name": "Freyjaen Blessing",
+              "note": {
+                "en": ""
+              },
+              "epiphanies": [
+                {
+                  "level": 1,
+                  "name": "Freyjaen Blessing I",
+                  "cost": 1,
+                  "rating": "2/5",
+                  "note": {
+                    "en": "Removes Purity req\nthat is better then all of these"
+                  }
+                },
+                {
+                  "level": 2,
+                  "name": "Freyjaen Blessing II",
+                  "cost": 0,
+                  "rating": "4/5",
+                  "note": {
+                    "en": "Dahlia loves this"
+                  }
+                },
+                {
+                  "level": 3,
+                  "name": "Freyjaen Blessing III",
+                  "cost": 1,
+                  "rating": "1/5",
+                  "note": {
+                    "en": "AOE Meling on a skill instead of Flame 2"
+                  }
+                },
+                {
+                  "level": 4,
+                  "name": "Freyjaen Blessing IV",
+                  "cost": 1,
+                  "rating": "1/5",
+                  "note": {
+                    "en": "Exhaust makes this much less interesting"
+                  }
+                },
+                {
+                  "level": 5,
+                  "name": "Freyjaen Blessing V",
+                  "cost": 1,
+                  "rating": "2/5",
+                  "note": {
+                    "en": "Just a tiny bit more Blue flame"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card-list",
+          "items": [
+            {
+              "cardId": "c_30136_uni1",
+              "name": "Flametouch",
+              "note": {
+                "en": ""
+              },
+              "epiphanies": [
+                {
+                  "level": 1,
+                  "name": "Flametouch I",
+                  "cost": 1,
+                  "rating": "2/5",
+                  "note": {
+                    "en": "Tiny tiny bit of dmg"
+                  }
+                },
+                {
+                  "level": 2,
+                  "name": "Flametouch II",
+                  "cost": 1,
+                  "rating": "2/5",
+                  "note": {
+                    "en": "Melting but AOE"
+                  }
+                },
+                {
+                  "level": 3,
+                  "name": "Flametouch III",
+                  "cost": 1,
+                  "rating": "2/5",
+                  "note": {
+                    "en": "0.75 AP in a way"
+                  }
+                },
+                {
+                  "level": 4,
+                  "name": "Flametouch IV",
+                  "cost": 0,
+                  "rating": "3/5",
+                  "note": {
+                    "en": "Neutral Draw + Divine -1 Cost is this but better"
+                  }
+                },
+                {
+                  "level": 5,
+                  "name": "Flametouch V",
+                  "cost": 1,
+                  "rating": "6/5",
+                  "note": {
+                    "en": "The best, 0.25 AP and draw each turn and also Melting for free, as an Upgrade"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card-list",
+          "items": [
+            {
+              "cardId": "c_30136_uni3",
+              "name": "Resonating Flame",
+              "note": {
+                "en": ""
+              },
+              "epiphanies": [
+                {
+                  "level": 1,
+                  "name": "Resonating Flame I",
+                  "cost": 3,
+                  "rating": "4/5",
+                  "note": {
+                    "en": "Bind Teammate signature"
+                  }
+                },
+                {
+                  "level": 2,
+                  "name": "Resonating Flame II",
+                  "cost": 1,
+                  "rating": "2/5",
+                  "note": {
+                    "en": "Exhaust makes this sad"
+                  }
+                },
+                {
+                  "level": 3,
+                  "name": "Resonating Flame III",
+                  "cost": 1,
+                  "rating": "4/5",
+                  "note": {
+                    "en": "0.25 AP and Draw"
+                  }
+                },
+                {
+                  "level": 4,
+                  "name": "Resonating Flame IV",
+                  "cost": 1,
+                  "rating": "3/5",
+                  "note": {
+                    "en": "1 AP each turn basically"
+                  }
+                },
+                {
+                  "level": 5,
+                  "name": "Resonating Flame V",
+                  "cost": 2,
+                  "rating": "4/5",
+                  "note": {
+                    "en": "0.5 AP and Draw each turn and Bind Cost reduction, Great"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -244,7 +244,7 @@
                 "level": 4,
                 "name": "Observer's Pleasure IV",
                 "text": {
-                  "en": "[Unique] 1 Fracture Amplification. For 1 turn, +80% Damage Amount to this unit, and when allies defeat an enemy during that turn, transfer Fracture of that target to a random enemy."
+                  "en": "[Unique] 1 Fracture Amplification. For 1 turn, +80% Damage Amount to this unit, and when allies defeat an enemy during that turn, transfer Fracture inflicted by allies on that target to a random enemy."
                 }
               },
               "extra": {

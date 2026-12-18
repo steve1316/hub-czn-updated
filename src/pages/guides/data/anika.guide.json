@@ -56,7 +56,7 @@
                 "level": 5,
                 "name": "Reloading V",
                 "text": {
-                  "en": "[Finale] At the start of the next turn, Draw 5 card(s) of this unit, then Hand Lock for 1 turn."
+                  "en": "[Finale] At the start of the next turn, Draw 5 card(s) of this unit, then Hand Lock to allies for 1 turn."
                 }
               }
             }
@@ -292,7 +292,7 @@
                 "level": 5,
                 "name": "Ignition Slash V",
                 "text": {
-                  "en": "[Unique] [Initiation] When a Basic Attack Card is activated, 100% Coordinated Attack and 1 Tenacity Damage to the target."
+                  "en": "[Unique] [Initiation] When an ally Basic Attack Card is activated, 100% Coordinated Attack and 1 Tenacity Damage to the target."
                 }
               }
             },

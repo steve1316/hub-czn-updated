@@ -36,7 +36,7 @@
               "name": "Archetype: △",
               "cost": 0,
               "text": {
-                "en": "[Exhaust] 50% Shield. Increase Damage Amount of the first Hit of next Attack Card by 30%. (max 300%)."
+                "en": "[Exhaust] 50% Shield. Increase Damage Amount of the first Hit of next ally Attack Card by 30% (max 300%)."
               }
             },
             {
@@ -87,7 +87,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             }
           ]
@@ -118,7 +118,7 @@
               "name": "○ △ □",
               "cost": 0,
               "text": {
-                "en": "[Haste] [Exhaust] [Ephemeral] Heal 150%. Increase Damage Amount of the first Hit of next Attack Card by 30%. (max 300%). Draw 1 Archetype card."
+                "en": "[Haste] [Exhaust] [Ephemeral] Heal 150%. Increase Damage Amount of the first Hit of next ally Attack Card by 30% (max 300%). Draw 1 Archetype card."
               }
             }
           ]
@@ -269,7 +269,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             },
             {
@@ -406,7 +406,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             },
             {
@@ -540,7 +540,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             },
             {
@@ -677,7 +677,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             }
           ]
@@ -764,7 +764,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             }
           ]
@@ -851,7 +851,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             },
             {
@@ -992,7 +992,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             }
           ]
@@ -1121,7 +1121,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             }
           ]
@@ -1250,7 +1250,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             }
           ]
@@ -1379,7 +1379,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             }
           ]
@@ -1503,7 +1503,7 @@
               "name": "Event Horizon",
               "cost": 2,
               "text": {
-                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%."
+                "en": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%."
               }
             },
             {
