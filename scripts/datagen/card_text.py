@@ -51,6 +51,8 @@ _PERCENTAGE = re.compile(r"(\d+)\s*%")
 _ZERO_AS_O = re.compile(r"(\d[0-9oO]*?)([oO]+)(?=%|\d)")
 # Words older pictures print differently from today's client text, as letters only. Both sides are put in the client's wording before comparing.
 _OLD_WORDING = {"common": "neutral", "untilused": "untilactivated"}
+# Words the December 2026 client added to say whose effect it is, which older pictures do not print. Dropped from both sides before comparing.
+_ALLY_WORDING = re.compile(r"(?:inflicted\s*)?by\s*allies|of\s*allies|\bally\b", re.IGNORECASE)
 # The read may run this much longer than the level it matches by percentages. Longer means an added line it cannot place.
 MAX_TEXT_GROWTH = 1.25
 
@@ -132,12 +134,12 @@ def match_epiphany(text: str, variants: list[Variant], extras: list[Extra]) -> M
     Returns:
         The match, or None when no candidate scores well enough, or another level or another added line comes too close.
     """
-    letters, digits, numbers = _letters(text), _digits(text), _numbers(text)
+    letters, digits, numbers = _card_letters(text), _digits(text), _numbers(text)
     scored = []
     for variant in variants:
         for extra in [None, *extras]:
             candidate = variant.text if extra is None else f"{variant.text} {extra.text}"
-            letter_score = round(difflib.SequenceMatcher(None, letters, _letters(candidate)).ratio(), 2)
+            letter_score = round(difflib.SequenceMatcher(None, letters, _card_letters(candidate)).ratio(), 2)
             # The letters and digits catch a read the numbers alone cannot. The numbers add a clear lead to levels that differ by one figure.
             digit_score = difflib.SequenceMatcher(None, digits, _digits(candidate)).ratio() + _number_score(numbers, _numbers(candidate))
             scored.append((letter_score, digit_score, variant.level, extra))
@@ -174,7 +176,7 @@ def _match_percentages(text: str, variants: list[Variant]) -> Match | None:
     if not shown:
         return None
     fits = [variant for variant in variants if _percentages(variant.text) == shown]
-    if len(fits) != 1 or len(_letters(text)) > len(_letters(fits[0].text)) * MAX_TEXT_GROWTH:
+    if len(fits) != 1 or len(_card_letters(text)) > len(_card_letters(fits[0].text)) * MAX_TEXT_GROWTH:
         return None
     return Match(fits[0].level, None)
 
@@ -231,6 +233,11 @@ def _letters(text: str) -> str:
     for old, new in _OLD_WORDING.items():
         letters = letters.replace(old, new)
     return letters
+
+
+def _card_letters(text: str) -> str:
+    """The letters of a card's text without the ally wording only some pictures print."""
+    return _letters(_ALLY_WORDING.sub(" ", text))
 
 
 def _percentages(text: str) -> list[int]:

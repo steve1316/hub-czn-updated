@@ -131,3 +131,19 @@ def test_match_epiphany_reads_a_picture_worded_common_for_neutral():
     neutral = Extra("div_0015", "Caligo", "Treated as a Neutral Card. Draw 1 Neutral Card(s).")
     read = "[Duplicated] He81180% Create 3 Archetype card(s) in DrawPia Draw 1ofthcm TreatedasaCommonCard Drew 1 Common Card(s)"
     assert match_epiphany(read, seed, [neutral, Extra("div_0008", "Caligo", "Reduce Cost of this card by 1.")]) == Match(1, neutral)
+
+
+def test_match_epiphany_reads_a_picture_from_before_the_ally_wording():
+    # The client now says "inflicted by allies", which older pictures do not print. Level 3, worded "applied", must not win.
+    allied = FRACTURE_TEXT.replace("Agony is activated", "Agony inflicted by allies is activated")
+    cravings = [
+        Variant(0, "c_30117_uni3", "Insatiable Cravings", 1, allied.format(3)),
+        Variant(1, "c_30117_uni3_rsp1", "Insatiable Cravings I", 1, allied.format(3).replace("[Unique]", "[Unique] [Initiation]")),
+        Variant(2, "c_30117_uni3_rsp2", "Insatiable Cravings II", 1, allied.format(4)),
+        Variant(3, "c_30117_uni3_rsp3", "Insatiable Cravings III", 1,
+                "[Unique] When Fracture or Agony is applied through a Targeting Card, 1 Fracture and 2 Agony to the target (7 time(s) per turn)."),
+    ]
+    read = "WhenFractureor Agony is activated through a Targeting Card,2Fracture and3 Agony to the target {} time(s) per tum)"
+    assert match_epiphany(read.format("4"), cravings, []) == Match(2, None)
+    assert match_epiphany(read.format("\u2462"), cravings, []) == Match(0, None)
+
