@@ -244,7 +244,7 @@
                 "level": 4,
                 "name": "Insatiable Cravings IV",
                 "text": {
-                  "en": "[Unique] At the start of the turn, 3 Scorched to all enemies. At the end of the turn, remove Scorched from all enemies, then apply Fracture for each Scorched removed to the enemy with the highest HP (max 7)."
+                  "en": "[Unique] At the start of the turn, 3 Scorched to all enemies. At the end of the turn, remove Scorched inflicted by allies from all enemies, then apply Fracture for each Scorched removed to the enemy with the highest HP (max 7)."
                 }
               }
             },
@@ -368,7 +368,7 @@
                 "level": 1,
                 "name": "Insatiable Cravings I",
                 "text": {
-                  "en": "[Unique] [Initiation] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
+                  "en": "[Unique] [Initiation] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
                 }
               },
               "extra": {
@@ -597,7 +597,7 @@
                 "level": 0,
                 "name": "Insatiable Cravings",
                 "text": {
-                  "en": "[Unique] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
+                  "en": "[Unique] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
                 }
               }
             }
@@ -730,7 +730,7 @@
                 "level": 1,
                 "name": "Insatiable Cravings I",
                 "text": {
-                  "en": "[Unique] [Initiation] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
+                  "en": "[Unique] [Initiation] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
                 }
               },
               "extra": {
@@ -877,7 +877,7 @@
                 "level": 2,
                 "name": "Insatiable Cravings II",
                 "text": {
-                  "en": "[Unique] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (4 time(s) per turn)."
+                  "en": "[Unique] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (4 time(s) per turn)."
                 }
               }
             },
@@ -1013,7 +1013,7 @@
                 "level": 1,
                 "name": "Insatiable Cravings I",
                 "text": {
-                  "en": "[Unique] [Initiation] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
+                  "en": "[Unique] [Initiation] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
                 }
               },
               "extra": {
@@ -1144,7 +1144,7 @@
                 "level": 1,
                 "name": "Insatiable Cravings I",
                 "text": {
-                  "en": "[Unique] [Initiation] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
+                  "en": "[Unique] [Initiation] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
                 }
               },
               "extra": {
@@ -1667,7 +1667,7 @@
                 "level": 0,
                 "name": "Insatiable Cravings",
                 "text": {
-                  "en": "[Unique] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
+                  "en": "[Unique] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
                 }
               }
             },
@@ -1679,7 +1679,7 @@
                 "level": 2,
                 "name": "Insatiable Cravings II",
                 "text": {
-                  "en": "[Unique] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (4 time(s) per turn)."
+                  "en": "[Unique] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (4 time(s) per turn)."
                 }
               }
             },
@@ -1703,7 +1703,7 @@
                 "level": 4,
                 "name": "Insatiable Cravings IV",
                 "text": {
-                  "en": "[Unique] At the start of the turn, 3 Scorched to all enemies. At the end of the turn, remove Scorched from all enemies, then apply Fracture for each Scorched removed to the enemy with the highest HP (max 7)."
+                  "en": "[Unique] At the start of the turn, 3 Scorched to all enemies. At the end of the turn, remove Scorched inflicted by allies from all enemies, then apply Fracture for each Scorched removed to the enemy with the highest HP (max 7)."
                 }
               }
             },
@@ -1715,7 +1715,7 @@
                 "level": 5,
                 "name": "Insatiable Cravings V",
                 "text": {
-                  "en": "[Unique] When a harmful effect is applied through an ability, increase Damage Amount by 1% for 1 turn (max 30%)."
+                  "en": "[Unique] When a harmful effect is applied through an ally ability, increase Damage Amount of allies by 1% for 1 turn (max 30%)."
                 }
               }
             }

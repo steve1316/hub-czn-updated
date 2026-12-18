@@ -110,7 +110,7 @@
               "name": "Charm",
               "cost": 0,
               "text": {
-                "en": "Has a low chance for unexpected results to occur on use."
+                "en": "When used, there is a small chance for an unexpected result to occur."
               }
             }
           ]
@@ -1596,7 +1596,7 @@
               "name": "Charm",
               "cost": 0,
               "text": {
-                "en": "Has a low chance for unexpected results to occur on use."
+                "en": "When used, there is a small chance for an unexpected result to occur."
               }
             }
           ]

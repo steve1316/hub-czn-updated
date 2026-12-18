@@ -31,7 +31,7 @@
                 "level": 5,
                 "name": "Karmic Flames V",
                 "text": {
-                  "en": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated, create this card."
+                  "en": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated by allies, create this card."
                 }
               }
             },
@@ -169,7 +169,7 @@
                 "level": 1,
                 "name": "Oni Hunt I",
                 "text": {
-                  "en": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card activated."
+                  "en": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card of this unit activated."
                 }
               }
             },
@@ -181,7 +181,7 @@
                 "level": 1,
                 "name": "Oni Hunt I",
                 "text": {
-                  "en": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card activated."
+                  "en": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card of this unit activated."
                 }
               }
             },
@@ -193,7 +193,7 @@
                 "level": 1,
                 "name": "Oni Hunt I",
                 "text": {
-                  "en": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card activated."
+                  "en": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card of this unit activated."
                 }
               }
             }
@@ -222,7 +222,7 @@
                 "level": 5,
                 "name": "Karmic Flames V",
                 "text": {
-                  "en": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated, create this card."
+                  "en": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated by allies, create this card."
                 }
               }
             },
@@ -389,7 +389,7 @@
                 "level": 1,
                 "name": "Oni Hunt I",
                 "text": {
-                  "en": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card activated."
+                  "en": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card of this unit activated."
                 }
               }
             },
@@ -430,7 +430,7 @@
                 "level": 5,
                 "name": "Karmic Flames V",
                 "text": {
-                  "en": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated, create this card."
+                  "en": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated by allies, create this card."
                 }
               }
             },
@@ -531,7 +531,7 @@
                 "level": 5,
                 "name": "Karmic Flames V",
                 "text": {
-                  "en": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated, create this card."
+                  "en": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated by allies, create this card."
                 }
               }
             },

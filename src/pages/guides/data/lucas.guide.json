@@ -132,7 +132,7 @@
                 "level": 5,
                 "name": "Flashbang V",
                 "text": {
-                  "en": "When hitting a target that has Shield, increase Damage Amount by 30%."
+                  "en": "When a target possessing Shield is Hit by this unit, increase Damage Amount of this unit by 30%."
                 }
               }
             },
@@ -141,7 +141,7 @@
               "name": "R.P.G-7",
               "cost": 1,
               "text": {
-                "en": "When Bullet cards are Exhausted, 40% Fixed Damage."
+                "en": "When Bullet cards are Exhausted, 40% Fixed Damage to all enemies."
               }
             }
           ]
@@ -193,7 +193,7 @@
                 "level": 1,
                 "name": "S.S.S I",
                 "text": {
-                  "en": "200% Damage. For 1 turn, +40% Bullet card Damage."
+                  "en": "200% Damage. +40% Damage Amount to ally Bullet cards for 1 turn."
                 }
               }
             },
@@ -202,7 +202,7 @@
               "name": "R.P.G-7",
               "cost": 1,
               "text": {
-                "en": "When Bullet cards are Exhausted, 40% Fixed Damage."
+                "en": "When Bullet cards are Exhausted, 40% Fixed Damage to all enemies."
               }
             }
           ]
@@ -263,7 +263,7 @@
               "name": "R.P.G-7",
               "cost": 1,
               "text": {
-                "en": "When Bullet cards are Exhausted, 40% Fixed Damage."
+                "en": "When Bullet cards are Exhausted, 40% Fixed Damage to all enemies."
               }
             }
           ]
@@ -297,7 +297,7 @@
                 "level": 3,
                 "name": "Flame Thrower III",
                 "text": {
-                  "en": "270% Damage to all enemies. On Critical Hit, 150% Damage to all enemies."
+                  "en": "270% Damage to all enemies. On Critical Hit by this unit, 150% Damage to all enemies."
                 }
               }
             },
@@ -309,7 +309,7 @@
                 "level": 3,
                 "name": "Flame Thrower III",
                 "text": {
-                  "en": "270% Damage to all enemies. On Critical Hit, 150% Damage to all enemies."
+                  "en": "270% Damage to all enemies. On Critical Hit by this unit, 150% Damage to all enemies."
                 }
               }
             },
@@ -321,7 +321,7 @@
                 "level": 3,
                 "name": "Flame Thrower III",
                 "text": {
-                  "en": "270% Damage to all enemies. On Critical Hit, 150% Damage to all enemies."
+                  "en": "270% Damage to all enemies. On Critical Hit by this unit, 150% Damage to all enemies."
                 }
               }
             },
@@ -333,7 +333,7 @@
                 "level": 3,
                 "name": "Flame Thrower III",
                 "text": {
-                  "en": "270% Damage to all enemies. On Critical Hit, 150% Damage to all enemies."
+                  "en": "270% Damage to all enemies. On Critical Hit by this unit, 150% Damage to all enemies."
                 }
               }
             },
@@ -395,7 +395,7 @@
               "name": "R.P.G-7",
               "cost": 1,
               "text": {
-                "en": "When Bullet cards are Exhausted, 40% Fixed Damage."
+                "en": "When Bullet cards are Exhausted, 40% Fixed Damage to all enemies."
               }
             },
             {
@@ -403,7 +403,7 @@
               "name": "R.P.G-7",
               "cost": 1,
               "text": {
-                "en": "When Bullet cards are Exhausted, 40% Fixed Damage."
+                "en": "When Bullet cards are Exhausted, 40% Fixed Damage to all enemies."
               }
             },
             {
@@ -411,7 +411,7 @@
               "name": "R.P.G-7",
               "cost": 1,
               "text": {
-                "en": "When Bullet cards are Exhausted, 40% Fixed Damage."
+                "en": "When Bullet cards are Exhausted, 40% Fixed Damage to all enemies."
               }
             },
             {
@@ -419,7 +419,7 @@
               "name": "R.P.G-7",
               "cost": 1,
               "text": {
-                "en": "When Bullet cards are Exhausted, 40% Fixed Damage."
+                "en": "When Bullet cards are Exhausted, 40% Fixed Damage to all enemies."
               }
             }
           ]
@@ -459,7 +459,7 @@
                 "level": 4,
                 "name": "S.S.S IV",
                 "text": {
-                  "en": "150% Damage. +120% Damage Amount to the next Bullet card activated."
+                  "en": "150% Damage. +120% Damage Amount to the next ally Bullet card activated."
                 }
               }
             },
@@ -548,7 +548,7 @@
                 "level": 1,
                 "name": "S.S.S I",
                 "text": {
-                  "en": "200% Damage. For 1 turn, +40% Bullet card Damage."
+                  "en": "200% Damage. +40% Damage Amount to ally Bullet cards for 1 turn."
                 }
               }
             },
@@ -560,7 +560,7 @@
                 "level": 1,
                 "name": "S.S.S I",
                 "text": {
-                  "en": "200% Damage. For 1 turn, +40% Bullet card Damage."
+                  "en": "200% Damage. +40% Damage Amount to ally Bullet cards for 1 turn."
                 }
               }
             },
@@ -572,7 +572,7 @@
                 "level": 1,
                 "name": "S.S.S I",
                 "text": {
-                  "en": "200% Damage. For 1 turn, +40% Bullet card Damage."
+                  "en": "200% Damage. +40% Damage Amount to ally Bullet cards for 1 turn."
                 }
               }
             },
@@ -584,7 +584,7 @@
                 "level": 1,
                 "name": "S.S.S I",
                 "text": {
-                  "en": "200% Damage. For 1 turn, +40% Bullet card Damage."
+                  "en": "200% Damage. +40% Damage Amount to ally Bullet cards for 1 turn."
                 }
               }
             },

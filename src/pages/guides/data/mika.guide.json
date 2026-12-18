@@ -40,7 +40,7 @@
                 "level": 5,
                 "name": "Tactical Analysis V",
                 "text": {
-                  "en": "2 Wave. +50% Heal Amount."
+                  "en": "2 Wave. +50% Heal Amount to allies."
                 }
               }
             }
@@ -134,7 +134,7 @@
                 "level": 1,
                 "name": "Tactical Analysis I",
                 "text": {
-                  "en": "Heal 50%. 1 Wave. +50% Heal Amount for 2 turns."
+                  "en": "Heal 50%. 1 Wave. +50% Heal Amount to allies for 2 turns."
                 }
               },
               "extra": {
@@ -367,7 +367,7 @@
                 "level": 3,
                 "name": "Blessing of Waves III",
                 "text": {
-                  "en": "[Retain] Heal 150%. Increase Heal Amount of the next card activated by 20% for each AP."
+                  "en": "[Retain] Heal 150%. Increase Heal Amount of the next ally card activated by 20% for each AP."
                 }
               }
             }
@@ -472,7 +472,7 @@
                 "level": 1,
                 "name": "Tactical Analysis I",
                 "text": {
-                  "en": "Heal 50%. 1 Wave. +50% Heal Amount for 2 turns."
+                  "en": "Heal 50%. 1 Wave. +50% Heal Amount to allies for 2 turns."
                 }
               }
             },
@@ -585,7 +585,7 @@
                 "level": 5,
                 "name": "Tactical Analysis V",
                 "text": {
-                  "en": "2 Wave. +50% Heal Amount."
+                  "en": "2 Wave. +50% Heal Amount to allies."
                 }
               }
             },
@@ -703,7 +703,7 @@
                 "level": 5,
                 "name": "Tactical Analysis V",
                 "text": {
-                  "en": "2 Wave. +50% Heal Amount."
+                  "en": "2 Wave. +50% Heal Amount to allies."
                 }
               }
             },
@@ -1198,7 +1198,7 @@
                 "level": 3,
                 "name": "Blessing of Waves III",
                 "text": {
-                  "en": "[Retain] Heal 150%. Increase Heal Amount of the next card activated by 20% for each AP."
+                  "en": "[Retain] Heal 150%. Increase Heal Amount of the next ally card activated by 20% for each AP."
                 }
               }
             },

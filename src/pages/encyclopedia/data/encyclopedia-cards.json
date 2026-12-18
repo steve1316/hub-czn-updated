@@ -55,6 +55,10 @@
       "name": "Chizuru"
     },
     {
+      "id": 30138,
+      "name": "Dahlia"
+    },
+    {
       "id": 1061,
       "name": "Diana"
     },
@@ -523,7 +527,7 @@
           "level": 1,
           "name": "Metal Extraction I",
           "cost": 1,
-          "description": "2 Metallization. Increase Shield Gain Amount of Skill Cards by 30% for 1 turn."
+          "description": "2 Metallization. Increase Shield Gain Amount of ally Skill Cards by 30% for 1 turn."
         },
         {
           "level": 2,
@@ -599,7 +603,7 @@
       "name": "Iron Skin",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Exhaust] [Finale] Decrease Damage Taken by 20% for 1 turn. Decrease up to 4 Metallization. Additionally decrease Damage Taken by 20% for each.",
+      "description": "[Exhaust] [Finale] Decrease Damage Amount taken by allies by 20% for 1 turn. Decrease up to 4 Metallization. Additionally decrease Damage Amount taken by 20% for each.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1017,
@@ -677,7 +681,7 @@
           "level": 5,
           "name": "Ignition Slash V",
           "cost": 1,
-          "description": "[Unique] [Initiation] When a Basic Attack Card is activated, 100% Coordinated Attack and 1 Tenacity Damage to the target."
+          "description": "[Unique] [Initiation] When an ally Basic Attack Card is activated, 100% Coordinated Attack and 1 Tenacity Damage to the target."
         }
       ]
     },
@@ -757,13 +761,13 @@
           "level": 4,
           "name": "Reloading IV",
           "cost": 0,
-          "description": "[Finale] At the start of the next turn, Draw 1 Lead card(s). On Ravage, move to hand."
+          "description": "[Finale] At the start of the next turn, Draw 1 Lead card(s). On Ravage by allies, move to hand."
         },
         {
           "level": 5,
           "name": "Reloading V",
           "cost": 0,
-          "description": "[Finale] At the start of the next turn, Draw 5 card(s) of this unit, then Hand Lock for 1 turn."
+          "description": "[Finale] At the start of the next turn, Draw 5 card(s) of this unit, then Hand Lock to allies for 1 turn."
         }
       ]
     },
@@ -930,7 +934,7 @@
           "level": 4,
           "name": "Observer's Pleasure IV",
           "cost": 0,
-          "description": "[Unique] 1 Fracture Amplification. For 1 turn, +80% Damage Amount to this unit, and when allies defeat an enemy during that turn, transfer Fracture of that target to a random enemy."
+          "description": "[Unique] 1 Fracture Amplification. For 1 turn, +80% Damage Amount to this unit, and when allies defeat an enemy during that turn, transfer Fracture inflicted by allies on that target to a random enemy."
         },
         {
           "level": 5,
@@ -1243,13 +1247,13 @@
           "level": 4,
           "name": "Unlimited Firepower IV",
           "cost": 1,
-          "description": "150% Shield. +80% Damage Amount to the next Attack Card activated."
+          "description": "150% Shield. +80% Damage Amount to the next ally Attack Card activated."
         },
         {
           "level": 5,
           "name": "Unlimited Firepower V",
           "cost": 1,
-          "description": "Increases Damage Amount of Attacks Cards of this unit by 30%."
+          "description": "Increase Damage Amount of Attack Cards of this unit by 30%."
         }
       ]
     },
@@ -1779,7 +1783,7 @@
           "level": 5,
           "name": "Karmic Flames V",
           "cost": 0,
-          "description": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated, create this card."
+          "description": "[Initiation] [Exhaust] 1 Cursed Shackles. When a target inflicted with Cursed Shackles is defeated by allies, create this card."
         }
       ]
     },
@@ -1874,7 +1878,7 @@
       "name": "Oni Hunt",
       "cost": 1,
       "card_type": "Attack",
-      "description": "[Haste] 70% Damage. +80% Damage Amount to the next Bind card activated.",
+      "description": "[Haste] 70% Damage. +80% Damage Amount to the next Bind card of this unit activated.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1060,
@@ -1884,13 +1888,13 @@
           "level": 1,
           "name": "Oni Hunt I",
           "cost": 1,
-          "description": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card activated."
+          "description": "[Haste] 60% Damage. +100% Damage Amount to the next Bind card of this unit activated."
         },
         {
           "level": 2,
           "name": "Oni Hunt II",
           "cost": 1,
-          "description": "[Haste] 150% Damage. +120% Damage Amount to the next Bind card activated."
+          "description": "[Haste] 150% Damage. +120% Damage Amount to the next Bind card of this unit activated."
         },
         {
           "level": 3,
@@ -1933,6 +1937,222 @@
       "kind": "ego",
       "character_id": 1060,
       "image": "deck-builder/data/combatants/chizuru/c_1060_eps.webp"
+    },
+    {
+      "id": "c_30138_srt1",
+      "name": "Blooming Shot",
+      "cost": 1,
+      "card_type": "Attack",
+      "description": "100% Damage.",
+      "group": "combatant",
+      "kind": "starting",
+      "character_id": 30138,
+      "image": "deck-builder/data/combatants/dahlia/c_30138_srt1.webp"
+    },
+    {
+      "id": "c_30138_srt3",
+      "name": "Petal Guard",
+      "cost": 1,
+      "card_type": "Skill",
+      "description": "100% Shield.",
+      "group": "combatant",
+      "kind": "starting",
+      "character_id": 30138,
+      "image": "deck-builder/data/combatants/dahlia/c_30138_srt3.webp"
+    },
+    {
+      "id": "c_30138_srt4",
+      "name": "Blooming Charge",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Unique] [Opener] After a card of this unit is activated or an ally Bind is stacked (other than Blooming Energy in both cases), create 1 Blooming Energy in Draw Pile.",
+      "group": "combatant",
+      "kind": "starting",
+      "character_id": 30138,
+      "image": "deck-builder/data/combatants/dahlia/c_30138_srt4.webp",
+      "epiphanies": [
+        {
+          "level": 1,
+          "name": "Blooming Charge I",
+          "cost": 0,
+          "description": "[Unique] [Opener] After a card of this unit is activated or an ally Bind is stacked (other than Blooming Energy: Surge in both cases), create 1 Blooming Energy: Surge in Draw Pile."
+        },
+        {
+          "level": 2,
+          "name": "Blooming Charge II",
+          "cost": 0,
+          "description": "[Unique] [Opener] When an ally Bind effect other than Blooming Energy: Surge is stacked, create 1 Blooming Energy: Surge in Draw Pile."
+        },
+        {
+          "level": 3,
+          "name": "Blooming Charge III",
+          "cost": 0,
+          "description": "[Unique] [Opener] When an Attack Card other than Blooming Energy: Pursuit is activated, create 1 Blooming Energy: Pursuit in Draw Pile, and when the activated card is a Pulverize card, create 2 instead."
+        },
+        {
+          "level": 4,
+          "name": "Blooming Charge IV",
+          "cost": 0,
+          "description": "[Unique] [Opener] Create 1 Blooming Energy: Full Bloom in Draw Pile for each AP consumed."
+        },
+        {
+          "level": 5,
+          "name": "Blooming Charge V",
+          "cost": 0,
+          "description": "[Unique] [Opener] When a Justice Card other than Blooming Energy: Surge is activated, create 2 Blooming Energy: Surge in Draw Pile."
+        }
+      ]
+    },
+    {
+      "id": "c_30138_uni1",
+      "name": "Blast Bouquet",
+      "cost": 1,
+      "card_type": "Attack",
+      "description": "[Pulverize] 240% Damage. +50% Critical Damage. 2 Anticipation.",
+      "group": "combatant",
+      "kind": "epiphany",
+      "character_id": 30138,
+      "image": "deck-builder/data/combatants/dahlia/c_30138_uni1.webp",
+      "epiphanies": [
+        {
+          "level": 1,
+          "name": "Blast Bouquet I",
+          "cost": 1,
+          "description": "[Pulverize] 360% Damage. +50% Critical Damage. 3 Anticipation."
+        },
+        {
+          "level": 2,
+          "name": "Blast Bouquet II",
+          "cost": 1,
+          "description": "[Pulverize] 240% Damage. 3 Anticipation. Purity: +50% Critical Damage and add 1 Hit(s)."
+        },
+        {
+          "level": 3,
+          "name": "Blast Bouquet III",
+          "cost": 2,
+          "description": "[Pulverize] 480% Damage. +50% Critical Damage and 3 Anticipation. Shield Break: 400% Extra Attack."
+        },
+        {
+          "level": 4,
+          "name": "Blast Bouquet IV",
+          "cost": 2,
+          "description": "[Pulverize] [Celestial] 360% Damage. +50% Critical Damage and 2 Anticipation. Increase Damage Amount of Blooming Energy cards by 50% until activated (max 3 stack(s))."
+        },
+        {
+          "level": 5,
+          "name": "Blast Bouquet V",
+          "cost": 2,
+          "description": "[Pulverize] 480% Damage to all enemies. For each target present, decrease Damage Amount by 10% and gain 1 Anticipation."
+        }
+      ]
+    },
+    {
+      "id": "c_30138_uni2",
+      "name": "Bloom Booster",
+      "cost": 1,
+      "card_type": "Attack",
+      "description": "140% Damage to all enemies. 2 Rendez-vous.",
+      "group": "combatant",
+      "kind": "epiphany",
+      "character_id": 30138,
+      "image": "deck-builder/data/combatants/dahlia/c_30138_uni2.webp",
+      "epiphanies": [
+        {
+          "level": 1,
+          "name": "Bloom Booster I",
+          "cost": 1,
+          "description": "210% Damage to all enemies. 2 Rendez-vous. Purity: 1 Rendez-vous."
+        },
+        {
+          "level": 2,
+          "name": "Bloom Booster II",
+          "cost": 1,
+          "description": "210% Damage to all enemies. +50% Critical Damage. 2 Rendez-vous."
+        },
+        {
+          "level": 3,
+          "name": "Bloom Booster III",
+          "cost": 2,
+          "description": "[Pulverize] 280% Damage to all enemies. 1 Rendez-vous for each target Hit."
+        },
+        {
+          "level": 4,
+          "name": "Bloom Booster IV",
+          "cost": 3,
+          "description": "[Lead] 360% Damage to all enemies. 3 Rendez-vous. Efficiency: Decrease Cost by 1."
+        },
+        {
+          "level": 5,
+          "name": "Bloom Booster V",
+          "cost": 1,
+          "description": "[Retain] 210% Damage to all enemies. 2 Rendez-vous. +10% base Damage Amount for each Bind card stack applied by allies this turn (max 200%)."
+        }
+      ]
+    },
+    {
+      "id": "c_30138_uni3",
+      "name": "Wildflower",
+      "cost": 0,
+      "card_type": "Skill",
+      "description": "[Unique] Increase max Bind stacks of the next 1 Blooming Energy card(s) activated by 3, and increase Bind stacks equal to that amount.",
+      "group": "combatant",
+      "kind": "epiphany",
+      "character_id": 30138,
+      "image": "deck-builder/data/combatants/dahlia/c_30138_uni3.webp",
+      "epiphanies": [
+        {
+          "level": 1,
+          "name": "Wildflower I",
+          "cost": 0,
+          "description": "[Unique] Increase max Bind stacks of the next 1 Blooming Energy card(s) activated by 5, and increase Bind stacks equal to that amount."
+        },
+        {
+          "level": 2,
+          "name": "Wildflower II",
+          "cost": 1,
+          "description": "[Unique] [Lead] When Bind of a Blooming Energy card is stacked to max, +25% base Damage Amount to the next 1 Promise card(s) activated for each stack (max 10 stack(s))."
+        },
+        {
+          "level": 3,
+          "name": "Wildflower III",
+          "cost": 1,
+          "description": "[Unique] [Retain] When Bind of Promise LUV is stacked to max, increase max Bind stacks of the next 1 Blooming Energy card(s) activated by 4, and increase Bind stacks equal to that amount."
+        },
+        {
+          "level": 4,
+          "name": "Wildflower IV",
+          "cost": 1,
+          "description": "[Unique] When a Promise card is activated, increase Damage Amount of the next 1 Blooming Energy card(s) activated by 40%."
+        },
+        {
+          "level": 5,
+          "name": "Wildflower V",
+          "cost": 1,
+          "description": "[Unique] When a Promise card is activated, 1 Anticipation for each Bind stack of that card (1 time per turn)."
+        }
+      ]
+    },
+    {
+      "id": "c_30138_uni4",
+      "name": "Promise VOW",
+      "cost": 1,
+      "card_type": "Attack",
+      "description": "[Pulverize] [Retain] 300% Extra Attack. For each Bind stack, +300% base Damage Amount to this card, and for each Bind stack, increase Damage Amount of Promise LUV by 30% until Promise LUV is activated.",
+      "group": "combatant",
+      "kind": "epiphany",
+      "character_id": 30138,
+      "image": "deck-builder/data/combatants/dahlia/c_30138_uni4.webp"
+    },
+    {
+      "id": "c_30138_eps",
+      "name": "At the End of a Promise",
+      "cost": 5,
+      "card_type": "Attack",
+      "description": "500% Damage. 6 Anticipation. Increase base Damage Amount by 30% for each Bind that Blooming Energy cards have stacked this battle (max 10 stack(s)).",
+      "group": "combatant",
+      "kind": "ego",
+      "character_id": 30138,
+      "image": "deck-builder/data/combatants/dahlia/c_30138_eps.webp"
     },
     {
       "id": "c_1061_srt1",
@@ -1983,7 +2203,7 @@
           "level": 3,
           "name": "With All My Heart! III",
           "cost": 1,
-          "description": "[Quietus] 150% Damage. Change all 1-Cost or lower Exhaust cards in hand into Heart Breaker."
+          "description": "[Quietus] 150% Damage. Change all 1-Cost or lower ally Exhaust cards in hand into Heart Breaker."
         },
         {
           "level": 4,
@@ -2026,7 +2246,7 @@
           "level": 3,
           "name": "C'mere, Milk & Pong! III",
           "cost": 0,
-          "description": "Change all 0-Cost Exhaust Cards in hand into random Heart Bullets."
+          "description": "Change all ally 0-Cost Exhaust Cards in hand into random Heart Bullets."
         },
         {
           "level": 4,
@@ -2081,7 +2301,7 @@
           "level": 5,
           "name": "Pistol of Purification V",
           "cost": 1,
-          "description": "[Bullet] [Quietus] 180% Damage to all enemies. When this card is Discarded, activate Resonance inflicted on all enemies 2 time(s)."
+          "description": "[Bullet] [Quietus] 180% Damage to all enemies. When this card is Discarded, activate Resonance inflicted by allies on all enemies 2 time(s)."
         }
       ]
     },
@@ -2177,7 +2397,7 @@
       "name": "Exorcist's Formation",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile.",
+      "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile.",
       "group": "combatant",
       "kind": "starting",
       "character_id": 30048,
@@ -2187,31 +2407,31 @@
           "level": 1,
           "name": "Exorcist's Formation I",
           "cost": 1,
-          "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. +50% Damage Amount to those cards."
+          "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. +50% Damage Amount to those cards."
         },
         {
           "level": 2,
           "name": "Exorcist's Formation II",
           "cost": 1,
-          "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. At the start of the turn, Draw 1 Inferno Rhapsody."
+          "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. At the start of the turn, Draw 1 Inferno Rhapsody."
         },
         {
           "level": 3,
           "name": "Exorcist's Formation III",
           "cost": 0,
-          "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. Draw 2."
+          "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 8 Inferno Rhapsody in Draw Pile. Draw 2."
         },
         {
           "level": 4,
           "name": "Exorcist's Formation IV",
           "cost": 1,
-          "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 7 Inferno Rhapsody in Draw Pile. When Flame Arts is activated, 100% Extra Attack on the target."
+          "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 7 Inferno Rhapsody in Draw Pile. When Flame Arts is activated, 100% Extra Attack on the target."
         },
         {
           "level": 5,
           "name": "Exorcist's Formation V",
           "cost": 1,
-          "description": "[Initiation] [Unique] On Draw through an ability, 1 Descent. Create 6 Inferno Rhapsody: Heaven in Draw Pile."
+          "description": "[Initiation] [Unique] On Draw through an ally ability, 1 Descent. Create 6 Inferno Rhapsody: Heaven in Draw Pile."
         }
       ]
     },
@@ -2438,7 +2658,7 @@
           "level": 5,
           "name": "Anchor Shot V",
           "cost": 2,
-          "description": "[Pulverize] 350% Damage. +100% Damage Amount for each activation of this card (max 10). On Critical Hit, move to hand (1 time per turn)."
+          "description": "[Pulverize] 350% Damage. +100% Damage Amount for each activation of this card (max 10). On Critical Hit by this unit, move to hand (1 time per turn)."
         }
       ]
     },
@@ -2567,7 +2787,7 @@
           "level": 5,
           "name": "Charge Energy V",
           "cost": 0,
-          "description": "[Unique] Increases Damage Amount of Attacks Cards of this unit by 40%."
+          "description": "[Unique] Increase Damage Amount of Attack Cards of this unit by 40%."
         }
       ]
     },
@@ -2864,7 +3084,7 @@
           "level": 4,
           "name": "Quiver Reload IV",
           "cost": 1,
-          "description": "[Unique] [Lead] Create 2 Homing Arrow in Draw Pile. When an enemy is defeated, create 2 Homing Arrow in Draw Pile (5 time(s) per turn)."
+          "description": "[Unique] [Lead] Create 2 Homing Arrow in Draw Pile. When an enemy is defeated by allies, create 2 Homing Arrow in Draw Pile (5 time(s) per turn)."
         },
         {
           "level": 5,
@@ -2956,7 +3176,7 @@
           "level": 5,
           "name": "Draw & Release V",
           "cost": 2,
-          "description": "Increase Damage Amount of the next Attack Card of this unit by 30% for each card Drawn through an ability this turn (max 300%)."
+          "description": "Increase Damage Amount of the next Attack Card of this unit by 30% for each card Drawn through an ally ability this turn (max 300%)."
         }
       ]
     },
@@ -2965,7 +3185,7 @@
       "name": "Big Game Ranger",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Unique] [Lead] On Hit, 2 Zero In.",
+      "description": "[Unique] [Lead] On Hit by allies, 2 Zero In.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 30113,
@@ -2975,25 +3195,25 @@
           "level": 1,
           "name": "Big Game Ranger I",
           "cost": 1,
-          "description": "[Unique] [Lead] On Hit, 3 Zero In."
+          "description": "[Unique] [Lead] On Hit by allies, 3 Zero In."
         },
         {
           "level": 2,
           "name": "Big Game Ranger II",
           "cost": 0,
-          "description": "[Unique] [Initiation] Draw 2. On Hit, 2 Zero In."
+          "description": "[Unique] [Initiation] Draw 2. On Hit by allies, 2 Zero In."
         },
         {
           "level": 3,
           "name": "Big Game Ranger III",
           "cost": 1,
-          "description": "[Unique] [Lead] On Hit, 2 Zero In. When the Attunement effect is activated, 2 Zero In."
+          "description": "[Unique] [Lead] On Hit by allies, 2 Zero In. When the Attunement effect is activated, 2 Zero In."
         },
         {
           "level": 4,
           "name": "Big Game Ranger IV",
           "cost": 1,
-          "description": "[Unique] [Lead] When a harmful effect is applied through an ability, 5 Zero In."
+          "description": "[Unique] [Lead] When a harmful effect is applied through an ally ability, 5 Zero In."
         },
         {
           "level": 5,
@@ -3008,7 +3228,7 @@
       "name": "Vortex Arrow",
       "cost": 1,
       "card_type": "Attack",
-      "description": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ability this turn (max 8 cards).",
+      "description": "[Unique] Draw 3. 120% Damage to all enemies. +60% Damage Amount for each Attack Card Drawn through an ally ability this turn (max 8 cards).",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 30113,
@@ -3095,7 +3315,7 @@
       "name": "Fan of Daggers",
       "cost": 1,
       "card_type": "Attack",
-      "description": "[Haste] 60% × 3 Damage to random enemies. Commence the Hunt for each target hit.",
+      "description": "[Haste] 60% Damage to random enemies. Gain Commence the Hunt for each target Hit.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1043,
@@ -3105,7 +3325,7 @@
           "level": 1,
           "name": "Fan of Daggers I",
           "cost": 1,
-          "description": "[Haste] 90% × 3 Damage to random enemies. Commence the Hunt for each target hit."
+          "description": "[Haste] 90% Damage to random enemies. Gain Commence the Hunt for each target Hit."
         },
         {
           "level": 2,
@@ -3129,7 +3349,7 @@
           "level": 5,
           "name": "Fan of Daggers V",
           "cost": 2,
-          "description": "[Unique] At the start of the turn, 60% Damage × 2 to random enemies. Commence the Hunt equal to the number of targets hit."
+          "description": "[Unique] At the start of the turn, 60% Damage × 2 to random enemies. Gain Commence the Hunt for each target Hit."
         }
       ]
     },
@@ -3345,7 +3565,7 @@
           "level": 5,
           "name": "Brand of Annihilation V",
           "cost": 2,
-          "description": "400% Damage to all enemies. If a card was Exhausted this turn, 3 Agony on all enemies."
+          "description": "400% Damage to all enemies. If a card was Exhausted this turn, 3 Agony to all enemies."
         }
       ]
     },
@@ -3431,7 +3651,7 @@
           "level": 5,
           "name": "Oath of Vanity V",
           "cost": 0,
-          "description": "When 2 Futility cards are Exhausted, 2 Agony on all enemies."
+          "description": "When 2 Futility are Exhausted, 2 Agony to all enemies."
         }
       ]
     },
@@ -3754,7 +3974,7 @@
       "name": "S.S.S",
       "cost": 1,
       "card_type": "Attack",
-      "description": "100% Damage. For 1 turn, +40% Bullet card Damage.",
+      "description": "100% Damage. +40% Damage Amount to ally Bullet cards for 1 turn.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1021,
@@ -3764,13 +3984,13 @@
           "level": 1,
           "name": "S.S.S I",
           "cost": 1,
-          "description": "200% Damage. For 1 turn, +40% Bullet card Damage."
+          "description": "200% Damage. +40% Damage Amount to ally Bullet cards for 1 turn."
         },
         {
           "level": 2,
           "name": "S.S.S II",
           "cost": 1,
-          "description": "For 2 turns, +40% Bullet card Damage."
+          "description": "+40% Damage Amount to ally Bullet cards for 2 turns."
         },
         {
           "level": 3,
@@ -3782,7 +4002,7 @@
           "level": 4,
           "name": "S.S.S IV",
           "cost": 1,
-          "description": "150% Damage. +120% Damage Amount to the next Bullet card activated."
+          "description": "150% Damage. +120% Damage Amount to the next ally Bullet card activated."
         },
         {
           "level": 5,
@@ -3819,7 +4039,7 @@
           "level": 3,
           "name": "Flame Thrower III",
           "cost": 2,
-          "description": "270% Damage to all enemies. On Critical Hit, 150% Damage to all enemies."
+          "description": "270% Damage to all enemies. On Critical Hit by this unit, 150% Damage to all enemies."
         },
         {
           "level": 4,
@@ -3831,7 +4051,7 @@
           "level": 5,
           "name": "Flame Thrower V",
           "cost": 2,
-          "description": "270% Damage to all enemies. Create Launcher Bullet equal to number of targets hit."
+          "description": "270% Damage to all enemies. Create Launcher Bullet for each target Hit."
         }
       ]
     },
@@ -3856,7 +4076,7 @@
           "level": 2,
           "name": "Flashbang II",
           "cost": 1,
-          "description": "For 1 turn, when hitting a target with Shield, +50% Damage."
+          "description": "For 1 turn, when a target possessing Shield is Hit by this unit, +50% Damage Amount to this unit."
         },
         {
           "level": 3,
@@ -3874,7 +4094,7 @@
           "level": 5,
           "name": "Flashbang V",
           "cost": 1,
-          "description": "When hitting a target that has Shield, increase Damage Amount by 30%."
+          "description": "When a target possessing Shield is Hit by this unit, increase Damage Amount of this unit by 30%."
         }
       ]
     },
@@ -3883,7 +4103,7 @@
       "name": "R.P.G-7",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "When Bullet cards are Exhausted, 40% Fixed Damage.",
+      "description": "When Bullet cards are Exhausted, 40% Fixed Damage to all enemies.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1021,
@@ -4013,7 +4233,7 @@
       "name": "Seize the Opportunity",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Lead] 100% Shield. +120% Damage Amount to the next Bullet card activated.",
+      "description": "[Lead] 100% Shield. +120% Damage Amount to the next ally Bullet card activated.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1004,
@@ -4023,25 +4243,25 @@
           "level": 1,
           "name": "Seize the Opportunity I",
           "cost": 1,
-          "description": "[Lead] 150% Shield. +170% Damage Amount to the next Bullet card activated."
+          "description": "[Lead] 150% Shield. +170% Damage Amount to the next ally Bullet card activated."
         },
         {
           "level": 2,
           "name": "Seize the Opportunity II",
           "cost": 1,
-          "description": "[Lead] 100% Shield. +120% Damage Amount to the next 2 Bullet cards activated."
+          "description": "[Lead] 100% Shield. +120% Damage Amount to the next 2 ally Bullet cards activated."
         },
         {
           "level": 3,
           "name": "Seize the Opportunity III",
           "cost": 1,
-          "description": "[Lead] 100% Shield. +70% Damage Amount to Bullet cards for 1 turn."
+          "description": "[Lead] 100% Shield. +70% Damage Amount to ally Bullet cards for 1 turn."
         },
         {
           "level": 4,
           "name": "Seize the Opportunity IV",
           "cost": 1,
-          "description": "[Lead] 100% Shield. +100% Damage Amount to the next Attack Card activated."
+          "description": "[Lead] 100% Shield. +100% Damage Amount to the next ally Attack Card activated."
         },
         {
           "level": 5,
@@ -4315,7 +4535,7 @@
       "name": "Storm of Bitter Cold",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Lead] 2 Crystallization. When Shield is gained, 1 Counterattack.",
+      "description": "[Lead] 2 Crystallization. When Shield is gained by allies, 1 Counterattack.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1010,
@@ -4542,7 +4762,7 @@
       "name": "Shelter Strike",
       "cost": 1,
       "card_type": "Attack",
-      "description": "[Pulverize] Fixed Damage equal to Shield owned.",
+      "description": "[Pulverize] Fixed Damage equal to Shield held.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1028,
@@ -4586,7 +4806,7 @@
       "name": "Flame Dragon's Jewel",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card is activated, 1 Passion Weakness to the target.",
+      "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card of this unit is activated, 1 Passion Weakness to the target.",
       "group": "combatant",
       "kind": "starting",
       "character_id": 1027,
@@ -4596,31 +4816,31 @@
           "level": 1,
           "name": "Flame Dragon's Jewel I",
           "cost": 1,
-          "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 30%. When an Attack Card is activated, 1 Passion Weakness to the target."
+          "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 30%. When an Attack Card of this unit is activated, 1 Passion Weakness to the target."
         },
         {
           "level": 2,
           "name": "Flame Dragon's Jewel II",
           "cost": 1,
-          "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card is activated, 1 Tenacity Damage to the target."
+          "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card of this unit is activated, 1 Tenacity Damage to the target."
         },
         {
           "level": 3,
           "name": "Flame Dragon's Jewel III",
           "cost": 1,
-          "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card is activated, 1 Ember and 1 Passion Weakness to the target."
+          "description": "[Unique] [Initiation] Increase Damage Amount of Attack Cards of this unit by 20%. When an Attack Card of this unit is activated, 1 Ember and 1 Passion Weakness to the target."
         },
         {
           "level": 4,
           "name": "Flame Dragon's Jewel IV",
           "cost": 1,
-          "description": "[Unique] [Initiation] Increase Critical Chance of this unit by 30%. On Critical Hit, 1 Tenacity Damage, 1 Ember."
+          "description": "[Unique] [Initiation] Increase Critical Chance of this unit by 30%. On Critical Hit by this unit, 1 Tenacity Damage and 1 Ember to the target."
         },
         {
           "level": 5,
           "name": "Flame Dragon's Jewel V",
           "cost": 2,
-          "description": "[Initiation] On Ravage, 300% Damage to the target."
+          "description": "[Initiation] On Ravage by allies, 300% Damage to the target."
         }
       ]
     },
@@ -4824,7 +5044,7 @@
           "level": 3,
           "name": "Source of Water III",
           "cost": 0,
-          "description": "[Retain] Heal 150%. Gain 1 AP. Increase Heal Amount of the next card activated by 50%."
+          "description": "[Retain] Heal 150%. Gain 1 AP. Increase Heal Amount of the next ally card activated by 50%."
         },
         {
           "level": 4,
@@ -4867,7 +5087,7 @@
           "level": 3,
           "name": "Blessing of Waves III",
           "cost": 1,
-          "description": "[Retain] Heal 150%. Increase Heal Amount of the next card activated by 20% for each AP."
+          "description": "[Retain] Heal 150%. Increase Heal Amount of the next ally card activated by 20% for each AP."
         },
         {
           "level": 4,
@@ -4888,7 +5108,7 @@
       "name": "Tactical Analysis",
       "cost": 0,
       "card_type": "Skill",
-      "description": "1 Wave. +50% Heal Amount for 1 turn.",
+      "description": "1 Wave. +50% Heal Amount to allies for 1 turn.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1039,
@@ -4898,13 +5118,13 @@
           "level": 1,
           "name": "Tactical Analysis I",
           "cost": 0,
-          "description": "Heal 50%. 1 Wave. +50% Heal Amount for 2 turns."
+          "description": "Heal 50%. 1 Wave. +50% Heal Amount to allies for 2 turns."
         },
         {
           "level": 2,
           "name": "Tactical Analysis II",
           "cost": 0,
-          "description": "2 Wave. +50% Heal Amount for 1 turn."
+          "description": "2 Wave. +50% Heal Amount to allies for 1 turn."
         },
         {
           "level": 3,
@@ -4922,7 +5142,7 @@
           "level": 5,
           "name": "Tactical Analysis V",
           "cost": 0,
-          "description": "2 Wave. +50% Heal Amount."
+          "description": "2 Wave. +50% Heal Amount to allies."
         }
       ]
     },
@@ -4953,7 +5173,7 @@
           "level": 3,
           "name": "Whirlpool III",
           "cost": 2,
-          "description": "200% Damage to all enemies. Increase Heal Amount of the next card activated by 20% for each target hit."
+          "description": "200% Damage to all enemies. Increase Heal Amount of the next ally card activated by 20% for each target Hit."
         },
         {
           "level": 4,
@@ -5138,7 +5358,7 @@
           "level": 5,
           "name": "Voluntary Control V",
           "cost": 1,
-          "description": "[Unique] Each time a Basic Attack Card inflicts a Hit, 1 Voracity. +50% Damage Amount to Basic Attack Cards."
+          "description": "[Unique] Each time a Basic Attack Card inflicts a Hit, 1 Voracity. +50% Damage Amount to ally Basic Attack Cards."
         }
       ]
     },
@@ -5157,7 +5377,7 @@
           "level": 1,
           "name": "Domain of Voracity I",
           "cost": 1,
-          "description": "100% Defense-Based Damage to all enemies. Increase Tenacity Damage taken of the target by 100% until their next Ravage, and on Ravage, 3 Voracity."
+          "description": "100% Defense-Based Damage to all enemies. Increase Tenacity Damage taken of the target by 100% until their next Ravage, and on target Ravage, 3 Voracity to allies."
         },
         {
           "level": 2,
@@ -5169,7 +5389,7 @@
           "level": 3,
           "name": "Domain of Voracity III",
           "cost": 1,
-          "description": "150% Defense-Based Damage to all enemies. For the next 5 Hits against a target, Heal 40%."
+          "description": "150% Defense-Based Damage to all enemies. When the target is attacked for the next 5 time(s), Heal 40%."
         },
         {
           "level": 4,
@@ -5484,7 +5704,7 @@
           "level": 5,
           "name": "Hew (Ambush)",
           "cost": 3,
-          "description": "[Unique] [Initiation] [Exhaust] [Retain] 400% Defense-Based Damage. On ally Counterattack, proc this card. Incinerate: Create 1 Hew (Ambush) Lv. 1."
+          "description": "[Unique] [Initiation] [Exhaust] [Retain] 400% Defense-Based Damage. On Counterattack by allies, proc this card. Incinerate: Create 1 Hew (Ambush) Lv. 1."
         }
       ]
     },
@@ -5493,7 +5713,7 @@
       "name": "Experienced Strike",
       "cost": 1,
       "card_type": "Attack",
-      "description": "140% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of Exhaust cards by 20% for 1 turn.",
+      "description": "140% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of ally Exhaust cards by 20% for 1 turn.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 30047,
@@ -5503,7 +5723,7 @@
           "level": 1,
           "name": "Experienced Strike I",
           "cost": 1,
-          "description": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of Exhaust cards by 30% for 1 turn."
+          "description": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Damage Amount of ally Exhaust cards by 30% for 1 turn."
         },
         {
           "level": 2,
@@ -5515,7 +5735,7 @@
           "level": 3,
           "name": "Experienced Strike III",
           "cost": 1,
-          "description": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Shield Gain Amount of Skill Cards by 30% for 1 turn."
+          "description": "210% Defense-Based Damage. 20% DMG-Based Shield. Increase Shield Gain Amount of ally Skill Cards by 30% for 1 turn."
         },
         {
           "level": 4,
@@ -5579,7 +5799,7 @@
       "name": "Counterblade",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Unique] When Shield is gained through an ability, 1 Honed Edge.",
+      "description": "[Unique] When Shield is gained through an ally ability, 1 Honed Edge.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 30047,
@@ -5595,13 +5815,13 @@
           "level": 2,
           "name": "Counterblade II",
           "cost": 0,
-          "description": "[Unique] Increase Shield Gain Amount by 15%, and when Shield is gained through an ability, 1 Honed Edge."
+          "description": "[Unique] Increase Shield Gain Amount of allies by 15%, and when Shield is gained through an ally ability, 1 Honed Edge."
         },
         {
           "level": 3,
           "name": "Counterblade III",
           "cost": 0,
-          "description": "[Initiation] [Unique] When Shield is gained through an ability, 1 Honed Edge."
+          "description": "[Initiation] [Unique] When Shield is gained through an ally ability, 1 Honed Edge."
         },
         {
           "level": 4,
@@ -5613,7 +5833,7 @@
           "level": 5,
           "name": "Counterblade V",
           "cost": 1,
-          "description": "[Unique] At the start of the turn, proc the Hew card in hand 1 times."
+          "description": "[Unique] At the start of the turn, proc Hew in hand 1 times."
         }
       ]
     },
@@ -5795,7 +6015,7 @@
       "name": "Insatiable Cravings",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Unique] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn).",
+      "description": "[Unique] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn).",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 30117,
@@ -5805,13 +6025,13 @@
           "level": 1,
           "name": "Insatiable Cravings I",
           "cost": 0,
-          "description": "[Unique] [Initiation] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
+          "description": "[Unique] [Initiation] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (3 time(s) per turn)."
         },
         {
           "level": 2,
           "name": "Insatiable Cravings II",
           "cost": 1,
-          "description": "[Unique] When Fracture or Agony is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (4 time(s) per turn)."
+          "description": "[Unique] When Fracture or Agony inflicted by allies is activated through a Targeting Card, 2 Fracture and 3 Agony to the target (4 time(s) per turn)."
         },
         {
           "level": 3,
@@ -5823,13 +6043,13 @@
           "level": 4,
           "name": "Insatiable Cravings IV",
           "cost": 1,
-          "description": "[Unique] At the start of the turn, 3 Scorched to all enemies. At the end of the turn, remove Scorched from all enemies, then apply Fracture for each Scorched removed to the enemy with the highest HP (max 7)."
+          "description": "[Unique] At the start of the turn, 3 Scorched to all enemies. At the end of the turn, remove Scorched inflicted by allies from all enemies, then apply Fracture for each Scorched removed to the enemy with the highest HP (max 7)."
         },
         {
           "level": 5,
           "name": "Insatiable Cravings V",
           "cost": 1,
-          "description": "[Unique] When a harmful effect is applied through an ability, increase Damage Amount by 1% for 1 turn (max 30%)."
+          "description": "[Unique] When a harmful effect is applied through an ally ability, increase Damage Amount of allies by 1% for 1 turn (max 30%)."
         }
       ]
     },
@@ -5849,7 +6069,7 @@
       "name": "Maelstrom of Oblivion",
       "cost": 5,
       "card_type": "Attack",
-      "description": "400% Damage to all enemies. For each Fracture, Agony, and Scorched activated this turn, +50%, +20%, and +30% base Damage Amount, respectively (max 300%).",
+      "description": "400% Damage to all enemies. For each Fracture, Agony, and Scorched activated by allies this turn, +50%, +20%, and +30% base Damage Amount, respectively (max 300%).",
       "group": "combatant",
       "kind": "ego",
       "character_id": 30117,
@@ -5959,7 +6179,7 @@
           "level": 5,
           "name": "Growth Acceleration V",
           "cost": 1,
-          "description": "Heal 150%. Select 1 card of this unit in hand, then activate the Retain effect 2 time(s). When that card is a Sturdie decrease Stress of allies by 5."
+          "description": "Heal 150%. Select 1 card of this unit in hand, then activate the Retain effect 2 time(s). When that card is a Sturdie, decrease Stress of allies by 5."
         }
       ]
     },
@@ -6114,7 +6334,7 @@
           "level": 2,
           "name": "Wind Charge II",
           "cost": 1,
-          "description": "Add 1 Hit(s) to the next Attack Card activated. Decrease Damage Amount by 25%."
+          "description": "Add 1 Hit(s) to the next Attack Card activated. Decrease Damage Amount of allies by 25%."
         },
         {
           "level": 3,
@@ -6314,7 +6534,7 @@
       "name": "Strike of Darkness",
       "cost": 1,
       "card_type": "Attack",
-      "description": "[Lead] 100% Damage. Increase Damage Amount of Basic Attack Cards by 100% for 1 turn.",
+      "description": "[Lead] 100% Damage. Increase Damage Amount of ally Basic Attack Cards by 100% for 1 turn.",
       "group": "combatant",
       "kind": "starting",
       "character_id": 1056,
@@ -6324,13 +6544,13 @@
           "level": 1,
           "name": "Strike of Darkness I",
           "cost": 1,
-          "description": "[Lead] 150% Damage. Increases Damage Amount of Basic Attack Cards by 150% for 1 turn."
+          "description": "[Lead] 150% Damage. Increase Damage Amount of ally Basic Attack Cards by 150% for 1 turn."
         },
         {
           "level": 2,
           "name": "Strike of Darkness II",
           "cost": 1,
-          "description": "350% Damage. 20% DMG-Based Recovery. Decrease Damage Amount by 20% for 1 turn."
+          "description": "350% Damage. 20% DMG-Based Recovery. Decrease Damage Amount of allies by 20% for 1 turn."
         },
         {
           "level": 3,
@@ -6342,7 +6562,7 @@
           "level": 4,
           "name": "Strike of Darkness IV",
           "cost": 1,
-          "description": "[Unique] Increase Damage Amount of Basic Attack Cards by 80%."
+          "description": "[Unique] Increase Damage Amount of ally Basic Attack Cards by 80%."
         },
         {
           "level": 5,
@@ -6357,7 +6577,7 @@
       "name": "Resonating Darkness",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Unique] +40% Damage Amount to 1-Cost cards. At the end of the turn, Heal 60%.",
+      "description": "[Unique] +40% Damage Amount to ally 1-Cost cards. At the end of the turn, Heal 60%.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1056,
@@ -6367,31 +6587,31 @@
           "level": 1,
           "name": "Resonating Darkness I",
           "cost": 1,
-          "description": "[Unique] +60% Damage Amount to 1-Cost cards. At the end of the turn, Heal 90%."
+          "description": "[Unique] +60% Damage Amount to ally 1-Cost cards. At the end of the turn, Heal 90%."
         },
         {
           "level": 2,
           "name": "Resonating Darkness II",
           "cost": 1,
-          "description": "[Unique] +40% Damage Amount to Void Cards. At the end of the turn, Heal 90%."
+          "description": "[Unique] +40% Damage Amount to ally Void Cards. At the end of the turn, Heal 90%."
         },
         {
           "level": 3,
           "name": "Resonating Darkness III",
           "cost": 1,
-          "description": "[Unique] +40% Damage, Shield Gain, and Heal Amounts to 1-Cost cards. At the end of the turn, Heal 90%."
+          "description": "[Unique] +40% Damage, Shield Gain, and Heal Amounts to ally 1-Cost cards. At the end of the turn, Heal 90%."
         },
         {
           "level": 4,
           "name": "Resonating Darkness IV",
           "cost": 1,
-          "description": "[Unique] +40% Damage Amount to 1-Cost or lower cards. At the end of the turn, Heal 90%."
+          "description": "[Unique] +40% Damage Amount to ally 1-Cost or lower cards. At the end of the turn, Heal 90%."
         },
         {
           "level": 5,
           "name": "Resonating Darkness V",
           "cost": 0,
-          "description": "Heal 100%. For 1 turn, +80% Damage Amount to 1-Cost cards."
+          "description": "Heal 100%. +80% Damage Amount to ally 1-Cost cards for 1 turn."
         }
       ]
     },
@@ -6465,7 +6685,7 @@
           "level": 3,
           "name": "Dark Condensation III",
           "cost": 1,
-          "description": "For 1 turn, +50% Damage Amount of Void Attack Cards."
+          "description": "+50% Damage Amount to ally Void Attack Cards for 1 turn."
         },
         {
           "level": 4,
@@ -6681,7 +6901,7 @@
           "level": 3,
           "name": "Flower of Devoured Fate III",
           "cost": 0,
-          "description": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+          "description": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
         },
         {
           "level": 4,
@@ -7352,7 +7572,7 @@
           "level": 5,
           "name": "Blade of the Cycle V",
           "cost": 2,
-          "description": "[Pulverize] 500% Damage. 4 Brand of the Cycle. On Shield Break through this card, activate effect 1 more time (1 time per turn)."
+          "description": "[Pulverize] 500% Damage. 4 Brand of the Cycle. Shield Break: Activate effect 1 more time (1 time per turn)."
         }
       ]
     },
@@ -7427,7 +7647,7 @@
           "level": 3,
           "name": "High-Power Scope III",
           "cost": 1,
-          "description": "2 Mark. +50% Mark Damage for 1 turn."
+          "description": "2 Mark. +50% ally Mark Damage Amount for 1 turn."
         },
         {
           "level": 4,
@@ -7482,7 +7702,7 @@
           "level": 5,
           "name": "Target Spotted V",
           "cost": 1,
-          "description": "On Ravage, 200% Coordinated Attack to the target."
+          "description": "On Ravage by allies, 200% Coordinated Attack to the target."
         }
       ]
     },
@@ -7577,7 +7797,7 @@
       "name": "Sniper's Domain",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Unique] +80% Mark Damage.",
+      "description": "[Unique] +80% ally Mark Damage Amount.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 1005,
@@ -7621,7 +7841,7 @@
       "name": "Homing Laser",
       "cost": 0,
       "card_type": "Attack",
-      "description": "120% Damage. 2 Afterglow. On Ravage, move from Graveyard to hand.",
+      "description": "120% Damage. 2 Afterglow. On Ravage by allies, move from Graveyard to hand.",
       "group": "combatant",
       "kind": "starting",
       "character_id": 30075,
@@ -7631,13 +7851,13 @@
           "level": 1,
           "name": "Homing Laser I",
           "cost": 0,
-          "description": "180% Damage. On Ravage, move to hand. Destroy: Add 1 Hit(s)."
+          "description": "180% Damage. On Ravage by allies, move to hand. Destroy: Add 1 Hit(s)."
         },
         {
           "level": 2,
           "name": "Homing Laser II",
           "cost": 0,
-          "description": "180% Damage. 3 Afterglow. On Ravage, move to hand."
+          "description": "180% Damage. 3 Afterglow. On Ravage by allies, move to hand."
         },
         {
           "level": 3,
@@ -7729,7 +7949,7 @@
           "level": 3,
           "name": "Shining Core III",
           "cost": 1,
-          "description": "[Unique] [Initiation] Create 2 Homing Laser L. On Ravage, create 2 Homing Laser L."
+          "description": "[Unique] [Initiation] Create 2 Homing Laser L. On Ravage by allies, create 2 Homing Laser L."
         },
         {
           "level": 4,
@@ -7871,7 +8091,7 @@
           "level": 5,
           "name": "Music, Start! V",
           "cost": 0,
-          "description": "[Unique] [Opener] Exhaust all Basic Attack Cards. Create 1 of each Rhythm: Arpeggio in Draw Pile."
+          "description": "[Unique] [Opener] Exhaust all Basic Attack Cards. Create 1 of each Rhythm: Arpeggio of this unit in Draw Pile."
         }
       ]
     },
@@ -8020,7 +8240,7 @@
       "name": "Everyone's Idol",
       "cost": 7,
       "card_type": "Skill",
-      "description": "For the next 7 Rhythm cards activated, increase Damage Amount of Rhythm cards by 7%. If activated 7 times, add 1 Hit(s) to the next 7 Rhythm card(s) activated.",
+      "description": "For the next 7 Rhythm cards activated, increase Damage Amount of ally Rhythm cards by 7%. If activated 7 times, add 1 Hit(s) to the next 7 Rhythm card(s) activated.",
       "group": "combatant",
       "kind": "ego",
       "character_id": 1069,
@@ -8173,7 +8393,7 @@
           "level": 5,
           "name": "Creation and Destruction V",
           "cost": 5,
-          "description": "150% Defense-Based Damage for each Cost of this card. When a card is Exhausted, randomly change Cost of this card from. 1 - 9."
+          "description": "150% Defense-Based Damage for each Cost of this card. When a card is Exhausted, randomly change Cost of this card from 1 - 9."
         }
       ]
     },
@@ -8225,7 +8445,7 @@
       "name": "Event Horizon",
       "cost": 2,
       "card_type": "Skill",
-      "description": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next Attack Card by 40%.",
+      "description": "[Unique] [Form Upgrade 3] 1 AP. Draw 1. Increase Damage Amount of the first Hit of next ally Attack Card by 40%.",
       "group": "combatant",
       "kind": "epiphany",
       "character_id": 30084,
@@ -9004,7 +9224,7 @@
       "name": "Ambush",
       "cost": 0,
       "card_type": "Attack",
-      "description": "80% Damage. On Ravage, move this card from Graveyard to hand.",
+      "description": "80% Damage. On Ravage by allies, move this card from Graveyard to hand.",
       "group": "neutral",
       "kind": "neutral",
       "classes": [
@@ -9018,7 +9238,7 @@
       "name": "Tactical Action",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Initiation] Increase Damage Amount by 25% against targets that have Shield (cannot stack).",
+      "description": "[Initiation] Increase Damage Amount of allies by 25% against targets holding Shield (cannot stack).",
       "group": "neutral",
       "kind": "neutral",
       "classes": [
@@ -9784,7 +10004,7 @@
       "name": "Forbidden: Ecstasy of Violence",
       "cost": 9,
       "card_type": "Attack",
-      "description": "[Retain] 150% Damage × 4. When Drawing through an ability, decrease Cost of this card by 1.",
+      "description": "[Retain] 150% Damage × 4. On Draw through an ally ability, decrease Cost of this card by 1.",
       "group": "season",
       "kind": "power",
       "season": 1,
@@ -9795,7 +10015,7 @@
       "name": "Forbidden: Guidance of Futility",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Initiation] On Draw through an ability, Heal 40% and decrease Stress of a random Combatant by 1 (cannot stack).",
+      "description": "[Initiation] On Draw through an ally ability, Heal 40% and decrease Stress of a random Combatant by 1 (cannot stack).",
       "group": "season",
       "kind": "power",
       "season": 1,
@@ -9938,7 +10158,7 @@
       "name": "Rocket Punch",
       "cost": 0,
       "card_type": "Attack",
-      "description": "[Unactivatable] [Retain] [Exhaust] 400% Damage. Retain: +25% activation chance, and a 25% chance to proc this card.",
+      "description": "[Unactivatable] [Retain] [Exhaust] 400% Damage. Retain: +25% chance to proc, and has a 25% chance to proc this card.",
       "group": "season",
       "kind": "neutral",
       "season": 2,
@@ -10059,7 +10279,7 @@
       "name": "Persona",
       "cost": 1,
       "card_type": "Attack",
-      "description": "[Unique] 250% Damage. If a card was created this turn, increase Damage Amount by 50%.",
+      "description": "[Unique] 250% Damage. If a card was created this turn through an ability of this unit, increase Damage Amount by 50%.",
       "group": "season",
       "kind": "power",
       "season": 3,
@@ -10136,7 +10356,7 @@
       "name": "Persona",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Unique] +15% Damage Amount to the next Attack Card activated for each card in Graveyard (max 150%).",
+      "description": "[Unique] +15% Damage Amount for each card in Graveyard to the next ally Attack Card activated (max 150%).",
       "group": "season",
       "kind": "power",
       "season": 3,
@@ -10191,7 +10411,7 @@
       "name": "Persona",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Unique] [Exhaust 2] +30% Damage Amount to Bullet cards.",
+      "description": "[Unique] [Exhaust 2] +30% Damage Amount to ally Bullet cards.",
       "group": "season",
       "kind": "power",
       "season": 3,
@@ -10202,7 +10422,7 @@
       "name": "Persona",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Unique] Heal 250%. For 1 turn, when discarding a card, 1 Agony on a random enemy.",
+      "description": "[Unique] Heal 250%. For 1 turn, when a card is Discarded, 1 Agony to a random enemy.",
       "group": "season",
       "kind": "power",
       "season": 3,
@@ -10257,7 +10477,7 @@
       "name": "Whispers of Madness",
       "cost": 1,
       "card_type": "Skill",
-      "description": "Discard 1. +100% Damage Amount to the next Attack Card activated.",
+      "description": "Discard 1. +100% Damage Amount to the next ally Attack Card activated.",
       "group": "season",
       "kind": "neutral",
       "season": 3,
@@ -10323,7 +10543,7 @@
       "name": "Resonance of Truth",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Initiation] When Drawing through an ability, 1 Resonance to all enemies. (1 time per turn).",
+      "description": "[Initiation] On Draw through an ally ability, 1 Resonance to all enemies (1 time per turn).",
       "group": "season",
       "kind": "neutral",
       "season": 3,
@@ -10400,7 +10620,7 @@
       "name": "Knowledge Addiction",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Inquiry] For each card Drawn this turn, +20% Damage Amount to the next Attack Card activated for 1 turn (max 5).",
+      "description": "[Inquiry] For 1 turn, +20% Damage Amount for each card Drawn this turn to the next ally Attack Card activated (max 5).",
       "group": "season",
       "kind": "power",
       "season": 4,
@@ -10411,7 +10631,7 @@
       "name": "Knowledge Addiction",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Inquiry] For each card Drawn this turn, +30% Damage Amount to the next Attack Card activated for 1 turn (max 5).",
+      "description": "[Inquiry] For 1 turn, +30% Damage Amount for each card Drawn this turn to the next ally Attack Card activated (max 5).",
       "group": "season",
       "kind": "power",
       "season": 4,
@@ -10422,7 +10642,7 @@
       "name": "Knowledge Addiction",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Inquiry] For each card Drawn this turn, +40% Damage Amount to the next Attack Card activated for 1 turn (max 5).",
+      "description": "[Inquiry] For 1 turn, +40% Damage Amount for each card Drawn this turn to the next ally Attack Card activated (max 5).",
       "group": "season",
       "kind": "power",
       "season": 4,
@@ -10526,17 +10746,6 @@
       "kind": "power",
       "season": 4,
       "image": "encyclopedia/data/card-art/job_00617.webp"
-    },
-    {
-      "id": "card_ds04_des_10061",
-      "name": "Desire Manifestation: Inquiry",
-      "cost": 0,
-      "card_type": "Attack",
-      "description": "[Unique] [Exhaust] 600% Damage. Draw 2 cards of this unit.",
-      "group": "season",
-      "kind": "power",
-      "season": 4,
-      "image": "encyclopedia/data/card-art/job_00618.webp"
     },
     {
       "id": "card_ds04_des_20011",
@@ -10704,17 +10913,6 @@
       "image": "encyclopedia/data/card-art/job_00623.webp"
     },
     {
-      "id": "card_ds04_des_20061",
-      "name": "Desire Manifestation: Control",
-      "cost": 0,
-      "card_type": "Attack",
-      "description": "[Unique] [Exhaust] 700% Damage. 4 Scorched. At the start of the next turn, 4 Scorched.",
-      "group": "season",
-      "kind": "power",
-      "season": 4,
-      "image": "encyclopedia/data/card-art/job_00624.webp"
-    },
-    {
       "id": "card_ds04_des_30011",
       "name": "Obsession",
       "cost": 1,
@@ -10785,7 +10983,7 @@
       "name": "Sever Ties",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Claim] For 1 turn, +20% Damage Amount for each type of harmful effect possessed by the target (max 60%).",
+      "description": "[Claim] For 1 turn, +20% Damage Amount to this unit for each type of harmful effect possessed by the target (max 60%).",
       "group": "season",
       "kind": "power",
       "season": 4,
@@ -10796,7 +10994,7 @@
       "name": "Sever Ties",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Claim] For 1 turn, +30% Damage Amount for each type of harmful effect possessed by the target (max 90%).",
+      "description": "[Claim] For 1 turn, +30% Damage Amount to this unit for each type of harmful effect possessed by the target (max 90%).",
       "group": "season",
       "kind": "power",
       "season": 4,
@@ -10807,7 +11005,7 @@
       "name": "Sever Ties",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Claim] For 1 turn, +40% Damage Amount for each type of harmful effect possessed by the target (max 120%).",
+      "description": "[Claim] For 1 turn, +40% Damage Amount to this unit for each type of harmful effect possessed by the target (max 120%).",
       "group": "season",
       "kind": "power",
       "season": 4,
@@ -10878,17 +11076,6 @@
       "kind": "power",
       "season": 4,
       "image": "encyclopedia/data/card-art/job_00629.webp"
-    },
-    {
-      "id": "card_ds04_des_30061",
-      "name": "Desire Manifestation: Claim",
-      "cost": 0,
-      "card_type": "Attack",
-      "description": "[Unique] [Exhaust] 600% Damage. 5 Morale and Resolve for 1 turn.",
-      "group": "season",
-      "kind": "power",
-      "season": 4,
-      "image": "encyclopedia/data/card-art/job_00630.webp"
     },
     {
       "id": "card_ds04_des_40011",
@@ -11027,7 +11214,7 @@
       "name": "Feralization",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Survival] +50% Damage Amount for 1 turn (cannot stack). 2 Vulnerable to allies.",
+      "description": "[Survival] +50% Damage Amount to this unit for 1 turn (cannot stack). 2 Vulnerable to allies.",
       "group": "season",
       "kind": "power",
       "season": 4,
@@ -11038,7 +11225,7 @@
       "name": "Feralization",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Survival] +60% Damage Amount for 1 turn (cannot stack). 2 Vulnerable to allies.",
+      "description": "[Survival] +60% Damage Amount to this unit for 1 turn (cannot stack). 2 Vulnerable to allies.",
       "group": "season",
       "kind": "power",
       "season": 4,
@@ -11049,11 +11236,44 @@
       "name": "Feralization",
       "cost": 1,
       "card_type": "Skill",
-      "description": "[Survival] +75% Damage Amount for 1 turn (cannot stack). 2 Vulnerable to allies.",
+      "description": "[Survival] +75% Damage Amount to this unit for 1 turn (cannot stack). 2 Vulnerable to allies.",
       "group": "season",
       "kind": "power",
       "season": 4,
       "image": "encyclopedia/data/card-art/job_00635.webp"
+    },
+    {
+      "id": "card_ds04_des_10061",
+      "name": "Desire Manifestation: Inquiry",
+      "cost": 0,
+      "card_type": "Attack",
+      "description": "[Unique] [Exhaust] 600% Damage. Draw 2 cards of this unit.",
+      "group": "season",
+      "kind": "power",
+      "season": 4,
+      "image": "encyclopedia/data/card-art/job_00618.webp"
+    },
+    {
+      "id": "card_ds04_des_20061",
+      "name": "Desire Manifestation: Control",
+      "cost": 0,
+      "card_type": "Attack",
+      "description": "[Unique] [Exhaust] 700% Damage. 4 Scorched. At the start of the next turn, 4 Scorched.",
+      "group": "season",
+      "kind": "power",
+      "season": 4,
+      "image": "encyclopedia/data/card-art/job_00624.webp"
+    },
+    {
+      "id": "card_ds04_des_30061",
+      "name": "Desire Manifestation: Claim",
+      "cost": 0,
+      "card_type": "Attack",
+      "description": "[Unique] [Exhaust] 600% Damage. 5 Morale and Resolve for 1 turn.",
+      "group": "season",
+      "kind": "power",
+      "season": 4,
+      "image": "encyclopedia/data/card-art/job_00630.webp"
     },
     {
       "id": "card_ds04_des_40061",
@@ -11082,7 +11302,7 @@
       "name": "Barrier Utilization",
       "cost": 1,
       "card_type": "Skill",
-      "description": "120% Shield. For 1 turn, when attacked, 2 Scorched to the attacker (2 times per turn, cannot stack).",
+      "description": "120% Shield. For 1 turn, when allies are attacked, 2 Scorched to the attacker (2 times per turn, cannot stack).",
       "group": "season",
       "kind": "neutral",
       "season": 4,
@@ -11126,7 +11346,7 @@
       "name": "Inner Corruption",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "[Lead] When an enemy is defeated, apply 2 random effect(s) among Agony or Scorched to a random enemy (2 times per turn).",
+      "description": "[Lead] When an enemy is defeated by allies, apply 2 random effect(s) among Agony or Scorched to a random enemy (2 times per turn).",
       "group": "season",
       "kind": "neutral",
       "season": 4,
@@ -11148,7 +11368,7 @@
       "name": "Instinct Resonance",
       "cost": 2,
       "card_type": "Upgrade",
-      "description": "[Initiation] When a DoT effect is applied through an ability, 80% Fixed Damage × 4 to random enemies (1 time per turn, cannot stack).",
+      "description": "[Initiation] When a DoT effect is applied through an ally ability, 80% Fixed Damage × 4 to random enemies (1 time per turn, cannot stack).",
       "group": "season",
       "kind": "neutral",
       "season": 4,
@@ -11181,7 +11401,7 @@
       "name": "Warrior of the Bitter Cold",
       "cost": 1,
       "card_type": "Attack",
-      "description": "[Retain] [Pulverize] 120% Damage. When a card of this unit is created, if this card is in hand, +30% Damage Amount until activated. (max 180%).",
+      "description": "[Retain] [Pulverize] 120% Damage. If this card is in hand when a card is created through an ability of this unit, +30% Damage Amount until activated (max 180%).",
       "group": "season",
       "kind": "neutral",
       "season": 5,
@@ -11192,7 +11412,7 @@
       "name": "Herald's Armor",
       "cost": 2,
       "card_type": "Skill",
-      "description": "[Exhaust] 200% Shield. When an ally Upgrade Card is used, if this card is in hand, proc.",
+      "description": "[Exhaust] 200% Shield. When an Upgrade Card is used, if this card is in hand, proc.",
       "group": "season",
       "kind": "neutral",
       "season": 5,
@@ -11269,7 +11489,7 @@
       "name": "Enveloping Light",
       "cost": 1,
       "card_type": "Upgrade",
-      "description": "When an ally Skill or Upgrade Card is used, create 1 Celestial Wrath in hand (3 times per turn).",
+      "description": "When a Skill or Upgrade Card is used, create 1 Celestial Wrath in hand (3 times per turn).",
       "group": "season",
       "kind": "neutral",
       "season": 5,
@@ -11280,7 +11500,7 @@
       "name": "Defaced Relic",
       "cost": 2,
       "card_type": "Skill",
-      "description": "[Remove] Decrease Stress of all Combatants by -10. Gain 200 Credits.",
+      "description": "[Remove] Decrease Stress of allies by -10. Gain 200 Credits.",
       "group": "season",
       "kind": "neutral",
       "season": 5,
@@ -11291,7 +11511,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11302,7 +11522,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11313,7 +11533,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11324,7 +11544,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11335,7 +11555,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, +7% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, +7% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11346,7 +11566,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11357,7 +11577,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, +3% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, +3% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11368,7 +11588,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11379,7 +11599,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11390,7 +11610,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11401,7 +11621,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11412,7 +11632,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11423,7 +11643,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, +7% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, +7% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11434,7 +11654,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11445,7 +11665,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, +3% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, +3% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11456,7 +11676,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11467,7 +11687,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11478,7 +11698,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11489,7 +11709,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11500,7 +11720,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11511,7 +11731,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11522,7 +11742,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11533,7 +11753,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11544,7 +11764,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11555,7 +11775,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, +7% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11566,7 +11786,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11577,7 +11797,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, +3% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11588,7 +11808,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11643,7 +11863,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11654,7 +11874,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11665,7 +11885,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11676,7 +11896,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11687,7 +11907,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, +8% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, +8% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11698,7 +11918,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11709,7 +11929,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, +4% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, +4% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11720,7 +11940,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11731,7 +11951,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11742,7 +11962,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11753,7 +11973,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11764,7 +11984,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11775,7 +11995,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, +8% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, +8% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11786,7 +12006,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11797,7 +12017,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, +4% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, +4% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11808,7 +12028,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11819,7 +12039,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11830,7 +12050,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11841,7 +12061,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11852,7 +12072,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11863,7 +12083,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11874,7 +12094,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11885,7 +12105,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11896,7 +12116,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11907,7 +12127,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, +8% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11918,7 +12138,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11929,7 +12149,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, +4% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11940,7 +12160,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -11995,7 +12215,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12006,7 +12226,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12017,7 +12237,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12028,7 +12248,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12039,7 +12259,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, +9% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, +9% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12050,7 +12270,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12061,7 +12281,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, +5% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, +5% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12072,7 +12292,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12083,7 +12303,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12094,7 +12314,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12105,7 +12325,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12116,7 +12336,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12127,7 +12347,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, +9% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, +9% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12138,7 +12358,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12149,7 +12369,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, +5% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, +5% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12160,7 +12380,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12171,7 +12391,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12182,7 +12402,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12193,7 +12413,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12204,7 +12424,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12215,7 +12435,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12226,7 +12446,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12237,7 +12457,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12248,7 +12468,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12259,7 +12479,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, +9% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12270,7 +12490,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12281,7 +12501,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, +5% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12292,7 +12512,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12347,7 +12567,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12358,7 +12578,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12369,7 +12589,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12380,7 +12600,7 @@
       "name": "Memory: Suppression",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3-Hit or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3-Hit or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12391,7 +12611,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, +10% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, +10% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12402,7 +12622,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12413,7 +12633,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, +6% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, +6% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12424,7 +12644,7 @@
       "name": "Memory: Desire",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Attack Card with increased Tenacity Damage is activated, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When an Attack Card with increased Tenacity Damage is activated, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12435,7 +12655,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12446,7 +12666,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12457,7 +12677,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12468,7 +12688,7 @@
       "name": "Memory: Kingdom",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When base 3-Cost or higher ally Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When base 3-Cost or higher Attack Cards are activated 2 times in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12479,7 +12699,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, +10% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, +10% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12490,7 +12710,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12501,7 +12721,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, +6% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, +6% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12512,7 +12732,7 @@
       "name": "Memory: Golden",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When the total Cost of ally Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When the total Cost of Attack Cards activated in 1 turn is 8 or higher, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12523,7 +12743,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12534,7 +12754,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12545,7 +12765,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12556,7 +12776,7 @@
       "name": "Memory: Resentment",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When 3 ally Attack Cards are Discarded in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When 3 Attack Cards are Discarded in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12567,7 +12787,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12578,7 +12798,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12589,7 +12809,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12600,7 +12820,7 @@
       "name": "Memory: Lady",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When ally Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When Haste Attack Cards are activated 3 times in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12611,7 +12831,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, +10% Attack to this unit (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12622,7 +12842,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12633,7 +12853,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, +6% Attack to allies (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12644,7 +12864,7 @@
       "name": "Memory: Greed",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through ally Attack Cards in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
+      "description": "[Memory] [Opener] When All-Target Attacks are made 3 times through Attack Cards in 1 turn, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle).",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12699,7 +12919,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, +7% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, +7% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12710,7 +12930,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12721,7 +12941,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, +3% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, +3% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12732,7 +12952,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12743,7 +12963,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, +8% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, +8% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12754,7 +12974,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12765,7 +12985,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, +4% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, +4% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12776,7 +12996,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12787,7 +13007,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, +9% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, +9% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12798,7 +13018,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12809,7 +13029,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, +5% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, +5% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12820,7 +13040,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12831,7 +13051,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, +10% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, +10% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12842,7 +13062,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12853,7 +13073,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, +6% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, +6% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12864,7 +13084,7 @@
       "name": "Memory: Loss",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Skill Card is stacked, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice Attribute Attack Cards of this unit by 25%.",
+      "description": "[Memory] [Opener] When a Skill Card is stacked, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle). Increase Damage Amount of Justice-Attribute Attack Cards of this unit by 25%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12875,7 +13095,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, +7% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, +7% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12886,7 +13106,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12897,7 +13117,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, +3% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, +3% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12908,7 +13128,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12919,7 +13139,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, +8% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, +8% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12930,7 +13150,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12941,7 +13161,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, +4% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, +4% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12952,7 +13172,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12963,7 +13183,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, +9% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, +9% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12974,7 +13194,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12985,7 +13205,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, +5% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, +5% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -12996,7 +13216,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -13007,7 +13227,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, +10% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, +10% Attack to this unit (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -13018,7 +13238,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -13029,7 +13249,7 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, +6% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, +6% Attack to allies (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
@@ -13040,11 +13260,187 @@
       "name": "Memory: Duress",
       "cost": 0,
       "card_type": "Upgrade",
-      "description": "[Memory] [Opener] When an ally Basic Card is stacked, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
+      "description": "[Memory] [Opener] When a Basic Card is stacked, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle). Increase Damage Amount of allies by 15%.",
       "group": "season",
       "kind": "power",
       "season": 5,
       "image": "encyclopedia/data/card-art/job_00659.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_1_1",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, +7% Attack to this unit (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_1_2",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, increase Damage Amount of this unit by 9% (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_1_3",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, +3% Attack to allies (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_1_4",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, increase Damage Amount of allies by 5% (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_2_1",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, +8% Attack to this unit (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_2_2",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, increase Damage Amount of this unit by 11% (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_2_3",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, +4% Attack to allies (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_2_4",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, increase Damage Amount of allies by 6% (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_3_1",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, +9% Attack to this unit (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_3_2",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, increase Damage Amount of this unit by 13% (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_3_3",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, +5% Attack to allies (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_3_4",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, increase Damage Amount of allies by 7% (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_4_1",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, +10% Attack to this unit (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_4_2",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, increase Damage Amount of this unit by 15% (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_4_3",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, +6% Attack to allies (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
+    },
+    {
+      "id": "card_ds05_b_c3_4_4",
+      "name": "Memory: Promise",
+      "cost": 0,
+      "card_type": "Upgrade",
+      "description": "[Memory] [Opener] When a Bind card is created in Draw Pile, increase Damage Amount of allies by 8% (1 time per turn, 2 times per battle). +15% Critical Damage to ally Justice-Attribute Attack Cards (cannot stack).",
+      "group": "season",
+      "kind": "power",
+      "season": 5,
+      "image": "encyclopedia/data/card-art/job_00660.webp"
     },
     {
       "id": "card_ds05_mem_blank",
@@ -13381,7 +13777,7 @@
       "name": "Triniel",
       "cost": 2,
       "card_type": "Skill",
-      "description": "[Exhaust] At the start of the next turn, 300% Shield. When damage is taken, activate this card from Draw Pile and Discard Pile.",
+      "description": "[Exhaust] At the start of the next turn, 300% Shield. When Damage is taken by allies, activate this card from Draw Pile and Discard Pile.",
       "group": "monster",
       "kind": "monster",
       "faction": "Diallos Faction",
@@ -13562,7 +13958,7 @@
       "name": "Godmother's Benediction",
       "cost": 5,
       "card_type": "Status Ailment",
-      "description": "[Retain] [Exhaust] When hit, decrease Cost of this card by 1. When in hand, at the end of the turn, 1 Vulnerable and Weaken to allies.",
+      "description": "[Retain] [Exhaust] On Hit by allies, decrease Cost of this card by 1. If in hand at the end of the turn, 1 Vulnerable and Weaken to allies.",
       "group": "ailment",
       "kind": "ailment",
       "image": "encyclopedia/data/card-art/abnormal_curse_00069.webp"
@@ -13702,7 +14098,7 @@
       "name": "Curse of the Fairy",
       "cost": 1,
       "card_type": "Curse",
-      "description": "[Exhaust 2] If in hand, at the end of the turn, decrease Damage, Shield Gain, and Heal Amounts for the next card activated by 20%.",
+      "description": "[Exhaust 2] If in hand at the end of the turn, decrease Damage, Shield Gain, and Heal Amounts of the next ally card activated by 20%.",
       "group": "curse",
       "kind": "curse",
       "image": "encyclopedia/data/card-art/job_00227.webp"
@@ -13742,7 +14138,7 @@
       "name": "Ordeal of Praise",
       "cost": 1,
       "card_type": "Curse",
-      "description": "[Exhaust] If in hand, at the end of the turn, increase Stress of allies by 2.",
+      "description": "[Exhaust] If in hand at the end of the turn, increase Stress of allies by 2.",
       "group": "curse",
       "kind": "curse",
       "image": "encyclopedia/data/card-art/abnormal_curse_00076.webp"
@@ -13792,7 +14188,7 @@
       "name": "Kaleidoscopic Afterimage",
       "cost": 1,
       "card_type": "Curse",
-      "description": "[Remove] Increase Stress of allies by 20. +20% Critical Chance and +25% Critical Damage (cannot stack).",
+      "description": "[Remove] Increase Stress of allies by 20. +20% Critical Chance and +25% Critical Damage to allies (cannot stack).",
       "group": "curse",
       "kind": "curse",
       "image": "encyclopedia/data/card-art/abnormal_curse_00091.webp"
@@ -13819,15 +14215,15 @@
     },
     {
       "name": "Action Slow",
-      "definition": "When an ally Haste card is activated, decrease Morale of all enemies by 1 for 1 turn.\nOn effect activation, decrease Action Slow by 1."
+      "definition": "When a Haste card is activated, decrease Morale of all enemies by 1 for 1 turn.\nOn effect activation, decrease Action Slow by 1."
     },
     {
       "name": "Afterglow",
-      "definition": "+1 to Tenacity Damage of Attack Cards, and +100% Damage Amount against enemies in a Ravage state and enemies without Tenacity.\nOn effect activation, decrease Afterglow by 1."
+      "definition": "+1 to Tenacity Damage of Attack Cards, and +100% Damage Amount to this unit against enemies in a Ravage state and enemies without Tenacity.\nOn effect activation, decrease Afterglow by 1."
     },
     {
       "name": "Aftershock",
-      "definition": "When a target inflicted with this effect is attacked through a card, 300% Fixed Damage to remaining targets.\nWhen the effect is activated, decrease by 1."
+      "definition": "When the target is attacked through a card, 300% Fixed Damage to remaining enemies.\nOn effect activation, decrease by 1."
     },
     {
       "name": "Agony",
@@ -13838,8 +14234,12 @@
       "definition": "All piles except for the exhaust pile."
     },
     {
+      "name": "Anticipation",
+      "definition": "At 3 Anticipation, create 1 Promise LUV, then decrease Anticipation by 3."
+    },
+    {
       "name": "Arbitum - Damage Reduction",
-      "definition": "-% Damage Amount taken, and on effect activation, remove effect (cannot stack)."
+      "definition": "-% Damage Amount taken by allies, and on effect activation, remove effect (cannot stack)."
     },
     {
       "name": "Attack Weakness",
@@ -13867,11 +14267,15 @@
     },
     {
       "name": "Bind",
-      "definition": "When Bind cards of a given unit are in the same Pile other than the Activated Pile, or in hand, stack into 1 card."
+      "definition": "When Bind cards of a given unit are in the same Pile other than the Activated Pile and Exhaust Pile or in hand, stack into 1 card."
     },
     {
       "name": "Blessing",
       "definition": "When Shield in possession is lower than 30% of max Health, if this card moves from hand to Graveyard, 60% Fixed Shield."
+    },
+    {
+      "name": "Blooming Energy card",
+      "definition": "Blooming Energy, Blooming Energy: Surge, Blooming Energy: Pursuit, Blooming Energy: Full Bloom."
     },
     {
       "name": "Brand of Agony",
@@ -13899,15 +14303,15 @@
     },
     {
       "name": "Chronal Ascension",
-      "definition": "When Rita's Basic or Signature Cards are activated, use Chronal Ascension as Cost.\nUnable to gain Chronicle for Costs used through Chronal Ascension.\nAt the end of the turn, remove Chronal Ascension."
+      "definition": "When a Basic or Signature Card of this unit is activated, use Chronal Ascension as Cost.\nUnable to gain Chronicle for Costs used through Chronal Ascension.\nAt the end of the turn, remove Chronal Ascension."
     },
     {
       "name": "Chronicle",
-      "definition": "At the start of the turn, decrease all Chronicle.\nGain Chronal Ascension for each decreased (max 6).\nWhen Chronal Ascension is owned, unable to gain Chronicle."
+      "definition": "At the start of the turn, decrease all Chronicle.\nGain Chronal Ascension for each decreased (max 6).\nIf in a Chronal Ascension state, unable to gain Chronicle."
     },
     {
       "name": "Claim",
-      "definition": "Claim Synergy: Apply effect based on the total number of [ Claim ] talents possessed by allies.\n3+ Claim: When a harmful effect is applied to the enemy, 2 Morale for 1 turn (2 times per turn).\n5+ Claim: Increase DoT Amount by 35%.\n7+ Claim: At the start of battle, 9 Claim: Desire.\nWhen a Claim Card is activated, gain 1 Claim: Desire for each stack. When Claim: Desire reaches 10, create 1 Desire Manifestation: Claim card in hand."
+      "definition": "Claim Synergy: Apply effect based on the total number of [ Claim ] talents possessed by allies.\n3+ Claim: When a harmful effect is applied to the enemy, 2 Morale for 1 turn (2 times per turn).\n5+ Claim: Increase DoT Amount of allies by 35%.\n7+ Claim: At the start of battle, 9 Claim: Desire.\nWhen a Claim Card is activated, gain 1 Claim: Desire for each stack. When Claim: Desire reaches 10, create 1 Desire Manifestation: Claim card in hand."
     },
     {
       "name": "Combo",
@@ -13919,7 +14323,7 @@
     },
     {
       "name": "Control",
-      "definition": "Control Synergy: Apply effect based on the total number of [ Control ] talents possessed by allies.\n3+ Control: When an enemy acts, 2 Agony to all enemies.\n5+ Control: +5% Critical Chance for each enemy present.\n7+ Control: At the start of battle, 9 Control: Desire.\nWhen a Control Card is activated, gain 1 Control: Desire for each stack. When Control: Desire reaches 10, create 1 Desire Manifestation: Control card in hand."
+      "definition": "Control Synergy: Apply effect based on the total number of [ Control ] talents possessed by allies.\n3+ Control: When an enemy acts, 2 Agony to all enemies.\n5+ Control: +5% Critical Chance to allies for each enemy.\n7+ Control: At the start of battle, 9 Control: Desire.\nWhen a Control Card is activated, gain 1 Control: Desire for each stack. When Control: Desire reaches 10, create 1 Desire Manifestation: Control card in hand."
     },
     {
       "name": "Coordinated Attack",
@@ -13942,6 +14346,10 @@
       "definition": "Currency tradable in shops."
     },
     {
+      "name": "Critical",
+      "definition": "Chance to apply Critical Damage.\nDamage increases by the amount of Critical Damage."
+    },
+    {
       "name": "Crystallization",
       "definition": "At the end of the turn, gain 20% Fixed Shield for each Crystallization."
     },
@@ -13951,7 +14359,7 @@
     },
     {
       "name": "Cursed Shackles",
-      "definition": "When an Attack Card other than a Bind card is activated by allies on a target in a Cursed Shackles state, gain 1 Will-O'-Wisp for each Hit Count.\nWhen applied to a different target, remove Cursed Shackles."
+      "definition": "When the target is attacked through an Attack Card other than a Bind card, 1 Will-O'-Wisp to Chizuru.\nWhen applied to a different target, remove Cursed Shackles."
     },
     {
       "name": "Cursed Shackles:",
@@ -13971,7 +14379,7 @@
     },
     {
       "name": "Dark",
-      "definition": "At the start of the turn, move this card to hand and place it on the rightmost side of the hand.\nIf Light, Dark, and Bind are the only cards remaining in hand, coalesce the Light, Dark, and Sword Tassel cards into the Equilux card."
+      "definition": "At the start of the turn, this card moves to hand and is placed in the rightmost position in hand.\nIf Light, Dark, and Bind are the only cards in hand, coalesce the Light, Dark, and Sword Tassel into the Equilux card."
     },
     {
       "name": "Dark Mist Stance",
@@ -14055,11 +14463,11 @@
     },
     {
       "name": "Elasticity",
-      "definition": "On ally Extra Attack, Heal 50% for each Elasticity.\nOn activation, remove Elasticity (max 5 stack(s))."
+      "definition": "On ally Extra Attack, Heal 50% for each Elasticity of this unit.\nOn activation, remove Elasticity (max 5 stacks)."
     },
     {
       "name": "Ember",
-      "definition": "When hitting or putting a target in a Ravage state, deal +30% Damage for each stack of Ember the target has (up to 5 stacks). Upon activation, an Ember is removed."
+      "definition": "When the target is attacked while in a Ravage state or when they are inflicted with Ravage, +30% Damage Amount taken for each Ember in possession, and on effect activation, remove Ember (max 5 stacks)."
     },
     {
       "name": "Ephemeral",
@@ -14159,7 +14567,7 @@
     },
     {
       "name": "Honed Edge",
-      "definition": "Increase Defense-Based Damage Amount of Attack Cards by 20% for 1 turn (max 3 stack(s))."
+      "definition": "Increase Defense-Based Damage Amount of Attack Cards of this unit by 20% for 1 turn (max 3 stack(s))."
     },
     {
       "name": "Honed Edge+",
@@ -14191,7 +14599,7 @@
     },
     {
       "name": "Inquiry",
-      "definition": "Inquiry Synergy: Apply effect based on the total number of [ Inquiry ] talents possessed by allies.\n3+ Inquiry: On Draw, randomly apply 1 Weaken or Vulnerable to a random enemy (4 times per turn).\n5+ Inquiry: When a harmful effect is applied to the enemy, Draw 1 (2 times per turn).\n7+ Inquiry: At the start of battle, 9 Inquiry: Desire.\nWhen an Inquiry Card is activated, gain 1 Inquiry: Desire for each stack. When Inquiry: Desire reaches 10, create 1 Desire Manifestation: Inquiry card in hand."
+      "definition": "Inquiry Synergy: Apply effect based on the total number of [ Inquiry ] talents possessed by allies.\n3+ Inquiry: on Draw through an ally ability, randomly inflict 1 Weaken or Vulnerable on a random enemy (4 times per turn).\n5+ Inquiry: When a harmful effect is applied to the enemy, Draw 1 (2 times per turn).\n7+ Inquiry: At the start of battle, 9 Inquiry: Desire.\nWhen an Inquiry Card is activated, gain 1 Inquiry: Desire for each stack. When Inquiry: Desire reaches 10, create 1 Desire Manifestation: Inquiry card in hand."
     },
     {
       "name": "Inspiration",
@@ -14211,7 +14619,7 @@
     },
     {
       "name": "Kyrken's Aegis",
-      "definition": "Increase Damage Amount of Attack Cards by 20%, and increase final Damage Amount of Flicker Blade by 15%."
+      "definition": "Increase Damage Amount of Attack Cards by 20% and increase final Damage Amount of Flicker Blade by 15% to this unit."
     },
     {
       "name": "Launcher Bullet",
@@ -14223,7 +14631,7 @@
     },
     {
       "name": "Light",
-      "definition": "At the start of the turn, move this card to hand and place it on the leftmost side of the hand.\nIf Light, Dark, and Bind are the only cards remaining in hand, coalesce the Light, Dark, and Sword Tassel cards into the Equilux card."
+      "definition": "At the start of the turn, this card moves to hand and is placed in the leftmost position in hand.\nIf Light, Dark, and Bind are the only cards in hand, coalesce the Light, Dark, and Sword Tassel into the Equilux card."
     },
     {
       "name": "Link",
@@ -14235,7 +14643,7 @@
     },
     {
       "name": "Lux Blessing",
-      "definition": "Fixed Damage equal to Damage blocked by Shield, and increase Damage Amount by 50% for each Lux Engraving.\nOn effect activation, decrease by 1."
+      "definition": "Fixed Damage equal to Damage blocked by Shield, and increase Damage Amount by 50% for each Lux Engraving of this unit.\nOn effect activation, decrease by 1."
     },
     {
       "name": "Mark",
@@ -14243,7 +14651,7 @@
     },
     {
       "name": "Melting",
-      "definition": "Increase Damage Amount taken from Justice Cards by 15% for X turn(s).\nWhen attacked by the Justice Attribute 3 times, add Hypermelting (1 time per turn).\nAt the end of the turn, decrease Melting by 1."
+      "definition": "Increase Damage Amount taken from Justice Cards by 15% for X turn(s).\nWhen the target is attacked through Justice 3 times, add Hypermelting (1 time per turn).\nAt the end of the turn, decrease Melting by 1."
     },
     {
       "name": "Memory",
@@ -14251,7 +14659,7 @@
     },
     {
       "name": "Metallization",
-      "definition": "When Shield is gained through an ability, 80% Defense-Based Damage to a random enemy, 80% Shield, and decrease Metallization by 1."
+      "definition": "When Shield is gained through an ally ability, 80% Defense-Based Damage to a random enemy, 80% Shield, and decrease Metallization by 1."
     },
     {
       "name": "Morale",
@@ -14259,7 +14667,7 @@
     },
     {
       "name": "Morale Leech",
-      "definition": "Decrease Morale of the target by 1, increase ally Morale by 1."
+      "definition": "Decrease Morale of the target by 1, and 1 Morale to allies."
     },
     {
       "name": "Next Turn Draw",
@@ -14283,11 +14691,15 @@
     },
     {
       "name": "Predation",
-      "definition": "If in a Voracity state, +80% Damage Amount dealt by Attack Cards.\nWhen the effect is activated, decrease by 1."
+      "definition": "If in a Voracity state, +80% Damage Amount dealt by ally Attack Cards.\nOn effect activation, decrease by 1."
     },
     {
       "name": "Proc",
       "definition": "Activating a card through an effect."
+    },
+    {
+      "name": "Promise card",
+      "definition": "Promise VOW, Promise LUV."
     },
     {
       "name": "Pulverize",
@@ -14315,11 +14727,11 @@
     },
     {
       "name": "Ravage",
-      "definition": "When the monster's Tenacity is fully reduced, activate effect.\nOn Ravage, gain 1 Action Point."
+      "definition": "When Tenacity of the monster is fully decreased, activate effect.\nOn Ravage by allies, gain 1 AP."
     },
     {
       "name": "Ravage:",
-      "definition": "When the monster's Tenacity is fully reduced, activate effect.\nOn Ravage, gain 1 Action Point."
+      "definition": "When Tenacity of the monster is fully decreased, activate effect.\nOn Ravage by allies, gain 1 AP."
     },
     {
       "name": "Recover",
@@ -14332,6 +14744,10 @@
     {
       "name": "Remove",
       "definition": "When this card is activated, completely remove it from Deck.\nThis card cannot be saved."
+    },
+    {
+      "name": "Rendez-vous",
+      "definition": "+25% Weakness Damage Amount to ally Justice Attack Cards and increase Damage Amount of those same cards by 60%.\nWhen the effect of an ally Justice Attack Card is activated, decrease Rendez-vous by 1."
     },
     {
       "name": "Resolve",
@@ -14382,8 +14798,8 @@
       "definition": "Decrease Damage Amount taken until the next turn."
     },
     {
-      "name": "Shield Break",
-      "definition": "An effect that is activated when Shield of a target is removed through a card."
+      "name": "Shield Break:",
+      "definition": "An effect that is enabled when the target's Shield is removed through cards."
     },
     {
       "name": "Shield Retention",
@@ -14407,7 +14823,7 @@
     },
     {
       "name": "Survival",
-      "definition": "Survival Synergy: Apply effect based on the total number of [ Survival ] talents possessed by allies.\n3+ Survival: Decrease Damage Amount taken by 10%, and at the end of the turn, 100% Fixed Shield.\n5+ Survival: At the start of the turn, when at 50% or more of Max HP, 3 Morale, Resolve, and Fortitude for 1 turn.\n7+ Survival: At the start of battle, 9 Survival: Desire.\nWhen a Survival card is activated, gain 1 Survival: Desire for each stack, and when Survival: Desire reaches 10 stacks, create 1 Desire Manifestation: Survival card in hand."
+      "definition": "Survival Synergy: Apply effect based on the total number of [ Survival ] talents possessed by allies.\n3+ Survival: Decrease Damage Amount taken by allies by 10%, and at the end of the turn, 100% Fixed Shield.\n5+ Survival: At the start of the turn, when at 50% or more of Max HP, 3 Morale, Resolve, and Fortitude for 1 turn.\n7+ Survival: At the start of battle, 9 Survival: Desire.\nWhen a Survival card is activated, gain 1 Survival: Desire for each stack, and when Survival: Desire reaches 10 stacks, create 1 Desire Manifestation: Survival card in hand."
     },
     {
       "name": "Tenacity",
@@ -14431,7 +14847,7 @@
     },
     {
       "name": "Voracity",
-      "definition": "When Hitting with an Attack Card, 40% Fixed Heal.\nIf Health is 50% or higher, +30% Damage Amount dealt by Attack Cards.\nWhen the effect is activated, decrease by 1.\n(max 30 stacks)."
+      "definition": "When Hitting with an Attack Card, Fixed Heal 40%.\nIf HP is 50% or higher, +30% Damage Amount dealt by ally Attack Cards.\nOn effect activation, decrease by 1.\n(max 30 stack(s))."
     },
     {
       "name": "Vulnerable",
@@ -14486,6 +14902,22 @@
     {
       "name": "Ballista",
       "id": "c_1033_cre1"
+    },
+    {
+      "name": "Blooming Energy",
+      "id": "c_30138_srt4_mut1"
+    },
+    {
+      "name": "Blooming Energy: Full Bloom",
+      "id": "c_30138_srt4_mut4"
+    },
+    {
+      "name": "Blooming Energy: Pursuit",
+      "id": "c_30138_srt4_mut3"
+    },
+    {
+      "name": "Blooming Energy: Surge",
+      "id": "c_30138_srt4_mut2"
     },
     {
       "name": "Blue Flame",
@@ -14664,6 +15096,10 @@
       "id": "c_1033_cre2"
     },
     {
+      "name": "Promise LUV",
+      "id": "c_30138_uni4_mut1"
+    },
+    {
       "name": "Reckoning",
       "id": "c_30117_uni4_mut1"
     },
@@ -14834,7 +15270,7 @@
       "name": "Softie ★",
       "cost": 0,
       "card_type": "Skill",
-      "description": "[Exhaust] [Retain] [Creation] Increase Damage Amount by 10% for 1 turn. Retain: Increase Damage Amount of the next Attack Card activated by 10% (max 350%).",
+      "description": "[Exhaust] [Retain] [Creation] Increase Damage Amount of allies by 10% for 1 turn. Retain: Increase Damage Amount of the next ally Attack Card activated by 10% (max 350%).",
       "image": "deck-builder/data/combatants/orlea/c_1024_cre1.webp"
     },
     {
@@ -14842,7 +15278,7 @@
       "name": "Softie ★★★",
       "cost": 0,
       "card_type": "Skill",
-      "description": "[Exhaust] [Retain] [Creation] Increase Damage Amount by 35% for 1 turn. Retain: Increase Damage Amount of the next Attack Card activated by 35% (max 350%).",
+      "description": "[Exhaust] [Retain] [Creation] Increase Damage Amount of allies by 35% for 1 turn. Retain: Increase Damage Amount of the next ally Attack Card activated by 35% (max 350%).",
       "image": "deck-builder/data/combatants/orlea/c_1024_cre3.webp"
     },
     {
@@ -14882,7 +15318,7 @@
       "name": "Ballista",
       "cost": 0,
       "card_type": "Attack",
-      "description": "[Unactivatable] [Ephemeral] [Ballista] 150% Extra Attack to a random enemy. At the end of the turn, proc.",
+      "description": "[Unactivatable] [Ephemeral] [Ballista] 150% Extra Attack to a random enemy. When Ephemeral is activated, proc.",
       "image": "deck-builder/data/combatants/veronica/c_1033_cre1.webp"
     },
     {
@@ -14890,7 +15326,7 @@
       "name": "Piercing Ballista",
       "cost": 0,
       "card_type": "Attack",
-      "description": "[Unactivatable] [Ephemeral] [Ballista] 200% Piercing Damage to a random enemy. If the target possesses Shield, +50% Damage Amount. At the end of the turn, proc.",
+      "description": "[Unactivatable] [Ephemeral] [Ballista] 200% Piercing Damage to a random enemy. If the target possesses Shield, +50% Damage Amount. When Ephemeral is activated, proc.",
       "image": "deck-builder/data/combatants/veronica/c_1033_cre2.webp"
     },
     {
@@ -14898,7 +15334,7 @@
       "name": "Enhanced Ballista",
       "cost": 0,
       "card_type": "Attack",
-      "description": "[Unactivatable] [Ephemeral] [Ballista] 200% Extra Attack to a random enemy. +30% Critical Chance. At the end of the turn, proc.",
+      "description": "[Unactivatable] [Ephemeral] [Ballista] 200% Extra Attack to a random enemy. +30% Critical Chance. When Ephemeral is activated, proc.",
       "image": "deck-builder/data/combatants/veronica/c_1033_cre3.webp"
     },
     {
@@ -14906,7 +15342,7 @@
       "name": "Giant Ballista",
       "cost": 0,
       "card_type": "Attack",
-      "description": "[Unactivatable] [Ephemeral] [Ballista] 150% Extra Attack to all enemies. At the end of the turn, proc.",
+      "description": "[Unactivatable] [Ephemeral] [Ballista] 150% Extra Attack to all enemies. When Ephemeral is activated, proc.",
       "image": "deck-builder/data/combatants/veronica/c_1033_cre4.webp"
     },
     {
@@ -14914,7 +15350,7 @@
       "name": "Shelling Ballista",
       "cost": 0,
       "card_type": "Attack",
-      "description": "[Unactivatable] [Ephemeral] [Ballista] 100% Extra Attack to random enemies. At the end of the turn, proc.",
+      "description": "[Unactivatable] [Ephemeral] [Ballista] 100% Extra Attack to random enemies. When Ephemeral is activated, proc.",
       "image": "deck-builder/data/combatants/veronica/c_1033_cre5.webp"
     },
     {
@@ -14922,7 +15358,7 @@
       "name": "Micro Ballista",
       "cost": 0,
       "card_type": "Attack",
-      "description": "[Unactivatable] [Ephemeral] [Ballista] 40% Extra Attack to a random enemy. At the end of the turn, proc.",
+      "description": "[Unactivatable] [Ephemeral] [Ballista] 40% Extra Attack to a random enemy. When Ephemeral is activated, proc.",
       "image": "deck-builder/data/combatants/veronica/c_1033_cre6.webp"
     },
     {
@@ -15098,7 +15534,7 @@
       "name": "Hew (Ambush) Lv. 1",
       "cost": 3,
       "card_type": "Attack",
-      "description": "[Unique] [Exhaust] [Retain] 480% Defense-Based Damage. On ally Counterattack, proc this card. Incinerate: Create 1 Hew (Ambush) Lv. 2.",
+      "description": "[Unique] [Exhaust] [Retain] 480% Defense-Based Damage. On Counterattack by allies, proc this card. Incinerate: Create 1 Hew (Ambush) Lv. 2.",
       "image": "deck-builder/data/combatants/nine/c_30047_srt4.webp"
     },
     {
@@ -15130,7 +15566,7 @@
       "name": "Homing Laser L",
       "cost": 0,
       "card_type": "Attack",
-      "description": "[Exhaust 2] 60% Damage. 1 Afterglow. On Ravage, move from Graveyard to hand.",
+      "description": "[Exhaust 2] 60% Damage. 1 Afterglow. On Ravage by allies, move from Graveyard to hand.",
       "image": "deck-builder/data/combatants/sereniel/c_30075_srt4.webp"
     },
     {
@@ -15242,7 +15678,7 @@
       "name": "Shard:Light (Cycle)",
       "cost": 2,
       "card_type": "Attack",
-      "description": "[Light] [Unique] [Retain] 120% Damage to a random enemy. Create 1 Sword Tassel. When a card is Discarded through an ability, activate effect (2 times per turn).",
+      "description": "[Light] [Unique] [Retain] 120% Damage to a random enemy. Create 1 Sword Tassel. When a card is Discarded through an ally ability, activate effect (2 times per turn).",
       "image": "encyclopedia/data/card-art/unique_30134_06.webp"
     },
     {
@@ -15250,7 +15686,7 @@
       "name": "Shard:Dark (Cycle)",
       "cost": 2,
       "card_type": "Attack",
-      "description": "[Dark] [Unique] [Retain] 120% Damage to a random enemy. Create 1 Sword Tassel. On Draw through an ability, activate effect (2 times per turn).",
+      "description": "[Dark] [Unique] [Retain] 120% Damage to a random enemy. Create 1 Sword Tassel. On Draw through an ally ability, activate effect (2 times per turn).",
       "image": "encyclopedia/data/card-art/unique_30134_07.webp"
     },
     {
@@ -15258,7 +15694,7 @@
       "name": "Shard:Light (Aegis)",
       "cost": 2,
       "card_type": "Attack",
-      "description": "[Light] [Unique] [Retain] 240% Damage to a random enemy. Create 1 Sword Tassel. When attacked, activate effect (1 time per turn).",
+      "description": "[Light] [Unique] [Retain] 240% Damage to a random enemy. Create 1 Sword Tassel. When an ally is attacked, activate effect (1 time per turn).",
       "image": "encyclopedia/data/card-art/unique_30134_06.webp"
     },
     {
@@ -15266,7 +15702,7 @@
       "name": "Shard:Dark (Aegis)",
       "cost": 2,
       "card_type": "Attack",
-      "description": "[Dark] [Unique] [Retain] 240% Damage to a random enemy. Create 1 Sword Tassel. When Shield is gained through an ability, activate effect (1 time per turn).",
+      "description": "[Dark] [Unique] [Retain] 240% Damage to a random enemy. Create 1 Sword Tassel. When Shield is gained through an ally ability, activate effect (1 time per turn).",
       "image": "encyclopedia/data/card-art/unique_30134_07.webp"
     },
     {
@@ -15290,7 +15726,7 @@
       "name": "Shard:Light (Unbound)",
       "cost": 2,
       "card_type": "Attack",
-      "description": "[Light] [Unique] [Retain] 120% Damage to a random enemy. Create 1 Sword Tassel. When AP is gained through an ability, activate effect (2 times per turn).",
+      "description": "[Light] [Unique] [Retain] 120% Damage to a random enemy. Create 1 Sword Tassel. When AP is gained through an ally ability, activate effect (2 times per turn).",
       "image": "encyclopedia/data/card-art/unique_30134_06.webp"
     },
     {
@@ -15308,6 +15744,46 @@
       "card_type": "Skill",
       "description": "Heal 60%. When the Bind effect of this card is stacked, Heal 60%.",
       "image": "deck-builder/data/combatants/blazebell/c_30136_srt2.webp"
+    },
+    {
+      "id": "c_30138_srt4_mut1",
+      "name": "Blooming Energy",
+      "cost": 0,
+      "card_type": "Attack",
+      "description": "[Residue] [Unactivatable] 180% Extra Attack to a random enemy. +40% base Damage Amount for each Bind stack. 1 Anticipation. At the end of the turn, proc this card.",
+      "image": "deck-builder/data/combatants/dahlia/c_30138_srt4_mut1.webp"
+    },
+    {
+      "id": "c_30138_srt4_mut2",
+      "name": "Blooming Energy: Surge",
+      "cost": 0,
+      "card_type": "Attack",
+      "description": "[Residue] [Unactivatable] 240% Extra Attack to a random enemy. +60% base Damage Amount for each Bind stack. 1 Anticipation. At the end of the turn, proc this card.",
+      "image": "deck-builder/data/combatants/dahlia/c_30138_srt4_mut2.webp"
+    },
+    {
+      "id": "c_30138_srt4_mut3",
+      "name": "Blooming Energy: Pursuit",
+      "cost": 0,
+      "card_type": "Attack",
+      "description": "[Residue] [Unactivatable] 210% Extra Attack to a random enemy. +50% base Damage Amount for each Bind stack. 1 Anticipation. If the target has Shield, +50% Critical Damage. At the end of the turn, proc this card.",
+      "image": "deck-builder/data/combatants/dahlia/c_30138_srt4_mut3.webp"
+    },
+    {
+      "id": "c_30138_srt4_mut4",
+      "name": "Blooming Energy: Full Bloom",
+      "cost": 0,
+      "card_type": "Attack",
+      "description": "[Residue] [Unactivatable] 60% Extra Attack to a random enemy for each Bind stack. 1 Anticipation. At max stacks, add 1 Hit(s) and 1 Anticipation. At the end of the turn, proc this card.",
+      "image": "deck-builder/data/combatants/dahlia/c_30138_srt4_mut4.webp"
+    },
+    {
+      "id": "c_30138_uni4_mut1",
+      "name": "Promise LUV",
+      "cost": 1,
+      "card_type": "Attack",
+      "description": "[Exhaust] [Pulverize] [Retain] 210% Extra Attack. For each Bind stack, +210% base Damage Amount.",
+      "image": "deck-builder/data/combatants/dahlia/c_30138_uni4_mut1.webp"
     }
   ]
 }

@@ -262,6 +262,10 @@
     "cardId": "c_1060_uni4_mut",
     "_why": "Shadow of the Moon+, which shares its art with Shadow of the Moon"
   },
+  "Dahlia!K34": {
+    "cardId": "c_30138_srt4_mut4",
+    "_why": "Blooming Energy: Full Bloom, which shares its art with Blooming Charge"
+  },
   "Fei!N10": {
     "epiphany": 1,
     "divine": "div_0015",
@@ -309,6 +313,41 @@
     "epiphany": 0,
     "divine": "div_0130",
     "_why": "Anchor Shot: +100% per use and nothing more; Vytor Weakness Attack line"
+  },
+  "Haru!T12": {
+    "epiphany": 5,
+    "divine": "div_0090",
+    "_why": "Anchor Pointer V: +25% Critical Chance; Nihilum Draw 1, which a new 2 Morale line ties on letters"
+  },
+  "Haru!V11": {
+    "epiphany": 5,
+    "divine": "div_0090",
+    "_why": "Anchor Pointer V: +25% Critical Chance; Nihilum Draw 1, which a new 2 Morale line ties on letters"
+  },
+  "Haru!W11": {
+    "epiphany": 5,
+    "divine": "div_0090",
+    "_why": "Anchor Pointer V: +25% Critical Chance; Nihilum Draw 1, which a new 2 Morale line ties on letters"
+  },
+  "Haru!X11": {
+    "epiphany": 5,
+    "divine": "div_0090",
+    "_why": "Anchor Pointer V: +25% Critical Chance; Nihilum Draw 1, which a new 2 Morale line ties on letters"
+  },
+  "Haru!I11": {
+    "epiphany": 0,
+    "divine": "div_0150",
+    "_why": "Anchor Pointer in an older wording with a Morale line; Vytor Draw 1"
+  },
+  "Haru!J11": {
+    "epiphany": 0,
+    "divine": "div_0150",
+    "_why": "Anchor Pointer in an older wording with a Morale line; Vytor Draw 1"
+  },
+  "Haru!K11": {
+    "epiphany": 0,
+    "divine": "div_0150",
+    "_why": "Anchor Pointer in an older wording with a Morale line; Vytor Draw 1"
   },
   "Heidemarie!B11": {
     "epiphany": 3,
@@ -439,6 +478,22 @@
     "epiphany": 5,
     "divine": "div_0015",
     "_why": "Echo of Futility: +30% per Futility created; Caligo Neutral Card line"
+  },
+  "Lucas!AA15": {
+    "epiphany": 1,
+    "_why": "S.S.S I in its old wording, For 1 turn +40% Bullet card Damage, with the 200% scaled to 252%"
+  },
+  "Lucas!AB15": {
+    "epiphany": 1,
+    "_why": "S.S.S I in its old wording, For 1 turn +40% Bullet card Damage, with the 200% scaled to 252%"
+  },
+  "Lucas!AC15": {
+    "epiphany": 1,
+    "_why": "S.S.S I in its old wording, For 1 turn +40% Bullet card Damage, with the 200% scaled to 252%"
+  },
+  "Lucas!AD15": {
+    "epiphany": 1,
+    "_why": "S.S.S I in its old wording, For 1 turn +40% Bullet card Damage, with the 200% scaled to 252%"
   },
   "Magna!B3": {
     "epiphany": 2,
@@ -768,6 +823,21 @@
     "epiphany": 0,
     "divine": "div_0074",
     "_why": "G Chord: procs the top card; Diallos Draw 1"
+  },
+  "Nia!O25": {
+    "epiphany": 0,
+    "divine": "div_0074",
+    "_why": "Soul Riff in an older wording with a 2 Morale line, which a new 2 Morale divine line takes; Diallos Draw 1"
+  },
+  "Nia!U13": {
+    "epiphany": 0,
+    "divine": "div_0074",
+    "_why": "Soul Riff in an older wording with a 2 Morale line, which a new 2 Morale divine line takes; Diallos Draw 1"
+  },
+  "Nia!U19": {
+    "epiphany": 0,
+    "divine": "div_0074",
+    "_why": "Soul Riff in an older wording with a 2 Morale line, which a new 2 Morale divine line takes; Diallos Draw 1"
   },
   "Nine!B16": {
     "epiphany": 1,

@@ -41,7 +41,7 @@
               "name": "Sniper's Domain",
               "cost": 0,
               "text": {
-                "en": "[Unique] +80% Mark Damage."
+                "en": "[Unique] +80% ally Mark Damage Amount."
               }
             },
             {
@@ -330,7 +330,7 @@
               "name": "Sniper's Domain",
               "cost": 0,
               "text": {
-                "en": "[Unique] +80% Mark Damage."
+                "en": "[Unique] +80% ally Mark Damage Amount."
               }
             }
           ]
@@ -428,7 +428,7 @@
               "name": "Sniper's Domain",
               "cost": 0,
               "text": {
-                "en": "[Unique] +80% Mark Damage."
+                "en": "[Unique] +80% ally Mark Damage Amount."
               }
             }
           ]
@@ -527,7 +527,7 @@
               "name": "Sniper's Domain",
               "cost": 0,
               "text": {
-                "en": "[Unique] +80% Mark Damage."
+                "en": "[Unique] +80% ally Mark Damage Amount."
               }
             }
           ]
@@ -735,7 +735,7 @@
               "name": "Sniper's Domain",
               "cost": 0,
               "text": {
-                "en": "[Unique] +80% Mark Damage."
+                "en": "[Unique] +80% ally Mark Damage Amount."
               }
             },
             {
@@ -852,7 +852,7 @@
                 "level": 5,
                 "name": "Target Spotted V",
                 "text": {
-                  "en": "On Ravage, 200% Coordinated Attack to the target."
+                  "en": "On Ravage by allies, 200% Coordinated Attack to the target."
                 }
               }
             },
@@ -885,7 +885,7 @@
               "name": "Sniper's Domain",
               "cost": 0,
               "text": {
-                "en": "[Unique] +80% Mark Damage."
+                "en": "[Unique] +80% ally Mark Damage Amount."
               }
             },
             {
@@ -901,7 +901,7 @@
               "name": "Ambush",
               "cost": 0,
               "text": {
-                "en": "80% Damage. On Ravage, move this card from Graveyard to hand."
+                "en": "80% Damage. On Ravage by allies, move this card from Graveyard to hand."
               }
             }
           ]

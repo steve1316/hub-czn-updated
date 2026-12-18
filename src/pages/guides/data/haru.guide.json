@@ -328,10 +328,10 @@
                 }
               },
               "extra": {
-                "id": "div_0144",
+                "id": "div_0150",
                 "god": "Vytor",
                 "text": {
-                  "en": "Gain 1 AP."
+                  "en": "Draw 1."
                 }
               }
             },
@@ -347,10 +347,10 @@
                 }
               },
               "extra": {
-                "id": "div_0144",
+                "id": "div_0150",
                 "god": "Vytor",
                 "text": {
-                  "en": "Gain 1 AP."
+                  "en": "Draw 1."
                 }
               }
             },
@@ -366,10 +366,10 @@
                 }
               },
               "extra": {
-                "id": "div_0144",
+                "id": "div_0150",
                 "god": "Vytor",
                 "text": {
-                  "en": "Gain 1 AP."
+                  "en": "Draw 1."
                 }
               }
             },
@@ -393,7 +393,7 @@
                 "level": 5,
                 "name": "Charge Energy V",
                 "text": {
-                  "en": "[Unique] Increases Damage Amount of Attacks Cards of this unit by 40%."
+                  "en": "[Unique] Increase Damage Amount of Attack Cards of this unit by 40%."
                 }
               }
             }
@@ -688,7 +688,7 @@
                 "level": 5,
                 "name": "Charge Energy V",
                 "text": {
-                  "en": "[Unique] Increases Damage Amount of Attacks Cards of this unit by 40%."
+                  "en": "[Unique] Increase Damage Amount of Attack Cards of this unit by 40%."
                 }
               }
             }

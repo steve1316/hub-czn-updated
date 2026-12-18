@@ -291,7 +291,7 @@
                 "level": 5,
                 "name": "Unlimited Firepower V",
                 "text": {
-                  "en": "Increases Damage Amount of Attacks Cards of this unit by 30%."
+                  "en": "Increase Damage Amount of Attack Cards of this unit by 30%."
                 }
               }
             }
@@ -481,7 +481,7 @@
                 "level": 5,
                 "name": "Unlimited Firepower V",
                 "text": {
-                  "en": "Increases Damage Amount of Attacks Cards of this unit by 30%."
+                  "en": "Increase Damage Amount of Attack Cards of this unit by 30%."
                 }
               }
             },

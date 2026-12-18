@@ -27,7 +27,7 @@
     "effect_tags": [
       "Exhaust"
     ],
-    "description": "[Exhaust] 10% HP Reduction. Increases Damage Amount of the next Attack Card activated by 30%. If HP is 10% or less, Unactivatable.",
+    "description": "[Exhaust] 10% Health Reduction. Increase Damage Amount of the next ally Attack Card activated by 30%. When HP is 10% or less, Unactivatable.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/n_0002.webp"
@@ -138,7 +138,7 @@
       "neutral"
     ],
     "effect_tags": [],
-    "description": "80% Damage. On Ravage, move this card from Graveyard to hand.",
+    "description": "80% Damage. On Ravage by allies, move this card from Graveyard to hand.",
     "restrictions": "Ranger, Hunter only",
     "allowed_classes": [
       "Ranger",
@@ -268,7 +268,7 @@
       "season"
     ],
     "effect_tags": [],
-    "description": "120% Shield. For 1 turn, when attacked, 2 Scorched to the attacker (2 times per turn, cannot stack).",
+    "description": "120% Shield. For 1 turn, when allies are attacked, 2 Scorched to the attacker (2 times per turn, cannot stack).",
     "restrictions": "Striker, Vanguard only",
     "allowed_classes": [
       "Striker",
@@ -546,7 +546,7 @@
     "effect_tags": [
       "Remove"
     ],
-    "description": "[Remove] Decrease Stress of all Combatants by -10. Gain 200 Credits.",
+    "description": "[Remove] Decrease Stress of allies by -10. Gain 200 Credits.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/card_enc_00065.webp"
@@ -734,7 +734,7 @@
       "Oblivion",
       "Unactivatable"
     ],
-    "description": "[Oblivion] [Unactivatable] When Drawing this card decrease Shield Gain and Heal Amount of the next 2 card(s) by 100%.",
+    "description": "[Oblivion] [Unactivatable] When this card is Drawn, decrease Shield Gain and Heal Amounts of the next 2 ally card(s) by 100%.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/card_ta_pn_00003.webp"
@@ -807,7 +807,7 @@
       "season"
     ],
     "effect_tags": [],
-    "description": "When an ally Skill or Upgrade Card is used, create 1 Celestial Wrath in hand (3 times per turn).",
+    "description": "When a Skill or Upgrade Card is used, create 1 Celestial Wrath in hand (3 times per turn).",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/card_ds05_00009.webp"
@@ -961,7 +961,7 @@
       "neutral"
     ],
     "effect_tags": [],
-    "description": "Increases Damage Amount of cards with Cost 1 or above by 40%. Increases Cost of Attack Cards by 1.",
+    "description": "Increases Damage Amount of ally 1-Cost or higher cards by 40%. Increases Cost of Attack Cards by 1.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/n_0036.webp"
@@ -1031,7 +1031,7 @@
     "effect_tags": [
       "Retain"
     ],
-    "description": "[Retain] 150% Damage × 4. When Drawing through an ability, decrease Cost of this card by 1.",
+    "description": "[Retain] 150% Damage × 4. On Draw through an ally ability, decrease Cost of this card by 1.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/n_0040.webp"
@@ -1109,7 +1109,7 @@
     "effect_tags": [
       "Initiation"
     ],
-    "description": "[Initiation] On Draw through an ability, Heal 40% and decrease Stress of a random Combatant by 1 (cannot stack).",
+    "description": "[Initiation] On Draw through an ally ability, Heal 40% and decrease Stress of a random Combatant by 1 (cannot stack).",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/n_0044.webp"
@@ -1411,7 +1411,7 @@
       "Oblivion",
       "Unactivatable"
     ],
-    "description": "[Oblivion] [Unactivatable] When this card is Drawn. 5% Damage of Max HP to self. 5 Stress to a random Combatant.",
+    "description": "[Oblivion] [Unactivatable] When this card is Drawn, inflict 5% of max HP as Damage to allies. 5 Stress to a random Combatant.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/card_ta_pn_00004.webp"
@@ -1550,7 +1550,7 @@
     "effect_tags": [
       "Exhaust"
     ],
-    "description": "[Exhaust] 200% Shield. When an ally Upgrade Card is used, if this card is in hand, proc.",
+    "description": "[Exhaust] 200% Shield. When an Upgrade Card is used, if this card is in hand, proc.",
     "restrictions": "Striker, Vanguard only",
     "allowed_classes": [
       "Striker",
@@ -1627,7 +1627,7 @@
     "effect_tags": [
       "Exhaust"
     ],
-    "description": "[Exhaust] 1 Hyper Regeneration. 1 Vulnerable to self.",
+    "description": "[Exhaust] 1 Hyper Regeneration. 1 Vulnerable to allies.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/n_0063.webp"
@@ -1683,7 +1683,7 @@
     "effect_tags": [
       "Lead"
     ],
-    "description": "[Lead] When an enemy is defeated, apply 2 random effect(s) among Agony or Scorched to a random enemy (2 times per turn).",
+    "description": "[Lead] When an enemy is defeated by allies, apply 2 random effect(s) among Agony or Scorched to a random enemy (2 times per turn).",
     "restrictions": "Psionic, Controller only",
     "allowed_classes": [
       "Psionic",
@@ -1722,7 +1722,7 @@
     "effect_tags": [
       "Initiation"
     ],
-    "description": "[Initiation] When a DoT effect is applied through an ability, 80% Fixed Damage × 4 to random enemies (1 time per turn, cannot stack).",
+    "description": "[Initiation] When a DoT effect is applied through an ally ability, 80% Fixed Damage × 4 to random enemies (1 time per turn, cannot stack).",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/card_ds04_00008.webp"
@@ -2196,7 +2196,7 @@
     "effect_tags": [
       "Unique"
     ],
-    "description": "[Unique] Heal 250%. For 1 turn, when discarding a card, 1 Agony on a random enemy.",
+    "description": "[Unique] Heal 250%. For 1 turn, when a card is Discarded, 1 Agony to a random enemy.",
     "restrictions": "Psionic only",
     "allowed_classes": [
       "Psionic"
@@ -2217,7 +2217,7 @@
       "Unique",
       "Exhaust 2"
     ],
-    "description": "[Unique] [Exhaust 2] +30% Damage Amount to Bullet cards.",
+    "description": "[Unique] [Exhaust 2] +30% Damage Amount to ally Bullet cards.",
     "restrictions": "Hunter only",
     "allowed_classes": [
       "Hunter"
@@ -2257,7 +2257,7 @@
     "effect_tags": [
       "Unique"
     ],
-    "description": "[Unique] +15% Damage Amount to the next Attack Card activated for each card in Graveyard (max 150%).",
+    "description": "[Unique] +15% Damage Amount for each card in Graveyard to the next ally Attack Card activated (max 150%).",
     "restrictions": "Controller only",
     "allowed_classes": [
       "Controller"
@@ -2495,7 +2495,7 @@
     "effect_tags": [
       "Unique"
     ],
-    "description": "[Unique] 250% Damage. If a card was created this turn, increase Damage Amount by 50%.",
+    "description": "[Unique] 250% Damage. If a card was created this turn through an ability of this unit, increase Damage Amount by 50%.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/n_0097.webp"
@@ -2623,7 +2623,7 @@
       "Oblivion",
       "Unactivatable"
     ],
-    "description": "[Oblivion] [Unactivatable] When Drawing this card decrease Damage Amount and Tenacity Damage of the next 2 card(s) by 100%.",
+    "description": "[Oblivion] [Unactivatable] When this card is Drawn, decrease Damage Amount and Tenacity Damage of the next 2 ally card(s) by 100%.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/card_ta_pn_00002.webp"
@@ -2843,7 +2843,7 @@
     "effect_tags": [
       "Exhaust"
     ],
-    "description": "[Exhaust] 2 AP. Decrease Stress of Combatants by 3.",
+    "description": "[Exhaust] Gain 2 AP. Decrease Stress of allies by 3.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/card_enc_00020.webp"
@@ -2981,7 +2981,7 @@
     "effect_tags": [
       "Initiation"
     ],
-    "description": "[Initiation] When Drawing through an ability, 1 Resonance to all enemies. (1 time per turn).",
+    "description": "[Initiation] On Draw through an ally ability, 1 Resonance to all enemies (1 time per turn).",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/n_0118.webp"
@@ -3001,7 +3001,7 @@
       "Retain",
       "Exhaust"
     ],
-    "description": "[Unactivatable] [Retain] [Exhaust] 400% Damage. Retain: +25% activation chance, and a 25% chance to proc this card.",
+    "description": "[Unactivatable] [Retain] [Exhaust] 400% Damage. Retain: +25% chance to proc, and has a 25% chance to proc this card.",
     "restrictions": "No Class restrictions",
     "allowed_classes": [],
     "image_path": "neutral-cards/neutral/n_0119.webp"
@@ -3283,7 +3283,7 @@
     "effect_tags": [
       "Initiation"
     ],
-    "description": "[Initiation] Increase Damage Amount by 25% against targets that have Shield (cannot stack).",
+    "description": "[Initiation] Increase Damage Amount of allies by 25% against targets holding Shield (cannot stack).",
     "restrictions": "Ranger, Hunter only",
     "allowed_classes": [
       "Ranger",
@@ -3429,7 +3429,7 @@
       "Retain",
       "Pulverize"
     ],
-    "description": "[Retain] [Pulverize] 120% Damage. When a card of this unit is created, if this card is in hand, +30% Damage Amount until activated. (max 180%).",
+    "description": "[Retain] [Pulverize] 120% Damage. If this card is in hand when a card is created through an ability of this unit, +30% Damage Amount until activated (max 180%).",
     "restrictions": "Striker, Vanguard only",
     "allowed_classes": [
       "Striker",
@@ -3448,7 +3448,7 @@
       "season"
     ],
     "effect_tags": [],
-    "description": "Discard 1. +100% Damage Amount to the next Attack Card activated.",
+    "description": "Discard 1. +100% Damage Amount to the next ally Attack Card activated.",
     "restrictions": "Ranger, Hunter only",
     "allowed_classes": [
       "Ranger",
@@ -4059,7 +4059,7 @@
     "effect_tags": [
       "Retain"
     ],
-    "description": "[Retain] Recover 3 AP. On Hit, decrease Cost by 1 until activated.",
+    "description": "[Retain] Recover 3 AP. On Hit by allies, decrease Cost by 1 until activated.",
     "restrictions": null,
     "allowed_classes": [],
     "image_path": "neutral-cards/monster/card_mon_00041.webp",
@@ -4093,7 +4093,7 @@
     "effect_tags": [
       "Exhaust"
     ],
-    "description": "[Exhaust] At the start of the next turn, 300% Shield. When damage is taken, activate this card from Draw Pile and Discard Pile.",
+    "description": "[Exhaust] At the start of the next turn, 300% Shield. When Damage is taken by allies, activate this card from Draw Pile and Discard Pile.",
     "restrictions": null,
     "allowed_classes": [],
     "image_path": "neutral-cards/monster/card_mon_00043.webp",

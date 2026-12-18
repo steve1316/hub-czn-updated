@@ -431,6 +431,366 @@
     "raw_text": "Create 1 random Monster Card(s), then change Cost of those cards to 0.\nCaligo\nUNIQUE\nUpgrade"
   },
   {
+    "id": "div_multi_r_spark_caligo_1",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "On Shuffle, move this card to hand (1 time per turn).",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack",
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_1",
+    "raw_text": "On Shuffle, move this card to hand (1 time per turn).\nCaligo\nUNIQUE\nAttack\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_2",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Attunement: 3 Morale for 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_2",
+    "raw_text": "Attunement: 3 Morale for 1 turn.\nCaligo\nUNIQUE\nAttack"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_3",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Draw for each Cost.",
+    "rarity": "Unique",
+    "card_types": [],
+    "allowed_classes": [],
+    "levels": [
+      "1",
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_3",
+    "raw_text": "Draw for each Cost.\nCaligo\nUNIQUE\n1\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_4",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Increase Damage Amount by 50% in Boss Battles.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_4",
+    "raw_text": "Increase Damage Amount by 50% in Boss Battles.\nCaligo\nUNIQUE\nAttack"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_5",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Proc 1 random Upgrade Card in Draw Pile.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_5",
+    "raw_text": "Proc 1 random Upgrade Card in Draw Pile.\nCaligo\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_6",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "+5% Critical Chance to allies (cannot stack).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_6",
+    "raw_text": "+5% Critical Chance to allies (cannot stack).\nCaligo\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_7",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_7",
+    "raw_text": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).\nCaligo\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_8",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "2 Morale.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_8",
+    "raw_text": "2 Morale.\nCaligo\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_9",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Draw 1 lowest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_9",
+    "raw_text": "Draw 1 lowest-Cost card(s).\nCaligo\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_10",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Draw 1 highest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_10",
+    "raw_text": "Draw 1 highest-Cost card(s).\nCaligo\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_11",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_11",
+    "raw_text": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nCaligo\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_12",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_12",
+    "raw_text": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nCaligo\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_13",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_13",
+    "raw_text": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nCaligo\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_14",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 20%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_14",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 20%.\nCaligo\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_15",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 35%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_15",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 35%.\nCaligo\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_16",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 60%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_16",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 60%.\nCaligo\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_17",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "1 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_17",
+    "raw_text": "1 Morale to all players for the next 1 turn.\nCaligo\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_18",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "2 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_18",
+    "raw_text": "2 Morale to all players for the next 1 turn.\nCaligo\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_19",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "3 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_19",
+    "raw_text": "3 Morale to all players for the next 1 turn.\nCaligo\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_20",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Apply 2 Exhaust to this card.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [
+      "Exhaust 1"
+    ],
+    "source_key": "multi_r_spark_caligo_20",
+    "raw_text": "Apply 2 Exhaust to this card.\nCaligo\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_21",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Gain 2 EP.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_21",
+    "raw_text": "Gain 2 EP.\nCaligo\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_caligo_22",
+    "god": "Caligo",
+    "display_god": "Caligo",
+    "description": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_caligo_22",
+    "raw_text": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).\nCaligo\nUNIQUE\nSkill"
+  },
+  {
     "id": "div_0040",
     "god": "Circen",
     "display_god": "Kyrken",
@@ -846,6 +1206,351 @@
     "raw_text": "Decrease Cost of the next card of this unit activated by 2.\nKyrken\nUNIQUE\nSkill"
   },
   {
+    "id": "div_multi_r_spark_circen_1",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Apply Celestial to this card.",
+    "rarity": "Unique",
+    "card_types": [],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [
+      "Celestial"
+    ],
+    "source_key": "multi_r_spark_circen_1",
+    "raw_text": "Apply Celestial to this card.\nKyrken\nUNIQUE\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_circen_2",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Increase Damage Amount of the next Ego Skill of this unit used by 40%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_2",
+    "raw_text": "Increase Damage Amount of the next Ego Skill of this unit used by 40%.\nKyrken\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_circen_3",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Increase Damage Amount by 10% for each current AP.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_3",
+    "raw_text": "Increase Damage Amount by 10% for each current AP.\nKyrken\nUNIQUE\nAttack"
+  },
+  {
+    "id": "div_multi_r_spark_circen_5",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Proc 1 random Upgrade Card in Draw Pile.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_5",
+    "raw_text": "Proc 1 random Upgrade Card in Draw Pile.\nKyrken\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_circen_6",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "+5% Critical Chance to allies (cannot stack).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_6",
+    "raw_text": "+5% Critical Chance to allies (cannot stack).\nKyrken\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_circen_7",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_7",
+    "raw_text": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).\nKyrken\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_circen_8",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "2 Morale.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_8",
+    "raw_text": "2 Morale.\nKyrken\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_circen_9",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Draw 1 lowest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_9",
+    "raw_text": "Draw 1 lowest-Cost card(s).\nKyrken\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_circen_10",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Draw 1 highest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_10",
+    "raw_text": "Draw 1 highest-Cost card(s).\nKyrken\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_circen_11",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_11",
+    "raw_text": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nKyrken\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_circen_12",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_12",
+    "raw_text": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nKyrken\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_circen_13",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_13",
+    "raw_text": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nKyrken\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_circen_14",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 20%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_14",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 20%.\nKyrken\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_circen_15",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 35%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_15",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 35%.\nKyrken\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_circen_16",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 60%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_16",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 60%.\nKyrken\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_circen_17",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "1 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_17",
+    "raw_text": "1 Morale to all players for the next 1 turn.\nKyrken\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_circen_18",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "2 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_18",
+    "raw_text": "2 Morale to all players for the next 1 turn.\nKyrken\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_circen_19",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "3 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_19",
+    "raw_text": "3 Morale to all players for the next 1 turn.\nKyrken\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_circen_20",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Apply 2 Exhaust to this card.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [
+      "Exhaust 1"
+    ],
+    "source_key": "multi_r_spark_circen_20",
+    "raw_text": "Apply 2 Exhaust to this card.\nKyrken\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_circen_21",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Gain 2 EP.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_21",
+    "raw_text": "Gain 2 EP.\nKyrken\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_circen_22",
+    "god": "Circen",
+    "display_god": "Kyrken",
+    "description": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_circen_22",
+    "raw_text": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).\nKyrken\nUNIQUE\nSkill"
+  },
+  {
     "id": "div_0065",
     "god": "Diallos",
     "display_god": "Diallos",
@@ -1220,14 +1925,14 @@
     "id": "div_0064",
     "god": "Diallos",
     "display_god": "Diallos",
-    "description": "When attacked, proc this card in hand.",
+    "description": "When allies are attacked, proc this card in hand.",
     "rarity": "Unique",
     "card_types": [],
     "allowed_classes": [],
     "levels": [],
     "tags": [],
     "source_key": "assault_r_spark_diallos_10",
-    "raw_text": "When attacked, proc this card in hand.\nDiallos\nUNIQUE"
+    "raw_text": "When allies are attacked, proc this card in hand.\nDiallos\nUNIQUE"
   },
   {
     "id": "div_assault_r_spark_diallos_11",
@@ -1248,14 +1953,368 @@
     "id": "div_assault_r_spark_diallos_12",
     "god": "Diallos",
     "display_god": "Diallos",
-    "description": "1 Counterattack to each Combatant.",
+    "description": "1 Counterattack to each ally.",
     "rarity": "Unique",
     "card_types": [],
     "allowed_classes": [],
     "levels": [],
     "tags": [],
     "source_key": "assault_r_spark_diallos_12",
-    "raw_text": "1 Counterattack to each Combatant.\nDiallos\nUNIQUE"
+    "raw_text": "1 Counterattack to each ally.\nDiallos\nUNIQUE"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_1",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Retain: 160% Shield to all players.",
+    "rarity": "Unique",
+    "card_types": [],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_1",
+    "raw_text": "Retain: 160% Shield to all players.\nDiallos\nUNIQUE"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_2",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "15% Shield Retention.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_2",
+    "raw_text": "15% Shield Retention.\nDiallos\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_3",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Increase Damage Amount by 15% for each enemy.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_3",
+    "raw_text": "Increase Damage Amount by 15% for each enemy.\nDiallos\nUNIQUE\nAttack"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_4",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Fixed Damage equal to 50% of Shield in possession.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_4",
+    "raw_text": "Fixed Damage equal to 50% of Shield in possession.\nDiallos\nUNIQUE\nAttack"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_5",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Proc 1 random Upgrade Card in Draw Pile.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_5",
+    "raw_text": "Proc 1 random Upgrade Card in Draw Pile.\nDiallos\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_6",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "+5% Critical Chance to allies (cannot stack).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_6",
+    "raw_text": "+5% Critical Chance to allies (cannot stack).\nDiallos\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_7",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_7",
+    "raw_text": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).\nDiallos\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_8",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "2 Morale.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_8",
+    "raw_text": "2 Morale.\nDiallos\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_9",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Draw 1 lowest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_9",
+    "raw_text": "Draw 1 lowest-Cost card(s).\nDiallos\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_10",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Draw 1 highest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_10",
+    "raw_text": "Draw 1 highest-Cost card(s).\nDiallos\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_11",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_11",
+    "raw_text": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nDiallos\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_12",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_12",
+    "raw_text": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nDiallos\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_13",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_13",
+    "raw_text": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nDiallos\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_14",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 20%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_14",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 20%.\nDiallos\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_15",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 35%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_15",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 35%.\nDiallos\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_16",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 60%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_16",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 60%.\nDiallos\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_17",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "1 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_17",
+    "raw_text": "1 Morale to all players for the next 1 turn.\nDiallos\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_18",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "2 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_18",
+    "raw_text": "2 Morale to all players for the next 1 turn.\nDiallos\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_19",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "3 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_19",
+    "raw_text": "3 Morale to all players for the next 1 turn.\nDiallos\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_20",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Apply 2 Exhaust to this card.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [
+      "Exhaust 1"
+    ],
+    "source_key": "multi_r_spark_diallos_20",
+    "raw_text": "Apply 2 Exhaust to this card.\nDiallos\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_21",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Gain 2 EP.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_21",
+    "raw_text": "Gain 2 EP.\nDiallos\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_diallos_22",
+    "god": "Diallos",
+    "display_god": "Diallos",
+    "description": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_diallos_22",
+    "raw_text": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).\nDiallos\nUNIQUE\nSkill"
   },
   {
     "id": "div_0090",
@@ -1699,6 +2758,377 @@
     "raw_text": "Change Cost to 0.\nNihilum\nUNIQUE\n1\n2\n3\n4+"
   },
   {
+    "id": "div_multi_r_spark_nihilum_1",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Attunement: Decrease Cost of this card by 0-2 for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [],
+    "allowed_classes": [],
+    "levels": [
+      "1",
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_1",
+    "raw_text": "Attunement: Decrease Cost of this card by 0-2 for 1 turn or until activated.\nNihilum\nUNIQUE\n1\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_2",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "3 Fracture to the target.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1",
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_2",
+    "raw_text": "3 Fracture to the target.\nNihilum\nUNIQUE\nAttack\n1\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_3",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Apply Finale to this card. Increase Damage Amount by 80%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [
+      "Finale"
+    ],
+    "source_key": "multi_r_spark_nihilum_3",
+    "raw_text": "Apply Finale to this card. Increase Damage Amount by 80%.\nNihilum\nUNIQUE\nAttack"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_4",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "If the Discard Pile is larger than the Draw Pile, decrease Cost by 1. If not, increase Damage Amount by 30%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1",
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_4",
+    "raw_text": "If the Discard Pile is larger than the Draw Pile, decrease Cost by 1. If not, increase Damage Amount by 30%.\nNihilum\nUNIQUE\nAttack\n1\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_5",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Proc 1 random Upgrade Card in Draw Pile.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_5",
+    "raw_text": "Proc 1 random Upgrade Card in Draw Pile.\nNihilum\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_6",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "+5% Critical Chance to allies (cannot stack).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_6",
+    "raw_text": "+5% Critical Chance to allies (cannot stack).\nNihilum\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_7",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_7",
+    "raw_text": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).\nNihilum\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_8",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "2 Morale.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_8",
+    "raw_text": "2 Morale.\nNihilum\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_9",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Draw 1 lowest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_9",
+    "raw_text": "Draw 1 lowest-Cost card(s).\nNihilum\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_10",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Draw 1 highest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_10",
+    "raw_text": "Draw 1 highest-Cost card(s).\nNihilum\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_11",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_11",
+    "raw_text": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nNihilum\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_12",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_12",
+    "raw_text": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nNihilum\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_13",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_13",
+    "raw_text": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nNihilum\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_14",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 20%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_14",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 20%.\nNihilum\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_15",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 35%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_15",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 35%.\nNihilum\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_16",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 60%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_16",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 60%.\nNihilum\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_17",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "1 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_17",
+    "raw_text": "1 Morale to all players for the next 1 turn.\nNihilum\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_18",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "2 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_18",
+    "raw_text": "2 Morale to all players for the next 1 turn.\nNihilum\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_19",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "3 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_19",
+    "raw_text": "3 Morale to all players for the next 1 turn.\nNihilum\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_20",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Apply 2 Exhaust to this card.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [
+      "Exhaust 1"
+    ],
+    "source_key": "multi_r_spark_nihilum_20",
+    "raw_text": "Apply 2 Exhaust to this card.\nNihilum\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_21",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Gain 2 EP.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_21",
+    "raw_text": "Gain 2 EP.\nNihilum\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_nihilum_22",
+    "god": "Nihilum",
+    "display_god": "Nihilum",
+    "description": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_nihilum_22",
+    "raw_text": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).\nNihilum\nUNIQUE\nSkill"
+  },
+  {
     "id": "div_0116",
     "god": "Secred",
     "display_god": "Sekred",
@@ -2052,7 +3482,7 @@
     "id": "div_0114",
     "god": "Secred",
     "display_god": "Sekred",
-    "description": "100% Coordinated Attack by all Combatants.",
+    "description": "100% Coordinated Attack by allies.",
     "rarity": "Unique",
     "card_types": [
       "Attack",
@@ -2062,7 +3492,7 @@
     "levels": [],
     "tags": [],
     "source_key": "assault_r_spark_secred_9",
-    "raw_text": "100% Coordinated Attack by all Combatants.\nSekred\nUNIQUE\nAttack\nSkill"
+    "raw_text": "100% Coordinated Attack by allies.\nSekred\nUNIQUE\nAttack\nSkill"
   },
   {
     "id": "div_0115",
@@ -2114,6 +3544,360 @@
     "tags": [],
     "source_key": "assault_r_spark_secred_12",
     "raw_text": "On Recover, decrease Cost by 1 for 1 turn or until activated.\nSekred\nUNIQUE\n1\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_secred_1",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "On Recover, decrease Cost by 1 for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [],
+    "allowed_classes": [],
+    "levels": [
+      "1",
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_1",
+    "raw_text": "On Recover, decrease Cost by 1 for 1 turn or until activated.\nSekred\nUNIQUE\n1\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_secred_2",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "If HP is 50% or above, decrease Cost by 1. If not, increase Damage Amount by 30%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1",
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_2",
+    "raw_text": "If HP is 50% or above, decrease Cost by 1. If not, increase Damage Amount by 30%.\nSekred\nUNIQUE\nAttack\n1\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_secred_3",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "If HP is 50% or above, decrease Cost by 1. If not, Heal 250%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1",
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_3",
+    "raw_text": "If HP is 50% or above, decrease Cost by 1. If not, Heal 250%.\nSekred\nUNIQUE\nSkill\n1\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_secred_4",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Proc 1 random Upgrade Card in Draw Pile.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_4",
+    "raw_text": "Proc 1 random Upgrade Card in Draw Pile.\nSekred\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_secred_5",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "+5% Critical Chance to allies (cannot stack).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_5",
+    "raw_text": "+5% Critical Chance to allies (cannot stack).\nSekred\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_secred_6",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_6",
+    "raw_text": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).\nSekred\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_secred_7",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "2 Morale.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_7",
+    "raw_text": "2 Morale.\nSekred\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_secred_8",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Draw 1 lowest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_8",
+    "raw_text": "Draw 1 lowest-Cost card(s).\nSekred\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_secred_9",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Draw 1 highest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_9",
+    "raw_text": "Draw 1 highest-Cost card(s).\nSekred\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_secred_10",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_10",
+    "raw_text": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nSekred\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_secred_11",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_11",
+    "raw_text": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nSekred\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_secred_12",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_12",
+    "raw_text": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nSekred\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_secred_13",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 20%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_13",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 20%.\nSekred\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_secred_14",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 35%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_14",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 35%.\nSekred\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_secred_15",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 60%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_15",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 60%.\nSekred\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_secred_16",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "1 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_16",
+    "raw_text": "1 Morale to all players for the next 1 turn.\nSekred\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_secred_17",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "2 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_17",
+    "raw_text": "2 Morale to all players for the next 1 turn.\nSekred\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_secred_18",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "3 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_18",
+    "raw_text": "3 Morale to all players for the next 1 turn.\nSekred\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_secred_19",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Apply 2 Exhaust to this card.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [
+      "Exhaust 1"
+    ],
+    "source_key": "multi_r_spark_secred_19",
+    "raw_text": "Apply 2 Exhaust to this card.\nSekred\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_secred_20",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Gain 2 EP.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_20",
+    "raw_text": "Gain 2 EP.\nSekred\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_secred_21",
+    "god": "Secred",
+    "display_god": "Sekred",
+    "description": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_secred_21",
+    "raw_text": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).\nSekred\nUNIQUE\nSkill"
   },
   {
     "id": "div_0141",
@@ -2546,5 +4330,346 @@
     "tags": [],
     "source_key": "assault_r_spark_vitor_12",
     "raw_text": "Treat as a Basic Card. Proc a random Basic Card from Draw Pile.\nVytor\nUNIQUE\nAttack\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_2",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Guaranteed Critical.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_2",
+    "raw_text": "Guaranteed Critical.\nVytor\nUNIQUE\nAttack"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_4",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Streak: Increase Damage Amount by 40%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Attack"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_4",
+    "raw_text": "Streak: Increase Damage Amount by 40%.\nVytor\nUNIQUE\nAttack"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_5",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Proc 1 random Upgrade Card in Draw Pile.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_5",
+    "raw_text": "Proc 1 random Upgrade Card in Draw Pile.\nVytor\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_6",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "+5% Critical Chance to allies (cannot stack).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_6",
+    "raw_text": "+5% Critical Chance to allies (cannot stack).\nVytor\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_7",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_7",
+    "raw_text": "At the start of the turn, increase Damage Amount of allies by 5% (max 10 stacks).\nVytor\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_8",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "2 Morale.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_8",
+    "raw_text": "2 Morale.\nVytor\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_9",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "At the start of the turn, 2 Fracture to all enemies.",
+    "rarity": "Unique",
+    "card_types": [
+      "Upgrade"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_9",
+    "raw_text": "At the start of the turn, 2 Fracture to all enemies.\nVytor\nUNIQUE\nUpgrade"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_10",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Draw 1 lowest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_10",
+    "raw_text": "Draw 1 lowest-Cost card(s).\nVytor\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_11",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Draw 1 highest-Cost card(s).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_11",
+    "raw_text": "Draw 1 highest-Cost card(s).\nVytor\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_12",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_12",
+    "raw_text": "+60% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nVytor\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_13",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_13",
+    "raw_text": "+80% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nVytor\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_14",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_14",
+    "raw_text": "+120% Damage Amount to all Attack Cards in hand for 1 turn or until activated.\nVytor\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_15",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 20%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_15",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 20%.\nVytor\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_16",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 35%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_16",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 35%.\nVytor\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_17",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Increase Damage Amount of the next ally Attack Card activated by 60%.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_17",
+    "raw_text": "Increase Damage Amount of the next ally Attack Card activated by 60%.\nVytor\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_18",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "1 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "0"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_18",
+    "raw_text": "1 Morale to all players for the next 1 turn.\nVytor\nUNIQUE\nSkill\n0"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_19",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "2 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "1"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_19",
+    "raw_text": "2 Morale to all players for the next 1 turn.\nVytor\nUNIQUE\nSkill\n1"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_20",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "3 Morale to all players for the next 1 turn.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [
+      "2",
+      "3",
+      "4+"
+    ],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_20",
+    "raw_text": "3 Morale to all players for the next 1 turn.\nVytor\nUNIQUE\nSkill\n2\n3\n4+"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_21",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Apply 2 Exhaust to this card.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [
+      "Exhaust 1"
+    ],
+    "source_key": "multi_r_spark_vitor_21",
+    "raw_text": "Apply 2 Exhaust to this card.\nVytor\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_22",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Gain 2 EP.",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_22",
+    "raw_text": "Gain 2 EP.\nVytor\nUNIQUE\nSkill"
+  },
+  {
+    "id": "div_multi_r_spark_vitor_23",
+    "god": "Vitor",
+    "display_god": "Vytor",
+    "description": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).",
+    "rarity": "Unique",
+    "card_types": [
+      "Skill"
+    ],
+    "allowed_classes": [],
+    "levels": [],
+    "tags": [],
+    "source_key": "multi_r_spark_vitor_23",
+    "raw_text": "Increase Damage Amount of allies by 10% for 1 turn (max 5 stacks).\nVytor\nUNIQUE\nSkill"
   }
 ]

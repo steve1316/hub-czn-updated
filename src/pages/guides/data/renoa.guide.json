@@ -411,7 +411,7 @@
                 "level": 3,
                 "name": "Flower of Devoured Fate III",
                 "text": {
-                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
                 }
               }
             },
@@ -423,7 +423,7 @@
                 "level": 3,
                 "name": "Flower of Devoured Fate III",
                 "text": {
-                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
                 }
               }
             },
@@ -435,7 +435,7 @@
                 "level": 3,
                 "name": "Flower of Devoured Fate III",
                 "text": {
-                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
                 }
               }
             },
@@ -447,7 +447,7 @@
                 "level": 3,
                 "name": "Flower of Devoured Fate III",
                 "text": {
-                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
                 }
               }
             },
@@ -456,7 +456,7 @@
               "name": "Forbidden: Ecstasy of Violence",
               "cost": 9,
               "text": {
-                "en": "[Retain] 150% Damage × 4. When Drawing through an ability, decrease Cost of this card by 1."
+                "en": "[Retain] 150% Damage × 4. On Draw through an ally ability, decrease Cost of this card by 1."
               }
             }
           ]
@@ -520,7 +520,7 @@
                 "level": 3,
                 "name": "Flower of Devoured Fate III",
                 "text": {
-                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
                 }
               }
             },
@@ -532,7 +532,7 @@
                 "level": 3,
                 "name": "Flower of Devoured Fate III",
                 "text": {
-                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
                 }
               }
             },
@@ -706,7 +706,7 @@
                 "level": 3,
                 "name": "Flower of Devoured Fate III",
                 "text": {
-                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
                 }
               }
             },
@@ -1332,7 +1332,7 @@
                 "level": 3,
                 "name": "Flower of Devoured Fate III",
                 "text": {
-                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next card activated."
+                  "en": "Discard up to 2 card(s) in hand. For each Cost of the cards Discarded, +40% Damage Amount to the next ally Attack Card activated."
                 }
               }
             },

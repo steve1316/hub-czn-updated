@@ -537,6 +537,35 @@ def test_hand_marked_potentials_drop_unknown_nodes_and_colours():
     assert [issue.message for issue in issues] == ["guides: `_potentials` marks unknown node '99' on 'Nia'", "guides: `_potentials` gives 'Nia' node '05' unknown colour 'red'"]
 
 
+def test_potentials_without_a_legend_still_become_one_block():
+    # The Blazebell layout: headings on row 30, the tree in B31 and the ego notes in H31, with no colour legend yet.
+    builder = _builder(picture_size=(371, 327))
+    cells = [_cell(29, 2, "Potentials"), _cell(29, 8, "Ego Manifestation"), _cell(30, 1, pictures=1), _cell(30, 7, EGO)]
+    [section], _ = builder.sections(_grid(*cells))
+    assert section["title"] == {"en": "Potentials & Ego"}
+    [block] = section["blocks"]
+    assert block["type"] == "potentials" and block["image"] == "tab.webp" and block["legend"] == []
+    assert [note["level"] for note in block["ego"]] == [1, 2, 3, 4, 5, 6]
+
+
+def test_ego_notes_alone_become_a_potentials_block():
+    # The Dahlia layout: only the "Ego Manifestation" heading and its notes, with no tree picture and no legend.
+    [section], _ = _builder().sections(_grid(_cell(29, 8, "Ego Manifestation"), _cell(30, 7, EGO)))
+    [block] = section["blocks"]
+    assert block["type"] == "potentials" and block["image"] is None and len(block["ego"]) == 6
+
+
+def test_ego_level_lines_without_a_potentials_heading_stay_prose():
+    [section], _ = _builder().sections(_grid(_cell(29, 2, "Notes"), _cell(30, 1, EGO)))
+    assert [block["type"] for block in section["blocks"]] == ["prose"]
+
+
+def test_a_row_of_stray_marks_splits_bands():
+    # Blazebell!H32 holds a lone backslash between the ego notes and the card ratings, which must not join them into one band.
+    grid = _grid(_cell(29, 2, "Potentials"), _cell(30, 7, EGO), _cell(31, 7, "\\"), _cell(32, 2, "Card ratings"))
+    assert [[cell.ref for cell in band] for band in guides._bands(grid)] == [["C30", "H31"], ["C33"]]
+
+
 def test_potentials_legend_keeps_other_wording_and_extra_lines():
     legend = "Purple: Main Identity Boost\nGold: QOL\nBlue: Irrelevant usually\nNothing is THAT important"
     [section], _ = _builder().sections(_potentials_grid(legend=legend))

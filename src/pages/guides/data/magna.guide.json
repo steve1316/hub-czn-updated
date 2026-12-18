@@ -269,7 +269,7 @@
               "name": "Storm of Bitter Cold",
               "cost": 1,
               "text": {
-                "en": "[Lead] 2 Crystallization. When Shield is gained, 1 Counterattack."
+                "en": "[Lead] 2 Crystallization. When Shield is gained by allies, 1 Counterattack."
               }
             }
           ]
@@ -366,7 +366,7 @@
               "name": "Storm of Bitter Cold",
               "cost": 1,
               "text": {
-                "en": "[Lead] 2 Crystallization. When Shield is gained, 1 Counterattack."
+                "en": "[Lead] 2 Crystallization. When Shield is gained by allies, 1 Counterattack."
               }
             }
           ]
@@ -552,7 +552,7 @@
               "name": "Storm of Bitter Cold",
               "cost": 1,
               "text": {
-                "en": "[Lead] 2 Crystallization. When Shield is gained, 1 Counterattack."
+                "en": "[Lead] 2 Crystallization. When Shield is gained by allies, 1 Counterattack."
               }
             }
           ]

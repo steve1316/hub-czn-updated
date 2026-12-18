@@ -4,8 +4,10 @@ import amirJson from './data/amir.guide.json'
 import anikaJson from './data/anika.guide.json'
 import arabellaJson from './data/arabella.guide.json'
 import berylJson from './data/beryl.guide.json'
+import blazebellJson from './data/blazebell.guide.json'
 import cassiusJson from './data/cassius.guide.json'
 import chizuruJson from './data/chizuru.guide.json'
+import dahliaJson from './data/dahlia.guide.json'
 import dianaJson from './data/diana.guide.json'
 import feiJson from './data/fei.guide.json'
 import haruJson from './data/haru.guide.json'
@@ -46,8 +48,10 @@ export const GUIDES: Guide[] = [
   anikaJson as Guide,
   arabellaJson as Guide,
   berylJson as Guide,
+  blazebellJson as Guide,
   cassiusJson as Guide,
   chizuruJson as Guide,
+  dahliaJson as Guide,
   dianaJson as Guide,
   feiJson as Guide,
   haruJson as Guide,

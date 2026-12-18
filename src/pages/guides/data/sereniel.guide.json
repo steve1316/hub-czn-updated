@@ -32,7 +32,7 @@
                 "level": 2,
                 "name": "Homing Laser II",
                 "text": {
-                  "en": "180% Damage. 3 Afterglow. On Ravage, move to hand."
+                  "en": "180% Damage. 3 Afterglow. On Ravage by allies, move to hand."
                 }
               }
             },
@@ -53,7 +53,7 @@
               "name": "Homing Laser L",
               "cost": 0,
               "text": {
-                "en": "[Exhaust 2] 60% Damage. 1 Afterglow. On Ravage, move from Graveyard to hand."
+                "en": "[Exhaust 2] 60% Damage. 1 Afterglow. On Ravage by allies, move from Graveyard to hand."
               }
             }
           ]
@@ -93,7 +93,7 @@
                 "level": 2,
                 "name": "Homing Laser II",
                 "text": {
-                  "en": "180% Damage. 3 Afterglow. On Ravage, move to hand."
+                  "en": "180% Damage. 3 Afterglow. On Ravage by allies, move to hand."
                 }
               }
             }
@@ -496,7 +496,7 @@
                 "level": 3,
                 "name": "Shining Core III",
                 "text": {
-                  "en": "[Unique] [Initiation] Create 2 Homing Laser L. On Ravage, create 2 Homing Laser L."
+                  "en": "[Unique] [Initiation] Create 2 Homing Laser L. On Ravage by allies, create 2 Homing Laser L."
                 }
               }
             },
@@ -943,7 +943,7 @@
                 "level": 3,
                 "name": "Shining Core III",
                 "text": {
-                  "en": "[Unique] [Initiation] Create 2 Homing Laser L. On Ravage, create 2 Homing Laser L."
+                  "en": "[Unique] [Initiation] Create 2 Homing Laser L. On Ravage by allies, create 2 Homing Laser L."
                 }
               }
             },

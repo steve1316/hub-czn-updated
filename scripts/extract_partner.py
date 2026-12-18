@@ -62,6 +62,8 @@ PARTNER_BASE_TABLE = "partner_base@char_base.json"
 PARTNER_DETAIL_TABLE = "partner_base@char_partner.json"
 PARTNER_CARD_TABLE = "card(partner)@card.json"
 PARTNER_CARD_EFFECT_TABLE = "card(partner)@skill_eff.json"
+PARTNER_STATUS_TABLE = "cs(partner)@cs.json"
+PARTNER_STATUS_EFFECT_TABLE = "cs(partner)@skill_eff.json"
 
 # What an ego costs when the client has no card row to read it from. Most SSR egos cost 3.
 DEFAULT_EGO_COST = 3
@@ -90,8 +92,12 @@ _RUNTIME_VALUE = re.compile(r"#result_\w*?_?(\d+)#")
 # number picks the linked effect, the second picks which of its during-effect slots to read.
 _DURING_VALUE = re.compile(r"#during_ev_(\d+)_(\d+)#")
 
+# "#cs_ev_0_0#" is the value of a status the ego applies. The first number picks the linked effect that applies it, the second
+# picks which of that status's own effects to read.
+_STATUS_VALUE = re.compile(r"#cs_ev_(\d+)_(\d+)#")
+
 # Tokens that name something rather than carry a value. The table words this the same way throughout.
-_NAMED_TOKENS = {"#own_char#": "the assigned Combatant"}
+_NAMED_TOKENS = {token: "the assigned Combatant" for token in ("#own_char#", "#match_comb_char#")}
 
 # Anything still fenced in hashes after all that has no value to read from, so it needs a human.
 _ANY_TOKEN = re.compile(r"#[^#\s]+#")
@@ -130,6 +136,7 @@ def resolve_ego_description(description: str, card: dict, output_dir: Path) -> t
 
     `#result_ev_0#` means "the value of the first effect this card links to". Licinia's hand written
     entry reads "Gain 1 AP" and "3 Paralytic Poison", which is exactly what her card's two effects say.
+    `#cs_ev_0_0#` reads one level deeper, from the status that first effect applies.
 
     Args:
         description: The normalised description, still holding its placeholders.
@@ -154,8 +161,20 @@ def resolve_ego_description(description: str, card: dict, output_dir: Path) -> t
         during = linked[index].get(f"during_eff_{slot}_link_skill_eff_id", "none")
         return effects.get(during, {}).get("eff_value") or match.group(0)
 
+    def status_value(match: re.Match) -> str:
+        index, slot = int(match.group(1)), int(match.group(2))
+        if index >= len(linked):
+            return match.group(0)
+        status_ids = _ID_TOKEN.findall(linked[index].get("link_cs_id", ""))
+        status = table_by_id(PARTNER_STATUS_TABLE, output_dir).get(status_ids[0], {}) if status_ids else {}
+        status_effects = _ID_TOKEN.findall(status.get("link_skill_eff_id", ""))
+        if slot >= len(status_effects):
+            return match.group(0)
+        return table_by_id(PARTNER_STATUS_EFFECT_TABLE, output_dir).get(status_effects[slot], {}).get("eff_value") or match.group(0)
+
     filled = _RUNTIME_VALUE.sub(effect_value, description)
     filled = _DURING_VALUE.sub(during_value, filled)
+    filled = _STATUS_VALUE.sub(status_value, filled)
     for token, replacement in _NAMED_TOKENS.items():
         filled = filled.replace(token, replacement)
     return filled, bool(_ANY_TOKEN.search(filled))

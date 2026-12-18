@@ -183,7 +183,7 @@
               "name": "Softie ★",
               "cost": 0,
               "text": {
-                "en": "[Exhaust] [Retain] [Creation] Increase Damage Amount by 10% for 1 turn. Retain: Increase Damage Amount of the next Attack Card activated by 10% (max 350%)."
+                "en": "[Exhaust] [Retain] [Creation] Increase Damage Amount of allies by 10% for 1 turn. Retain: Increase Damage Amount of the next ally Attack Card activated by 10% (max 350%)."
               }
             }
           ]

@@ -597,7 +597,7 @@
                 "level": 5,
                 "name": "Voluntary Control V",
                 "text": {
-                  "en": "[Unique] Each time a Basic Attack Card inflicts a Hit, 1 Voracity. +50% Damage Amount to Basic Attack Cards."
+                  "en": "[Unique] Each time a Basic Attack Card inflicts a Hit, 1 Voracity. +50% Damage Amount to ally Basic Attack Cards."
                 }
               }
             }

@@ -850,6 +850,24 @@ PARTNERS = {
         "ego_cost": 3,
         "ego_desc": "Draw 2\nFor each Justice Card in hand, increase Damage Amount of Attack Cards by 20% for 1 turn (max 5 stacks)",
     },
+    30139: {
+        "name": "Edelyn",
+        "grade": 5,
+        "class": "Hunter",
+        "passive_name": "Flawless Assistance",
+        "passive_desc": "Increase the assigned Combatant's Attack by {ATK%}%.\nWhen the Bind effect on a card of the assigned Combatant is stacked, +{V2}% Critical Chance to the assigned Combatant (cannot stack).\nAfter the Bind effect on a card of the assigned Combatant is stacked, gain 1 Thorough Protection.\nThorough Protection: +{V3}% Critical Damage to ally Justice Attack Cards (max 3 stacks)",
+        "values": {
+            "ATK%": (16, 18, 20, 22, 24),
+            "V2": (10, 13, 15, 17, 20),
+            "V3": (5, 7, 8, 9, 10),
+        },
+        "stats": {
+            "ATK%": (16, 18, 20, 22, 24),
+        },
+        "ego_name": "Precise Support",
+        "ego_cost": 2,
+        "ego_desc": "Increase Damage Amount of the assigned Combatant's Justice Attack Cards by 50% for 3 turn(s)",
+    },
 }
 
 # Base stats by grade and class at level 60
@@ -979,6 +997,7 @@ PARTNER_DEFAULT_ADD: dict[int, dict] = {
     30114: {"atk": 27, "def": 0, "hp": 1},
     30135: {"atk": 27, "def": 0, "hp": 1},
     30137: {"atk": 0, "def": 9, "hp": 1},
+    30139: {"atk": 27, "def": 0, "hp": 1},
 }
 
 
@@ -1030,6 +1049,7 @@ SSSR_ASCEND_PARTNERS = {
     30092,
     30114,
     30135,
+    30139,
 }
 
 

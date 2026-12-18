@@ -41,7 +41,7 @@
               "name": "Ballista",
               "cost": 0,
               "text": {
-                "en": "[Unactivatable] [Ephemeral] [Ballista] 150% Extra Attack to a random enemy. At the end of the turn, proc."
+                "en": "[Unactivatable] [Ephemeral] [Ballista] 150% Extra Attack to a random enemy. When Ephemeral is activated, proc."
               }
             },
             {

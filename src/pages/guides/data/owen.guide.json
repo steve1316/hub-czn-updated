@@ -31,7 +31,7 @@
                 "level": 2,
                 "name": "Wind Charge II",
                 "text": {
-                  "en": "Add 1 Hit(s) to the next Attack Card activated. Decrease Damage Amount by 25%."
+                  "en": "Add 1 Hit(s) to the next Attack Card activated. Decrease Damage Amount of allies by 25%."
                 }
               }
             }
@@ -86,7 +86,7 @@
                 "level": 2,
                 "name": "Wind Charge II",
                 "text": {
-                  "en": "Add 1 Hit(s) to the next Attack Card activated. Decrease Damage Amount by 25%."
+                  "en": "Add 1 Hit(s) to the next Attack Card activated. Decrease Damage Amount of allies by 25%."
                 }
               }
             },
